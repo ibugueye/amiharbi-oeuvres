@@ -1,0 +1,211 @@
+month,cost_center,budgeted_amount
+2024-03-01,Marketing,45000.0
+2024-04-01,Marketing,45056.25
+2024-05-01,Marketing,45112.5
+2024-06-01,Marketing,45168.75
+2024-07-01,Marketing,45225.0
+2024-08-01,Marketing,45281.25
+2024-09-01,Marketing,45337.5
+2024-10-01,Marketing,45393.75
+2024-11-01,Marketing,45450.0
+2024-12-01,Marketing,45506.25
+2025-01-01,Marketing,45562.5
+2025-02-01,Marketing,45618.75
+2025-03-01,Marketing,45675.0
+2025-04-01,Marketing,45731.25
+2025-05-01,Marketing,45787.5
+2025-06-01,Marketing,45843.75
+2025-07-01,Marketing,45900.0
+2025-08-01,Marketing,45956.25
+2025-09-01,Marketing,46012.5
+2025-10-01,Marketing,46068.75
+2025-11-01,Marketing,46125.0
+2025-12-01,Marketing,46181.25
+2026-01-01,Marketing,46237.5
+2026-02-01,Marketing,46293.75
+2026-03-01,Marketing,46350.0
+2026-04-01,Marketing,46406.25
+2026-05-01,Marketing,46462.5
+2026-06-01,Marketing,46518.75
+2026-07-01,Marketing,46575.0
+2026-08-01,Marketing,46631.25
+2024-03-01,IT & Infrastructure,60000.0
+2024-04-01,IT & Infrastructure,60075.0
+2024-05-01,IT & Infrastructure,60150.0
+2024-06-01,IT & Infrastructure,60225.0
+2024-07-01,IT & Infrastructure,60300.0
+2024-08-01,IT & Infrastructure,60375.0
+2024-09-01,IT & Infrastructure,60450.0
+2024-10-01,IT & Infrastructure,60525.0
+2024-11-01,IT & Infrastructure,60600.0
+2024-12-01,IT & Infrastructure,60675.0
+2025-01-01,IT & Infrastructure,60750.0
+2025-02-01,IT & Infrastructure,60825.0
+2025-03-01,IT & Infrastructure,60900.0
+2025-04-01,IT & Infrastructure,60975.0
+2025-05-01,IT & Infrastructure,61050.0
+2025-06-01,IT & Infrastructure,61125.0
+2025-07-01,IT & Infrastructure,61200.0
+2025-08-01,IT & Infrastructure,61275.0
+2025-09-01,IT & Infrastructure,61350.0
+2025-10-01,IT & Infrastructure,61425.0
+2025-11-01,IT & Infrastructure,61500.0
+2025-12-01,IT & Infrastructure,61575.0
+2026-01-01,IT & Infrastructure,61650.0
+2026-02-01,IT & Infrastructure,61725.0
+2026-03-01,IT & Infrastructure,61800.0
+2026-04-01,IT & Infrastructure,61875.0
+2026-05-01,IT & Infrastructure,61950.0
+2026-06-01,IT & Infrastructure,62025.0
+2026-07-01,IT & Infrastructure,62100.0
+2026-08-01,IT & Infrastructure,62175.0
+2024-03-01,Ressources Humaines,30000.0
+2024-04-01,Ressources Humaines,30037.5
+2024-05-01,Ressources Humaines,30075.0
+2024-06-01,Ressources Humaines,30112.5
+2024-07-01,Ressources Humaines,30150.0
+2024-08-01,Ressources Humaines,30187.5
+2024-09-01,Ressources Humaines,30225.0
+2024-10-01,Ressources Humaines,30262.5
+2024-11-01,Ressources Humaines,30300.0
+2024-12-01,Ressources Humaines,30337.5
+2025-01-01,Ressources Humaines,30375.0
+2025-02-01,Ressources Humaines,30412.5
+2025-03-01,Ressources Humaines,30450.0
+2025-04-01,Ressources Humaines,30487.5
+2025-05-01,Ressources Humaines,30525.0
+2025-06-01,Ressources Humaines,30562.5
+2025-07-01,Ressources Humaines,30600.0
+2025-08-01,Ressources Humaines,30637.5
+2025-09-01,Ressources Humaines,30675.0
+2025-10-01,Ressources Humaines,30712.5
+2025-11-01,Ressources Humaines,30750.0
+2025-12-01,Ressources Humaines,30787.5
+2026-01-01,Ressources Humaines,30825.0
+2026-02-01,Ressources Humaines,30862.5
+2026-03-01,Ressources Humaines,30900.0
+2026-04-01,Ressources Humaines,30937.5
+2026-05-01,Ressources Humaines,30975.0
+2026-06-01,Ressources Humaines,31012.5
+2026-07-01,Ressources Humaines,31050.0
+2026-08-01,Ressources Humaines,31087.5
+2024-03-01,Ventes,55000.0
+2024-04-01,Ventes,55068.75
+2024-05-01,Ventes,55137.5
+2024-06-01,Ventes,55206.25
+2024-07-01,Ventes,55275.0
+2024-08-01,Ventes,55343.75
+2024-09-01,Ventes,55412.5
+2024-10-01,Ventes,55481.25
+2024-11-01,Ventes,55550.0
+2024-12-01,Ventes,55618.75
+2025-01-01,Ventes,55687.5
+2025-02-01,Ventes,55756.25
+2025-03-01,Ventes,55825.0
+2025-04-01,Ventes,55893.75
+2025-05-01,Ventes,55962.5
+2025-06-01,Ventes,56031.25
+2025-07-01,Ventes,56100.0
+2025-08-01,Ventes,56168.75
+2025-09-01,Ventes,56237.5
+2025-10-01,Ventes,56306.25
+2025-11-01,Ventes,56375.0
+2025-12-01,Ventes,56443.75
+2026-01-01,Ventes,56512.5
+2026-02-01,Ventes,56581.25
+2026-03-01,Ventes,56650.0
+2026-04-01,Ventes,56718.75
+2026-05-01,Ventes,56787.5
+2026-06-01,Ventes,56856.25
+2026-07-01,Ventes,56925.0
+2026-08-01,Ventes,56993.75
+2024-03-01,R&D,70000.0
+2024-04-01,R&D,70087.5
+2024-05-01,R&D,70175.0
+2024-06-01,R&D,70262.5
+2024-07-01,R&D,70350.0
+2024-08-01,R&D,70437.5
+2024-09-01,R&D,70525.0
+2024-10-01,R&D,70612.5
+2024-11-01,R&D,70700.0
+2024-12-01,R&D,70787.5
+2025-01-01,R&D,70875.0
+2025-02-01,R&D,70962.5
+2025-03-01,R&D,71050.0
+2025-04-01,R&D,71137.5
+2025-05-01,R&D,71225.0
+2025-06-01,R&D,71312.5
+2025-07-01,R&D,71400.0
+2025-08-01,R&D,71487.5
+2025-09-01,R&D,71575.0
+2025-10-01,R&D,71662.5
+2025-11-01,R&D,71750.0
+2025-12-01,R&D,71837.5
+2026-01-01,R&D,71925.0
+2026-02-01,R&D,72012.5
+2026-03-01,R&D,72100.0
+2026-04-01,R&D,72187.5
+2026-05-01,R&D,72275.0
+2026-06-01,R&D,72362.5
+2026-07-01,R&D,72450.0
+2026-08-01,R&D,72537.5
+2024-03-01,Logistique,40000.0
+2024-04-01,Logistique,40050.0
+2024-05-01,Logistique,40100.0
+2024-06-01,Logistique,40150.0
+2024-07-01,Logistique,40200.0
+2024-08-01,Logistique,40250.0
+2024-09-01,Logistique,40300.0
+2024-10-01,Logistique,40350.0
+2024-11-01,Logistique,40400.0
+2024-12-01,Logistique,40450.0
+2025-01-01,Logistique,40500.0
+2025-02-01,Logistique,40550.0
+2025-03-01,Logistique,40600.0
+2025-04-01,Logistique,40650.0
+2025-05-01,Logistique,40700.0
+2025-06-01,Logistique,40750.0
+2025-07-01,Logistique,40800.0
+2025-08-01,Logistique,40850.0
+2025-09-01,Logistique,40900.0
+2025-10-01,Logistique,40950.0
+2025-11-01,Logistique,41000.0
+2025-12-01,Logistique,41050.0
+2026-01-01,Logistique,41100.0
+2026-02-01,Logistique,41150.0
+2026-03-01,Logistique,41200.0
+2026-04-01,Logistique,41250.0
+2026-05-01,Logistique,41300.0
+2026-06-01,Logistique,41350.0
+2026-07-01,Logistique,41400.0
+2026-08-01,Logistique,41450.0
+2024-03-01,Administration,20000.0
+2024-04-01,Administration,20025.0
+2024-05-01,Administration,20050.0
+2024-06-01,Administration,20075.0
+2024-07-01,Administration,20100.0
+2024-08-01,Administration,20125.0
+2024-09-01,Administration,20150.0
+2024-10-01,Administration,20175.0
+2024-11-01,Administration,20200.0
+2024-12-01,Administration,20225.0
+2025-01-01,Administration,20250.0
+2025-02-01,Administration,20275.0
+2025-03-01,Administration,20300.0
+2025-04-01,Administration,20325.0
+2025-05-01,Administration,20350.0
+2025-06-01,Administration,20375.0
+2025-07-01,Administration,20400.0
+2025-08-01,Administration,20425.0
+2025-09-01,Administration,20450.0
+2025-10-01,Administration,20475.0
+2025-11-01,Administration,20500.0
+2025-12-01,Administration,20525.0
+2026-01-01,Administration,20550.0
+2026-02-01,Administration,20575.0
+2026-03-01,Administration,20600.0
+2026-04-01,Administration,20625.0
+2026-05-01,Administration,20650.0
+2026-06-01,Administration,20675.0
+2026-07-01,Administration,20700.0
+2026-08-01,Administration,20725.0

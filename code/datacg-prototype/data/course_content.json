@@ -1,0 +1,202 @@
+[
+  {
+    "partie": "PARTIE I",
+    "sous_titre": "Fondamentaux de la data science et du contrôle de gestion",
+    "chapitres": [
+      {
+        "titre": "Chapitre 1 — Introduction : pourquoi la data science pour les entreprises et professionnels sénégalais",
+        "extrait": "Il y a encore dix ans, parler de « data science » à Dakar, Thiès ou Saint-Louis relevait presque de la science-fiction pour la majorité des dirigeants d'entreprise. La donnée existait bien sûr — dans les cahiers de caisse, les tableurs Excel envoyés en pièce jointe le lundi matin, les rapports mensuels imprimés pour le comité de direction — mais elle restait une matière première brute, rarement transformée en décisio"
+      },
+      {
+        "titre": "Chapitre 2 — Qu'est-ce que la Data Science ? Définitions, disciplines connexes",
+        "extrait": "La data science, ou « science des données », est la discipline qui consiste à extraire de la connaissance et des décisions utiles à partir de données, en combinant trois grandes familles de compétences : les statistiques et les mathématiques appliquées, l'informatique et la programmation, et la connaissance du domaine métier (finance, agriculture, santé, marketing, etc.). On la représente souvent comme l'intersection"
+      },
+      {
+        "titre": "Chapitre 3 — Le contrôle de gestion à l'ère de la donnée",
+        "extrait": "Le contrôle de gestion, tel qu'enseigné classiquement, repose sur un triptyque : la prévision (élaboration du budget), le suivi (mesure des réalisations), et l'analyse des écarts (comparaison entre prévu et réalisé, recherche des causes). Ce triptyque reste pleinement pertinent, mais la manière de l'exercer change profondément sous l'effet de trois évolutions convergentes."
+      },
+      {
+        "titre": "Chapitre 4 — Panorama du contexte sénégalais : digitalisation, écosystème data et cadre légal",
+        "extrait": "Le Sénégal s'est engagé depuis plusieurs années dans une trajectoire de transformation numérique structurée par des documents de politique publique successifs — la Stratégie Sénégal Numérique (SN2025), inscrite dans la continuité du Plan Sénégal Émergent (PSE), puis les orientations portées dans le cadre de l'Agenda de transformation « Sénégal 2050 ». Ces stratégies visent notamment le développement des infrastructur"
+      },
+      {
+        "titre": "Chapitre 5 — Les métiers de la donnée et le profil du contrôleur de gestion augmenté",
+        "extrait": "Avant d'entrer dans le détail du processus de data science (Partie II), il est utile de clarifier les différents métiers qui interviennent, en pratique, dans un projet data en entreprise. Cette cartographie aide notamment à comprendre où se situe le contrôleur de gestion augmenté et avec quels profils il est amené à collaborer."
+      }
+    ]
+  },
+  {
+    "partie": "PARTIE II",
+    "sous_titre": "Le processus de la data science en entreprise",
+    "chapitres": [
+      {
+        "titre": "Chapitre 6 — Cadrage et compréhension du besoin métier",
+        "extrait": "L'erreur la plus fréquente et la plus coûteuse dans un projet de data science n'est pas une erreur technique — c'est un mauvais cadrage initial. Une équipe peut passer des semaines à construire un modèle statistiquement excellent qui, in fine, ne répond à aucune question que se pose réellement la direction. C'est pourquoi la première étape de tout projet, avant d'ouvrir un tableur ou un notebook Python, consiste à cl"
+      },
+      {
+        "titre": "Chapitre 7 — Collecte et sources de données en contexte sénégalais",
+        "extrait": "Avant d'envisager toute nouvelle collecte de données, un principe d'économie s'impose : recenser systématiquement les données déjà disponibles au sein de l'organisation. Dans une entreprise sénégalaise typique, ces données dorment souvent dans plusieurs systèmes non connectés entre eux : le logiciel de comptabilité, le logiciel de paie, le système de caisse des points de vente, les fichiers Excel de suivi commercial "
+      },
+      {
+        "titre": "Chapitre 8 — Qualité, gouvernance et éthique de la donnée",
+        "extrait": "Un principe bien connu en data science résume l'enjeu : « garbage in, garbage out » — des données de mauvaise qualité en entrée produiront inévitablement des résultats de mauvaise qualité en sortie, quelle que soit la sophistication du modèle utilisé. Il est donc essentiel de consacrer un temps significatif — souvent 60 à 80 % du temps total d'un projet data, un ratio largement documenté dans la littérature professio"
+      },
+      {
+        "titre": "Chapitre 9 — Préparation et nettoyage des données",
+        "extrait": "Une fois les données collectées, il est rare qu'elles soient directement exploitables. La préparation des données regroupe l'ensemble des opérations nécessaires pour les rendre propres, cohérentes et structurées en vue de l'analyse."
+      },
+      {
+        "titre": "Chapitre 10 — Analyse exploratoire des données et statistiques descriptives",
+        "extrait": "L'analyse exploratoire des données (Exploratory Data Analysis, EDA) est l'étape au cours de laquelle on cherche à comprendre la structure, les tendances et les particularités d'un jeu de données, avant de se lancer dans une modélisation prédictive. Elle combine statistiques descriptives et visualisations, et permet souvent de détecter des problèmes de qualité de données passés inaperçus lors du nettoyage initial, ain"
+      },
+      {
+        "titre": "Chapitre 11 — Modélisation : régression, classification, clustering",
+        "extrait": "On distingue classiquement deux grandes familles de modélisation en machine learning. L'apprentissage supervisé consiste à entraîner un modèle à partir de données pour lesquelles on connaît déjà la réponse recherchée (par exemple, des ventes passées dont on connaît le montant réel, ou des crédits passés dont on sait s'ils ont été remboursés ou non), afin de prédire cette réponse pour de nouvelles données. L'apprentis"
+      },
+      {
+        "titre": "Chapitre 12 — Machine learning et deep learning expliqués simplement",
+        "extrait": "Sans entrer dans les détails mathématiques, il est utile pour tout professionnel non technique de comprendre, au moins intuitivement, le principe général de l'apprentissage automatique. On fournit à l'algorithme un grand nombre d'exemples (les données d'entraînement), chacun composé de variables explicatives (les « features », par exemple l'âge d'un client, son ancienneté, son historique d'achat) et, en apprentissage"
+      },
+      {
+        "titre": "Chapitre 13 — Évaluation, validation et déploiement des modèles",
+        "extrait": "Comme évoqué au chapitre précédent, un modèle qui semble extrêmement performant sur les données utilisées pour son entraînement peut en réalité être en situation de surapprentissage, et se révéler décevant sur de nouvelles données. La pratique standard consiste donc à diviser le jeu de données disponible en au moins deux sous-ensembles : un ensemble d'entraînement (typiquement 70 à 80 % des données), utilisé pour aju"
+      },
+      {
+        "titre": "Chapitre 14 — Visualisation et restitution : dashboards et storytelling avec la donnée",
+        "extrait": "L'expérience montre qu'un travail analytique techniquement irréprochable peut échouer à influencer la décision s'il est mal restitué. La capacité à communiquer clairement des résultats data à une direction générale ou à des équipes opérationnelles, souvent non technique, est une compétence à part entière, tout aussi importante que la maîtrise technique elle-même."
+      },
+      {
+        "titre": "Chapitre 15 — Pilotage et industrialisation : MLOps et gouvernance continue",
+        "extrait": "De nombreuses initiatives data échouent non pas au moment de leur lancement, souvent porté par un enthousiasme initial fort, mais dans la durée, faute d'avoir prévu les mécanismes nécessaires à leur pérennisation. Ce chapitre aborde les principes du MLOps (contraction de Machine Learning et Operations), discipline qui vise à industrialiser et fiabiliser le cycle de vie des modèles de data science dans la durée, en le"
+      }
+    ]
+  },
+  {
+    "partie": "PARTIE III",
+    "sous_titre": "Principes fondamentaux pour développer son activité avec la data",
+    "chapitres": [
+      {
+        "titre": "Chapitre 16 — Construire une stratégie data pour son entreprise ou activité indépendante",
+        "extrait": "De nombreuses organisations sénégalaises abordent la data de façon opportuniste : un projet ponctuel ici, un tableau de bord là, sans vision d'ensemble. Cette approche produit rapidement des résultats disparates, des doublons d'effort, et surtout une incapacité à capitaliser d'un projet sur l'autre. Une stratégie data, même modeste, permet d'aligner les initiatives sur les priorités réelles de l'entreprise et d'organ"
+      },
+      {
+        "titre": "Chapitre 17 — Le contrôleur de gestion augmenté : du reporting au pilotage prédictif",
+        "extrait": "Ce chapitre s'adresse directement aux contrôleurs de gestion, analystes financiers et professionnels de la finance d'entreprise qui souhaitent faire évoluer leur pratique professionnelle vers les compétences décrites dans cet ouvrage. Contrairement à une idée reçue, cette évolution ne nécessite pas de reprendre des études d'ingénieur informatique : elle s'appuie sur un socle déjà largement acquis (comptabilité analyt"
+      },
+      {
+        "titre": "Chapitre 18 — Culture de la donnée et conduite du changement",
+        "extrait": "L'expérience de très nombreuses organisations, au Sénégal comme ailleurs, montre que l'échec des projets data tient rarement à des raisons purement techniques. Il tient bien plus souvent à une résistance au changement, à un manque d'adhésion des équipes, ou à une direction qui ne s'approprie pas réellement les enseignements des analyses produites. Construire une véritable culture de la donnée au sein d'une organisati"
+      },
+      {
+        "titre": "Chapitre 19 — Modèle économique : monétiser ses compétences data au Sénégal",
+        "extrait": "Au-delà de l'usage interne à une organisation, les compétences décrites dans cet ouvrage constituent également un actif professionnel valorisable de façon autonome, sous forme d'activité de conseil, de formation ou de développement de solutions, dans un marché sénégalais et ouest-africain où la demande de compétences data croît nettement plus vite que l'offre de professionnels qualifiés."
+      },
+      {
+        "titre": "Chapitre 20 — Outils et budget : solutions adaptées au contexte sénégalais",
+        "extrait": "Un principe essentiel, particulièrement important dans le contexte de contraintes budgétaires fréquentes des PME et institutions sénégalaises : il est tout à fait possible de mener une démarche data sérieuse et rigoureuse avec des outils entièrement gratuits ou à très faible coût, au moins dans les premières phases. L'investissement dans des outils propriétaires coûteux ne devient pertinent que lorsque le volume d'ac"
+      },
+      {
+        "titre": "Chapitre 21 — Financement, partenariats et écosystème entrepreneurial",
+        "extrait": "Que l'on souhaite développer une activité de conseil indépendante, une startup technologique, ou simplement bénéficier d'un accompagnement pour structurer un projet, le Sénégal dispose d'un écosystème entrepreneurial de plus en plus riche pour les porteurs de projets liés au numérique et à la donnée."
+      }
+    ]
+  },
+  {
+    "partie": "PARTIE IV",
+    "sous_titre": "Cas d'usage sectoriels au Sénégal",
+    "chapitres": [
+      {
+        "titre": "Chapitre 22 — Agriculture et agrobusiness",
+        "extrait": "L'agriculture demeure un pilier de l'économie sénégalaise et emploie une part très importante de la population active, en particulier dans les régions du bassin arachidier, de la vallée du fleuve Sénégal et de la Casamance. C'est aussi un secteur riche en données potentielles — climatiques, agronomiques, économiques — encore largement sous-exploitées faute d'outils et de compétences accessibles aux acteurs de terrain"
+      },
+      {
+        "titre": "Chapitre 23 — Banque, microfinance et mobile money",
+        "extrait": "Le secteur financier sénégalais, porté par un système bancaire structuré, un secteur de la microfinance particulièrement développé, et une adoption massive du mobile money, constitue l'un des secteurs les plus avancés dans l'exploitation de la donnée, en raison de la nature intrinsèquement numérique de ses opérations."
+      },
+      {
+        "titre": "Chapitre 24 — Commerce et distribution",
+        "extrait": "Le commerce sénégalais, historiquement dominé par des circuits traditionnels (marchés, boutiques de quartier), connaît une transformation progressive avec le développement de la grande distribution moderne, du commerce en ligne et des plateformes de livraison, générant des volumes croissants de données transactionnelles exploitables."
+      },
+      {
+        "titre": "Chapitre 25 — Santé",
+        "extrait": "Le secteur de la santé au Sénégal, structuré autour d'un réseau d'hôpitaux publics, de structures de santé communautaire et d'un secteur privé en développement, produit des volumes croissants de données — dossiers patients progressivement numérisés, données épidémiologiques, données de gestion hospitalière — dont l'exploitation analytique peut contribuer significativement à l'amélioration de l'accès et de la qualité "
+      },
+      {
+        "titre": "Chapitre 26 — Secteur public et collectivités locales",
+        "extrait": "Les administrations publiques et collectivités locales sénégalaises, dans le cadre du processus de décentralisation et de la stratégie nationale de digitalisation évoquée au chapitre 4, disposent d'un potentiel important d'amélioration de leur gestion par une exploitation plus systématique des données dont elles disposent déjà ou qu'elles pourraient collecter à coût raisonnable."
+      },
+      {
+        "titre": "Chapitre 27 — Éducation et formation",
+        "extrait": "Le secteur éducatif sénégalais, qui a connu une expansion importante de sa couverture scolaire au cours des dernières décennies, fait face à des enjeux persistants de qualité, d'équité territoriale et de rétention scolaire, sur lesquels une exploitation plus systématique des données disponibles peut apporter un éclairage précieux aux décideurs, qu'il s'agisse du ministère, des inspections d'académie, des établissemen"
+      },
+      {
+        "titre": "Chapitre 28 — Transport et logistique",
+        "extrait": "Le transport et la logistique conditionnent directement la compétitivité de l'économie sénégalaise, qu'il s'agisse du transport urbain à Dakar, confronté à une congestion croissante, du transport de marchandises entre les zones de production et les marchés de consommation ou d'exportation, ou de la logistique portuaire, le Port Autonome de Dakar constituant une infrastructure stratégique pour le Sénégal et plusieurs "
+      },
+      {
+        "titre": "Chapitre 29 — Télécommunications et énergie",
+        "extrait": "Les secteurs des télécommunications et de l'énergie comptent parmi les plus avancés au Sénégal en matière d'exploitation de la donnée, en raison des volumes considérables de données générées par leurs opérations quotidiennes (appels, connexions data, consommations électriques) et des investissements technologiques importants réalisés par les principaux opérateurs."
+      },
+      {
+        "titre": "Chapitre 30 — Tourisme et industries créatives",
+        "extrait": "Le tourisme, secteur historiquement important pour l'économie sénégalaise (Saly, la Petite Côte, le Delta du Saloum, l'île de Gorée, la Casamance), ainsi que les industries créatives et culturelles en plein essor (musique, mode, artisanat, événementiel), disposent d'un potentiel important encore peu exploité d'amélioration de leur performance par une meilleure exploitation des données disponibles."
+      },
+      {
+        "titre": "Chapitre 31 — PME/PMI : contrôle de gestion augmenté transversal",
+        "extrait": "Après neuf chapitres consacrés à des secteurs spécifiques, ce dernier chapitre de la Partie IV s'adresse plus largement à l'ensemble des petites et moyennes entreprises et industries sénégalaises, tous secteurs confondus, qui constituent l'écrasante majorité du tissu économique national et l'employeur principal de la population active hors secteur informel et agricole. Il synthétise, sous forme d'un tableau de bord d"
+      }
+    ]
+  },
+  {
+    "partie": "PARTIE V",
+    "sous_titre": "Vers l'action",
+    "chapitres": [
+      {
+        "titre": "Chapitre 32 — Feuille de route : lancer sa démarche data en 90 jours",
+        "extrait": "Les parties précédentes ont couvert l'ensemble du champ conceptuel, méthodologique et sectoriel de la data science appliquée au contexte sénégalais. Ce chapitre propose une traduction opérationnelle directe : un plan d'action concret sur 90 jours, découpé en trois phases de trente jours, permettant à un contrôleur de gestion, un dirigeant de PME ou un porteur de projet indépendant de passer de l'intention à l'action,"
+      },
+      {
+        "titre": "Chapitre 33 — Étude de cas fil rouge : une PME sénégalaise, de A à Z",
+        "extrait": "Pour illustrer de façon intégrée l'ensemble du processus décrit dans cet ouvrage, ce chapitre propose une étude de cas fil rouge complète, portant sur une entreprise fictive mais représentative, Teranga Distribution, PME de distribution de produits d'hygiène et d'entretien, employant 65 salariés, disposant d'un entrepôt central à Dakar et de trois dépôts régionaux (Thiès, Kaolack, Ziguinchor), et livrant environ 800 "
+      },
+      {
+        "titre": "Chapitre 34 — Ressources, formations et communautés",
+        "extrait": "La data science est un domaine en évolution technique rapide, et la formation initiale décrite dans cet ouvrage ne constitue qu'un point de départ. Ce chapitre recense, de façon non exhaustive, différentes catégories de ressources permettant au lecteur de poursuivre sa montée en compétence dans la durée."
+      },
+      {
+        "titre": "Chapitre 35 — Conclusion : la data au service du développement du Sénégal",
+        "extrait": "Au terme de cet ouvrage, il convient de resituer la démarche présentée dans une perspective plus large que la seule performance individuelle des entreprises et organisations qui l'adoptent. Le développement d'une culture de la donnée et de compétences analytiques largement diffusées au sein du tissu économique sénégalais constitue un enjeu de compétitivité nationale et de souveraineté économique dans une économie mon"
+      }
+    ]
+  },
+  {
+    "partie": "PARTIE VI",
+    "sous_titre": "Ateliers pratiques : de la donnée à l'application déployée",
+    "chapitres": [
+      {
+        "titre": "Chapitre 36 — Introduction aux ateliers pratiques et prise en main de Streamlit",
+        "extrait": "Les Parties II à IV de cet ouvrage ont présenté, chapitre après chapitre, chaque étape du processus de la data science et chaque grand type de cas d'usage sectoriel. Cette Partie VI adopte une approche complémentaire, résolument pratique : quatre ateliers complets, du premier import de données jusqu'à une application interactive fonctionnelle, permettant au lecteur de suivre — et de reproduire — l'intégralité de la d"
+      },
+      {
+        "titre": "Chapitre 37 — Atelier 1 : prévision des ventes journalières (régression) — Teranga Distribution",
+        "extrait": "Le point de départ est un historique de ventes journalières simulé pour les besoins de cet atelier, mais construit pour reproduire des régularités réalistes du secteur de la distribution au Sénégal : saisonnalité hebdomadaire, effet du Ramadan et de la Tabaski, rentrée scolaire, saison des pluies pénalisant certaines routes régionales. Le fichier couvre la période du 1er janvier 2023 au 30 juin 2025 pour les quatre d"
+      },
+      {
+        "titre": "Chapitre 38 — Atelier 2 : scoring crédit (classification) — Baobab Épargne",
+        "extrait": "Baobab Épargne est une institution de microfinance fictive, présentée en complément du cas fil rouge au chapitre 33, qui octroie des microcrédits à des commerçants, artisans, agriculteurs et prestataires de services dans six régions du Sénégal. À chaque demande de prêt, un agent de crédit doit décider d'accorder ou non le financement, avec un objectif double et parfois contradictoire : soutenir l'activité économique "
+      },
+      {
+        "titre": "Chapitre 39 — Atelier 3 : segmentation de la clientèle (clustering) — Teranga Distribution",
+        "extrait": "Contrairement aux deux ateliers précédents, celui-ci relève de l'apprentissage non supervisé (chapitre 11) : il n'existe pas de variable cible à prédire, mais un objectif de regroupement. Teranga Distribution livre 1 400 points de vente clients — épiceries de quartier, supérettes, kiosques, grossistes locaux — et souhaite adapter ses conditions commerciales, ses tournées de livraison et ses actions de fidélisation à "
+      },
+      {
+        "titre": "Chapitre 40 — Atelier 4 : prévision du rendement agricole (régression, données météo) — coopérative du bassin arachidier",
+        "extrait": "En écho au chapitre 22 (Agriculture et agrobusiness), ce dernier atelier applique la démarche de prévision à un cas d'usage agricole : une coopérative de producteurs d'arachide, de mil et de niébé dans le bassin arachidier (Kaolack, Fatick, Diourbel, Kaffrine) souhaite anticiper le rendement de ses parcelles à partir de données agronomiques et météorologiques, afin de cibler son appui technique (engrais, semences amé"
+      },
+      {
+        "titre": "Chapitre 41 — Déploiement en production : Streamlit Community Cloud et alternatives",
+        "extrait": "Les quatre ateliers précédents ont tous été exécutés, testés et capturés en écran sur une machine locale, via la commande streamlit run streamlitapp.py. Cette étape est indispensable pour développer et valider une application, mais elle ne suffit pas à la rendre utilisable par son destinataire final — la contrôleuse de gestion, l'agent de crédit, le technicien agricole — qui n'a ni les compétences ni la nécessité d'i"
+      }
+    ]
+  }
+]

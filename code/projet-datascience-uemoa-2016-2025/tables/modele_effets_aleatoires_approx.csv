@@ -1,0 +1,10 @@
+﻿variable,coefficient,erreur_standard,statistique,p_value
+constante,4.949837,0.714944,6.923388,0.0
+public_debt_gdp,-0.026084,0.014637,-1.782109,0.074731
+budget_balance_gdp,0.121177,0.062071,1.952214,0.050913
+inflation,-0.143942,0.043964,-3.27411,0.00106
+real_gdp_growth,-0.079747,0.052544,-1.517711,0.129087
+current_account_gdp,0.016898,0.032727,0.516327,0.605626
+interest_revenue,0.207975,0.035828,5.804769,0.0
+q4_weighted_maturity_years,0.231187,0.051278,4.508525,7e-06
+q4_coverage_ratio,-0.831738,0.143467,-5.797416,0.0

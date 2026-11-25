@@ -1,0 +1,121 @@
+﻿pays,iso3,scenario,annee,dette_pib,taux_interet,croissance,solde_primaire,dette_2025,statut_2025
+Bénin,BEN,Favorable,2026,50.52,2.3322,7.9567,-0.7107,52.547,Estimée par la source
+Bénin,BEN,Favorable,2027,48.5986,2.3322,7.9567,-0.7107,52.547,Estimée par la source
+Bénin,BEN,Favorable,2028,46.7773,2.3322,7.9567,-0.7107,52.547,Estimée par la source
+Bénin,BEN,Favorable,2029,45.0509,2.3322,7.9567,-0.7107,52.547,Estimée par la source
+Bénin,BEN,Favorable,2030,43.4144,2.3322,7.9567,-0.7107,52.547,Estimée par la source
+Bénin,BEN,Central,2026,52.7154,3.3322,6.4567,-1.7107,52.547,Estimée par la source
+Bénin,BEN,Central,2027,52.8789,3.3322,6.4567,-1.7107,52.547,Estimée par la source
+Bénin,BEN,Central,2028,53.0376,3.3322,6.4567,-1.7107,52.547,Estimée par la source
+Bénin,BEN,Central,2029,53.1916,3.3322,6.4567,-1.7107,52.547,Estimée par la source
+Bénin,BEN,Central,2030,53.3411,3.3322,6.4567,-1.7107,52.547,Estimée par la source
+Bénin,BEN,Défavorable,2026,56.6981,5.3322,4.4567,-3.7107,52.547,Estimée par la source
+Bénin,BEN,Défavorable,2027,60.884,5.3322,4.4567,-3.7107,52.547,Estimée par la source
+Bénin,BEN,Défavorable,2028,65.1049,5.3322,4.4567,-3.7107,52.547,Estimée par la source
+Bénin,BEN,Défavorable,2029,69.3613,5.3322,4.4567,-3.7107,52.547,Estimée par la source
+Bénin,BEN,Défavorable,2030,73.6533,5.3322,4.4567,-3.7107,52.547,Estimée par la source
+Burkina Faso,BFA,Favorable,2026,51.5759,3.3806,5.415,-2.381,50.163,Estimée par la source
+Burkina Faso,BFA,Favorable,2027,52.9615,3.3806,5.415,-2.381,50.163,Estimée par la source
+Burkina Faso,BFA,Favorable,2028,54.3204,3.3806,5.415,-2.381,50.163,Estimée par la source
+Burkina Faso,BFA,Favorable,2029,55.653,3.3806,5.415,-2.381,50.163,Estimée par la source
+Burkina Faso,BFA,Favorable,2030,56.96,3.3806,5.415,-2.381,50.163,Estimée par la source
+Burkina Faso,BFA,Central,2026,53.7687,4.3806,3.915,-3.381,50.163,Estimée par la source
+Burkina Faso,BFA,Central,2027,57.3906,4.3806,3.915,-3.381,50.163,Estimée par la source
+Burkina Faso,BFA,Central,2028,61.0288,4.3806,3.915,-3.381,50.163,Estimée par la source
+Burkina Faso,BFA,Central,2029,64.6832,4.3806,3.915,-3.381,50.163,Estimée par la source
+Burkina Faso,BFA,Central,2030,68.354,4.3806,3.915,-3.381,50.163,Estimée par la source
+Burkina Faso,BFA,Défavorable,2026,57.742,6.3806,1.915,-5.381,50.163,Estimée par la source
+Burkina Faso,BFA,Défavorable,2027,65.653,6.3806,1.915,-5.381,50.163,Estimée par la source
+Burkina Faso,BFA,Défavorable,2028,73.9107,6.3806,1.915,-5.381,50.163,Estimée par la source
+Burkina Faso,BFA,Défavorable,2029,82.5302,6.3806,1.915,-5.381,50.163,Estimée par la source
+Burkina Faso,BFA,Défavorable,2030,91.5274,6.3806,1.915,-5.381,50.163,Estimée par la source
+Côte d'Ivoire,CIV,Favorable,2026,56.5265,4.0598,7.75,-0.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Favorable,2027,54.979,4.0598,7.75,-0.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Favorable,2028,53.4844,4.0598,7.75,-0.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Favorable,2029,52.041,4.0598,7.75,-0.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Favorable,2030,50.647,4.0598,7.75,-0.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Central,2026,58.8662,5.0598,6.25,-1.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Central,2027,59.5951,5.0598,6.25,-1.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Central,2028,60.3159,5.0598,6.25,-1.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Central,2029,61.0285,5.0598,6.25,-1.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Central,2030,61.7332,5.0598,6.25,-1.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Défavorable,2026,63.0841,7.0598,4.25,-3.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Défavorable,2027,68.1727,7.0598,4.25,-3.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Défavorable,2028,73.3984,7.0598,4.25,-3.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Défavorable,2029,78.765,7.0598,4.25,-3.3883,58.129,Estimée par la source
+Côte d'Ivoire,CIV,Défavorable,2030,84.2763,7.0598,4.25,-3.3883,58.129,Estimée par la source
+Guinée-Bissau,GNB,Favorable,2026,79.0381,3.0544,6.5,-2.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Favorable,2027,78.6947,3.0544,6.5,-2.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Favorable,2028,78.3623,3.0544,6.5,-2.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Favorable,2029,78.0408,3.0544,6.5,-2.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Favorable,2030,77.7296,3.0544,6.5,-2.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Central,2026,81.8917,4.0544,5.0,-3.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Central,2027,84.3679,4.0544,5.0,-3.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Central,2028,86.8218,4.0544,5.0,-3.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Central,2029,89.2536,4.0544,5.0,-3.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Central,2030,91.6635,4.0544,5.0,-3.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Défavorable,2026,86.961,6.0544,3.0,-5.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Défavorable,2027,94.7535,6.0544,3.0,-5.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Défavorable,2028,102.7771,6.0544,3.0,-5.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Défavorable,2029,111.0386,6.0544,3.0,-5.2137,79.393,Estimée par la source
+Guinée-Bissau,GNB,Défavorable,2030,119.545,6.0544,3.0,-5.2137,79.393,Estimée par la source
+Mali,MLI,Favorable,2026,50.355,2.2967,6.1523,-0.503,51.731,Estimée par la source
+Mali,MLI,Favorable,2027,49.0291,2.2967,6.1523,-0.503,51.731,Estimée par la source
+Mali,MLI,Favorable,2028,47.7512,2.2967,6.1523,-0.503,51.731,Estimée par la source
+Mali,MLI,Favorable,2029,46.5198,2.2967,6.1523,-0.503,51.731,Estimée par la source
+Mali,MLI,Favorable,2030,45.3332,2.2967,6.1523,-0.503,51.731,Estimée par la source
+Mali,MLI,Central,2026,52.5639,3.2967,4.6523,-1.503,51.731,Estimée par la source
+Mali,MLI,Central,2027,53.386,3.2967,4.6523,-1.503,51.731,Estimée par la source
+Mali,MLI,Central,2028,54.1975,3.2967,4.6523,-1.503,51.731,Estimée par la source
+Mali,MLI,Central,2029,54.9984,3.2967,4.6523,-1.503,51.731,Estimée par la source
+Mali,MLI,Central,2030,55.789,3.2967,4.6523,-1.503,51.731,Estimée par la source
+Mali,MLI,Défavorable,2026,56.5666,5.2967,2.6523,-3.503,51.731,Estimée par la source
+Mali,MLI,Défavorable,2027,61.5268,5.2967,2.6523,-3.503,51.731,Estimée par la source
+Mali,MLI,Défavorable,2028,66.6147,5.2967,2.6523,-3.503,51.731,Estimée par la source
+Mali,MLI,Défavorable,2029,71.8338,5.2967,2.6523,-3.503,51.731,Estimée par la source
+Mali,MLI,Défavorable,2030,77.1872,5.2967,2.6523,-3.503,51.731,Estimée par la source
+Niger,NER,Favorable,2026,42.8717,2.6376,7.9207,-1.602,43.394,Estimée par la source
+Niger,NER,Favorable,2027,42.375,2.6376,7.9207,-1.602,43.394,Estimée par la source
+Niger,NER,Favorable,2028,41.9027,2.6376,7.9207,-1.602,43.394,Estimée par la source
+Niger,NER,Favorable,2029,41.4534,2.6376,7.9207,-1.602,43.394,Estimée par la source
+Niger,NER,Favorable,2030,41.0261,2.6376,7.9207,-1.602,43.394,Estimée par la source
+Niger,NER,Central,2026,44.8612,3.6376,6.4207,-2.602,43.394,Estimée par la source
+Niger,NER,Central,2027,46.29,3.6376,6.4207,-2.602,43.394,Estimée par la source
+Niger,NER,Central,2028,47.6815,3.6376,6.4207,-2.602,43.394,Estimée par la source
+Niger,NER,Central,2029,49.0365,3.6376,6.4207,-2.602,43.394,Estimée par la source
+Niger,NER,Central,2030,50.3562,3.6376,6.4207,-2.602,43.394,Estimée par la source
+Niger,NER,Défavorable,2026,48.5017,5.6376,4.4207,-4.602,43.394,Estimée par la source
+Niger,NER,Défavorable,2027,53.669,5.6376,4.4207,-4.602,43.394,Estimée par la source
+Niger,NER,Défavorable,2028,58.8965,5.6376,4.4207,-4.602,43.394,Estimée par la source
+Niger,NER,Défavorable,2029,64.1849,5.6376,4.4207,-4.602,43.394,Estimée par la source
+Niger,NER,Défavorable,2030,69.5349,5.6376,4.4207,-4.602,43.394,Estimée par la source
+Sénégal,SEN,Favorable,2026,111.818,2.909,7.9747,-5.612,111.434,Estimée par la source
+Sénégal,SEN,Favorable,2027,112.1841,2.909,7.9747,-5.612,111.434,Estimée par la source
+Sénégal,SEN,Favorable,2028,112.5329,2.909,7.9747,-5.612,111.434,Estimée par la source
+Sénégal,SEN,Favorable,2029,112.8654,2.909,7.9747,-5.612,111.434,Estimée par la source
+Sénégal,SEN,Favorable,2030,113.1823,2.909,7.9747,-5.612,111.434,Estimée par la source
+Sénégal,SEN,Central,2026,115.3608,3.909,6.4747,-6.612,111.434,Estimée par la source
+Sénégal,SEN,Central,2027,119.193,3.909,6.4747,-6.612,111.434,Estimée par la source
+Sénégal,SEN,Central,2028,122.9329,3.909,6.4747,-6.612,111.434,Estimée par la source
+Sénégal,SEN,Central,2029,126.5827,3.909,6.4747,-6.612,111.434,Estimée par la source
+Sénégal,SEN,Central,2030,130.1445,3.909,6.4747,-6.612,111.434,Estimée par la source
+Sénégal,SEN,Défavorable,2026,121.5759,5.909,4.4747,-8.612,111.434,Estimée par la source
+Sénégal,SEN,Défavorable,2027,131.857,5.909,4.4747,-8.612,111.434,Estimée par la source
+Sénégal,SEN,Défavorable,2028,142.2793,5.909,4.4747,-8.612,111.434,Estimée par la source
+Sénégal,SEN,Défavorable,2029,152.8446,5.909,4.4747,-8.612,111.434,Estimée par la source
+Sénégal,SEN,Défavorable,2030,163.555,5.909,4.4747,-8.612,111.434,Estimée par la source
+Togo,TGO,Favorable,2026,68.2838,3.2021,6.9,-1.188,69.5,Estimée par la source
+Togo,TGO,Favorable,2027,67.1098,3.2021,6.9,-1.188,69.5,Estimée par la source
+Togo,TGO,Favorable,2028,65.9763,3.2021,6.9,-1.188,69.5,Estimée par la source
+Togo,TGO,Favorable,2029,64.882,3.2021,6.9,-1.188,69.5,Estimée par la source
+Togo,TGO,Favorable,2030,63.8256,3.2021,6.9,-1.188,69.5,Estimée par la source
+Togo,TGO,Central,2026,70.8981,4.2021,5.4,-2.188,69.5,Estimée par la source
+Togo,TGO,Central,2027,72.2803,4.2021,5.4,-2.188,69.5,Estimée par la source
+Togo,TGO,Central,2028,73.6469,4.2021,5.4,-2.188,69.5,Estimée par la source
+Togo,TGO,Central,2029,74.9978,4.2021,5.4,-2.188,69.5,Estimée par la source
+Togo,TGO,Central,2030,76.3335,4.2021,5.4,-2.188,69.5,Estimée par la source
+Togo,TGO,Défavorable,2026,75.5714,6.2021,3.4,-4.188,69.5,Estimée par la source
+Togo,TGO,Défavorable,2027,81.8074,6.2021,3.4,-4.188,69.5,Estimée par la source
+Togo,TGO,Défavorable,2028,88.2123,6.2021,3.4,-4.188,69.5,Estimée par la source
+Togo,TGO,Défavorable,2029,94.7908,6.2021,3.4,-4.188,69.5,Estimée par la source
+Togo,TGO,Défavorable,2030,101.5476,6.2021,3.4,-4.188,69.5,Estimée par la source

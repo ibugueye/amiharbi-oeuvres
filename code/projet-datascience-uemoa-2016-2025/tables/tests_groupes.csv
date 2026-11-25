@@ -1,0 +1,4 @@
+﻿groupe,n_1,moyenne_1,n_0,moyenne_0,difference,t_stat,t_pvalue,mannwhitney_stat,mannwhitney_pvalue
+COVID,15,2.3219,50,3.6799,-1.358,-3.3766,0.0028,182.0,0.0027
+Durcissement monétaire mondial,20,3.4314,45,3.3376,0.0938,0.242,0.8102,467.0,0.8146
+Coup d'État,2,2.8883,63,3.3817,-0.4934,-1.3655,0.3195,43.0,0.4865

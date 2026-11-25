@@ -1,0 +1,9 @@
+﻿pays,iso3,n,spread_moyen,ecart_type,minimum,maximum
+Côte d'Ivoire,CIV,9,1.978,1.1416,0.5855,4.1716
+Sénégal,SEN,8,2.8501,0.7943,1.9548,3.7779
+Niger,NER,8,3.3056,2.2385,0.6687,6.8915
+Bénin,BEN,6,3.3141,1.4522,1.2312,5.5073
+Burkina Faso,BFA,8,3.5244,1.0574,1.6003,4.835
+Mali,MLI,9,3.7648,0.7627,2.5754,4.8799
+Togo,TGO,8,4.0321,0.6108,2.9398,4.76
+Guinée-Bissau,GNB,9,4.1727,1.6622,0.7,6.099

@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+statsmodels
+scikit-learn
+reportlab
+nbformat

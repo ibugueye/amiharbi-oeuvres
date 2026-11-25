@@ -1,0 +1,15 @@
+﻿modele,validation,n_test,mae,rmse,r2
+Baseline moyenne,Leave-one-country-out,65,1.1833,1.4599,-0.0806
+Régression linéaire,Leave-one-country-out,65,1.4353,1.7186,-0.4975
+Ridge,Leave-one-country-out,65,0.9264,1.1325,0.3498
+ElasticNet,Leave-one-country-out,65,0.9473,1.1556,0.3229
+Random Forest,Leave-one-country-out,65,0.9539,1.1685,0.3078
+Gradient Boosting,Leave-one-country-out,65,0.9211,1.1642,0.3129
+Extra Trees,Leave-one-country-out,65,1.0008,1.2166,0.2497
+Baseline moyenne,Validation temporelle 2023-2025,21,1.4016,1.7265,-0.8448
+Régression linéaire,Validation temporelle 2023-2025,21,2.4333,2.9699,-4.4588
+Ridge,Validation temporelle 2023-2025,21,1.0946,1.4648,-0.3279
+ElasticNet,Validation temporelle 2023-2025,21,1.4491,1.8212,-1.0527
+Random Forest,Validation temporelle 2023-2025,21,1.5789,1.9913,-1.4539
+Gradient Boosting,Validation temporelle 2023-2025,21,1.6662,1.9796,-1.4254
+Extra Trees,Validation temporelle 2023-2025,21,1.8418,2.2056,-2.0107

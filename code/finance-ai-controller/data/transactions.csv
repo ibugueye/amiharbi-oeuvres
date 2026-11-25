@@ -1,0 +1,2135 @@
+transaction_id,date,cost_center,amount,vendor
+TXN-100916,2024-03-02,Ventes,3897.49,Fournisseur A
+TXN-100004,2024-03-03,Marketing,5393.68,Fournisseur E
+TXN-100606,2024-03-03,Ressources Humaines,6578.85,Fournisseur B
+TXN-101228,2024-03-05,R&D,5854.17,Fournisseur B
+TXN-100914,2024-03-06,Ventes,9089.89,Fournisseur C
+TXN-100911,2024-03-06,Ventes,5123.57,Fournisseur A
+TXN-100012,2024-03-07,Marketing,1436.53,Fournisseur C
+TXN-100609,2024-03-07,Ressources Humaines,8257.75,Fournisseur D
+TXN-101231,2024-03-07,R&D,11346.64,Interne
+TXN-101818,2024-03-08,Administration,659.89,Fournisseur A
+TXN-101539,2024-03-08,Logistique,18937.19,Fournisseur B
+TXN-101225,2024-03-08,R&D,19955.49,Fournisseur B
+TXN-100002,2024-03-08,Marketing,1038.87,Fournisseur A
+TXN-100610,2024-03-09,Ressources Humaines,630.82,Fournisseur B
+TXN-100918,2024-03-09,Ventes,15047.09,Fournisseur B
+TXN-101535,2024-03-10,Logistique,13038.18,Interne
+TXN-100608,2024-03-10,Ressources Humaines,5410.64,Interne
+TXN-100292,2024-03-10,IT & Infrastructure,4486.14,Fournisseur C
+TXN-100907,2024-03-11,Ventes,8767.21,Fournisseur C
+TXN-100910,2024-03-11,Ventes,609.59,Fournisseur D
+TXN-100008,2024-03-11,Marketing,3885.84,Fournisseur A
+TXN-101540,2024-03-11,Logistique,2199.34,Fournisseur E
+TXN-100604,2024-03-12,Ressources Humaines,1952.0,Interne
+TXN-101819,2024-03-13,Administration,1962.18,Interne
+TXN-100001,2024-03-13,Marketing,8854.53,Fournisseur C
+TXN-100605,2024-03-14,Ressources Humaines,740.74,Fournisseur E
+TXN-100295,2024-03-14,IT & Infrastructure,3796.06,Fournisseur C
+TXN-101227,2024-03-16,R&D,545.58,Interne
+TXN-100003,2024-03-16,Marketing,320.94,Fournisseur E
+TXN-101230,2024-03-16,R&D,15878.48,Fournisseur C
+TXN-100601,2024-03-16,Ressources Humaines,26.64,Fournisseur A
+TXN-100913,2024-03-16,Ventes,1385.94,Interne
+TXN-100912,2024-03-16,Ventes,152.82,Interne
+TXN-100291,2024-03-16,IT & Infrastructure,36863.84,Fournisseur A
+TXN-100603,2024-03-17,Ressources Humaines,227.75,Interne
+TXN-101536,2024-03-18,Logistique,3150.0,Fournisseur B
+TXN-101821,2024-03-18,Administration,2461.71,Fournisseur E
+TXN-100915,2024-03-18,Ventes,618.86,Fournisseur C
+TXN-100006,2024-03-19,Marketing,11600.4,Fournisseur A
+TXN-101537,2024-03-21,Logistique,2902.55,Fournisseur D
+TXN-100908,2024-03-21,Ventes,7430.81,Interne
+TXN-101232,2024-03-22,R&D,3353.47,Interne
+TXN-100007,2024-03-22,Marketing,294.42,Interne
+TXN-101538,2024-03-23,Logistique,1525.61,Fournisseur A
+TXN-100011,2024-03-23,Marketing,6428.36,Interne
+TXN-100005,2024-03-24,Marketing,5235.13,Fournisseur B
+TXN-101226,2024-03-24,R&D,21631.35,Interne
+TXN-100600,2024-03-24,Ressources Humaines,3358.52,Interne
+TXN-100296,2024-03-25,IT & Infrastructure,4649.55,Fournisseur E
+TXN-100294,2024-03-25,IT & Infrastructure,25796.32,Fournisseur C
+TXN-101229,2024-03-25,R&D,799.02,Fournisseur C
+TXN-101822,2024-03-26,Administration,9536.69,Fournisseur B
+TXN-100602,2024-03-26,Ressources Humaines,5394.61,Fournisseur E
+TXN-100010,2024-03-26,Marketing,4043.5,Interne
+TXN-101824,2024-03-27,Administration,1402.4,Fournisseur A
+TXN-100917,2024-03-27,Ventes,2820.29,Fournisseur D
+TXN-100293,2024-03-28,IT & Infrastructure,7109.11,Fournisseur D
+TXN-100607,2024-03-28,Ressources Humaines,332.47,Fournisseur B
+TXN-100909,2024-03-28,Ventes,939.74,Fournisseur C
+TXN-100009,2024-03-28,Marketing,261.53,Fournisseur C
+TXN-101820,2024-03-28,Administration,4575.99,Fournisseur D
+TXN-101823,2024-03-28,Administration,1061.61,Fournisseur D
+TXN-101835,2024-04-02,Administration,76.62,Interne
+TXN-100625,2024-04-03,Ressources Humaines,808.59,Fournisseur B
+TXN-101831,2024-04-03,Administration,6142.22,Fournisseur B
+TXN-100617,2024-04-04,Ressources Humaines,2386.24,Fournisseur A
+TXN-101244,2024-04-04,R&D,9294.32,Fournisseur C
+TXN-100017,2024-04-04,Marketing,6269.59,Fournisseur B
+TXN-100611,2024-04-05,Ressources Humaines,3693.81,Fournisseur A
+TXN-101246,2024-04-05,R&D,7082.74,Fournisseur E
+TXN-101827,2024-04-05,Administration,2130.93,Fournisseur D
+TXN-100015,2024-04-06,Marketing,3439.52,Interne
+TXN-101825,2024-04-06,Administration,122.41,Fournisseur A
+TXN-101550,2024-04-06,Logistique,3702.68,Fournisseur B
+TXN-100299,2024-04-06,IT & Infrastructure,1904.93,Fournisseur C
+TXN-101834,2024-04-06,Administration,695.94,Fournisseur B
+TXN-101829,2024-04-07,Administration,4220.13,Fournisseur A
+TXN-100615,2024-04-07,Ressources Humaines,815.14,Fournisseur E
+TXN-100022,2024-04-08,Marketing,2848.66,Interne
+TXN-100620,2024-04-09,Ressources Humaines,1651.92,Fournisseur E
+TXN-100301,2024-04-09,IT & Infrastructure,15195.97,Fournisseur A
+TXN-100922,2024-04-10,Ventes,21650.15,Fournisseur A
+TXN-100298,2024-04-10,IT & Infrastructure,6082.46,Fournisseur B
+TXN-101243,2024-04-10,R&D,39.07,Fournisseur D
+TXN-101234,2024-04-10,R&D,2097.68,Fournisseur D
+TXN-100618,2024-04-10,Ressources Humaines,748.33,Fournisseur A
+TXN-101836,2024-04-11,Administration,3695.81,Fournisseur C
+TXN-100921,2024-04-11,Ventes,927.21,Fournisseur B
+TXN-100622,2024-04-12,Ressources Humaines,5328.11,Fournisseur D
+TXN-100305,2024-04-13,IT & Infrastructure,6107.37,Fournisseur E
+TXN-100019,2024-04-13,Marketing,4080.27,Interne
+TXN-101238,2024-04-13,R&D,10062.86,Fournisseur B
+TXN-101241,2024-04-13,R&D,273.1,Interne
+TXN-101245,2024-04-13,R&D,1673.9,Fournisseur E
+TXN-100919,2024-04-13,Ventes,11322.8,Fournisseur C
+TXN-101247,2024-04-13,R&D,7917.73,Fournisseur D
+TXN-100306,2024-04-14,IT & Infrastructure,3837.81,Fournisseur E
+TXN-101240,2024-04-14,R&D,617.45,Fournisseur E
+TXN-101826,2024-04-14,Administration,999.54,Fournisseur B
+TXN-101543,2024-04-15,Logistique,3281.41,Fournisseur D
+TXN-101546,2024-04-15,Logistique,10065.97,Fournisseur D
+TXN-101548,2024-04-15,Logistique,3109.01,
+TXN-101242,2024-04-16,R&D,1089.07,Fournisseur B
+TXN-100297,2024-04-16,IT & Infrastructure,6082.29,Fournisseur B
+TXN-101828,2024-04-17,Administration,225.14,Fournisseur A
+TXN-100013,2024-04-17,Marketing,1589.61,Interne
+TXN-100613,2024-04-17,Ressources Humaines,3075.12,Interne
+TXN-100302,2024-04-17,IT & Infrastructure,7108.36,Fournisseur B
+TXN-101545,2024-04-18,Logistique,9152.19,Fournisseur C
+TXN-100923,2024-04-18,Ventes,5145.15,Fournisseur A
+TXN-100623,2024-04-19,Ressources Humaines,1391.65,Fournisseur E
+TXN-100016,2024-04-19,Marketing,11187.24,Interne
+TXN-101237,2024-04-19,R&D,5418.33,
+TXN-101233,2024-04-19,R&D,7765.02,Fournisseur C
+TXN-101830,2024-04-20,Administration,1898.54,Fournisseur C
+TXN-101833,2024-04-20,Administration,35.82,Fournisseur C
+TXN-100614,2024-04-21,Ressources Humaines,3578.56,Fournisseur C
+TXN-100612,2024-04-21,Ressources Humaines,361.6,Fournisseur A
+TXN-101547,2024-04-21,Logistique,4426.04,Fournisseur D
+TXN-101235,2024-04-22,R&D,75.21,Fournisseur B
+TXN-101239,2024-04-22,R&D,420.37,Fournisseur A
+TXN-100018,2024-04-22,Marketing,2105.49,Interne
+TXN-100304,2024-04-23,IT & Infrastructure,3168.28,Fournisseur D
+TXN-100303,2024-04-23,IT & Infrastructure,6392.97,Fournisseur D
+TXN-101542,2024-04-23,Logistique,1303.54,Fournisseur E
+TXN-100020,2024-04-24,Marketing,5677.28,Fournisseur C
+TXN-100621,2024-04-24,Ressources Humaines,475.07,Fournisseur B
+TXN-100616,2024-04-24,Ressources Humaines,3220.87,Fournisseur D
+TXN-101541,2024-04-25,Logistique,2521.73,Fournisseur A
+TXN-100624,2024-04-25,Ressources Humaines,2676.31,Fournisseur E
+TXN-100300,2024-04-25,IT & Infrastructure,4471.03,Fournisseur A
+TXN-100619,2024-04-25,Ressources Humaines,2404.31,Fournisseur B
+TXN-100021,2024-04-26,Marketing,3042.66,Fournisseur B
+TXN-101544,2024-04-26,Logistique,2108.0,Fournisseur D
+TXN-101549,2024-04-26,Logistique,2472.3,Fournisseur E
+TXN-101236,2024-04-27,R&D,15624.19,Fournisseur C
+TXN-100014,2024-04-27,Marketing,6064.55,Fournisseur C
+TXN-101832,2024-04-28,Administration,101.82,Fournisseur B
+TXN-100920,2024-04-28,Ventes,11660.28,Fournisseur C
+TXN-100026,2024-05-02,Marketing,9271.32,Fournisseur C
+TXN-101560,2024-05-03,Logistique,914.48,Fournisseur B
+TXN-100309,2024-05-03,IT & Infrastructure,6892.89,Fournisseur A
+TXN-100032,2024-05-03,Marketing,2513.63,Fournisseur E
+TXN-101838,2024-05-03,Administration,2153.92,Fournisseur D
+TXN-100931,2024-05-04,Ventes,4266.38,Fournisseur B
+TXN-100630,2024-05-04,Ressources Humaines,1417.0,Fournisseur C
+TXN-100928,2024-05-04,Ventes,7442.67,Fournisseur E
+TXN-101556,2024-05-05,Logistique,939.56,Fournisseur C
+TXN-100626,2024-05-06,Ressources Humaines,1239.76,Fournisseur D
+TXN-100318,2024-05-06,IT & Infrastructure,14916.45,Fournisseur A
+TXN-100321,2024-05-06,IT & Infrastructure,110.04,Fournisseur A
+TXN-101839,2024-05-06,Administration,2923.05,Fournisseur C
+TXN-101257,2024-05-07,R&D,6250.41,Fournisseur A
+TXN-100023,2024-05-07,Marketing,49.05,Fournisseur A
+TXN-100028,2024-05-07,Marketing,659.06,Fournisseur B
+TXN-101248,2024-05-07,R&D,252.73,Fournisseur A
+TXN-100031,2024-05-08,Marketing,300.79,Interne
+TXN-100317,2024-05-08,IT & Infrastructure,42.22,Fournisseur C
+TXN-101561,2024-05-08,Logistique,12377.94,Interne
+TXN-100631,2024-05-08,Ressources Humaines,4382.71,Fournisseur C
+TXN-101563,2024-05-09,Logistique,5666.76,Fournisseur A
+TXN-100319,2024-05-09,IT & Infrastructure,214.39,Fournisseur A
+TXN-100033,2024-05-09,Marketing,3192.37,Fournisseur E
+TXN-100034,2024-05-09,Marketing,3498.56,Fournisseur C
+TXN-100307,2024-05-09,IT & Infrastructure,1562.49,Fournisseur D
+TXN-101249,2024-05-10,R&D,5314.4,Fournisseur D
+TXN-100025,2024-05-10,Marketing,3051.32,Fournisseur D
+TXN-100926,2024-05-10,Ventes,1375.05,Fournisseur A
+TXN-101252,2024-05-10,R&D,7821.61,Fournisseur B
+TXN-101250,2024-05-10,R&D,23336.34,Fournisseur B
+TXN-100629,2024-05-11,Ressources Humaines,4577.7,Fournisseur A
+TXN-101840,2024-05-12,Administration,1887.48,Interne
+TXN-101558,2024-05-12,Logistique,2890.46,Fournisseur B
+TXN-101255,2024-05-12,R&D,9960.18,Fournisseur A
+TXN-101553,2024-05-12,Logistique,845.78,Fournisseur E
+TXN-100632,2024-05-13,Ressources Humaines,2833.78,Fournisseur D
+TXN-100029,2024-05-13,Marketing,922.91,Fournisseur E
+TXN-100027,2024-05-13,Marketing,1307.57,Fournisseur E
+TXN-101253,2024-05-13,R&D,3175.82,Fournisseur A
+TXN-100320,2024-05-13,IT & Infrastructure,3052.7,Fournisseur E
+TXN-101564,2024-05-14,Logistique,145.53,Fournisseur E
+TXN-101251,2024-05-14,R&D,63.92,Fournisseur D
+TXN-101562,2024-05-14,Logistique,1474.0,Fournisseur A
+TXN-100314,2024-05-14,IT & Infrastructure,7120.3,Fournisseur B
+TXN-101559,2024-05-14,Logistique,5082.58,Interne
+TXN-100316,2024-05-15,IT & Infrastructure,3190.26,Fournisseur C
+TXN-101254,2024-05-15,R&D,2134.0,Fournisseur E
+TXN-101842,2024-05-16,Administration,8026.75,Fournisseur D
+TXN-101552,2024-05-17,Logistique,606.25,Interne
+TXN-100036,2024-05-17,Marketing,4888.07,Fournisseur D
+TXN-100024,2024-05-17,Marketing,388.32,Interne
+TXN-101565,2024-05-17,Logistique,2751.94,Fournisseur E
+TXN-101551,2024-05-18,Logistique,791.0,Fournisseur C
+TXN-100311,2024-05-19,IT & Infrastructure,1284.8,Fournisseur C
+TXN-100035,2024-05-19,Marketing,12320.48,Fournisseur A
+TXN-101256,2024-05-21,R&D,4598.51,Fournisseur A
+TXN-101837,2024-05-21,Administration,3822.63,Interne
+TXN-100930,2024-05-22,Ventes,7658.61,Fournisseur A
+TXN-100312,2024-05-22,IT & Infrastructure,241.76,Fournisseur A
+TXN-101557,2024-05-22,Logistique,2166.8,Interne
+TXN-100924,2024-05-22,Ventes,10864.75,Interne
+TXN-100308,2024-05-23,IT & Infrastructure,10326.41,Fournisseur B
+TXN-100925,2024-05-23,Ventes,4074.48,Interne
+TXN-100310,2024-05-25,IT & Infrastructure,1448.29,Fournisseur A
+TXN-100030,2024-05-25,Marketing,838.42,Fournisseur A
+TXN-101258,2024-05-25,R&D,1.38,Fournisseur E
+TXN-100627,2024-05-25,Ressources Humaines,1354.94,Fournisseur D
+TXN-101841,2024-05-25,Administration,2274.68,Fournisseur C
+TXN-100313,2024-05-26,IT & Infrastructure,3329.23,Interne
+TXN-101554,2024-05-26,Logistique,3593.28,Interne
+TXN-100633,2024-05-27,Ressources Humaines,8994.15,Fournisseur E
+TXN-100628,2024-05-27,Ressources Humaines,3067.47,Fournisseur A
+TXN-100927,2024-05-27,Ventes,8304.22,Fournisseur C
+TXN-101555,2024-05-28,Logistique,625.44,Fournisseur C
+TXN-100929,2024-05-28,Ventes,4510.5,Fournisseur C
+TXN-100315,2024-05-28,IT & Infrastructure,1329.8,Fournisseur B
+TXN-101268,2024-06-02,R&D,15703.57,Fournisseur B
+TXN-101843,2024-06-02,Administration,785.8,Fournisseur E
+TXN-100638,2024-06-02,Ressources Humaines,10339.51,Fournisseur D
+TXN-100937,2024-06-03,Ventes,2460.29,Fournisseur C
+TXN-100940,2024-06-03,Ventes,884.63,Fournisseur A
+TXN-100326,2024-06-03,IT & Infrastructure,4332.65,Fournisseur C
+TXN-100641,2024-06-04,Ressources Humaines,1872.06,Fournisseur C
+TXN-101261,2024-06-06,R&D,1519.04,Fournisseur D
+TXN-100329,2024-06-06,IT & Infrastructure,17108.85,Fournisseur D
+TXN-101265,2024-06-06,R&D,8988.19,Interne
+TXN-100932,2024-06-06,Ventes,3184.57,Fournisseur B
+TXN-101567,2024-06-07,Logistique,5357.43,Fournisseur B
+TXN-101266,2024-06-08,R&D,2318.51,Fournisseur B
+TXN-101568,2024-06-08,Logistique,1166.66,Fournisseur C
+TXN-100323,2024-06-08,IT & Infrastructure,5937.65,Interne
+TXN-100640,2024-06-09,Ressources Humaines,151.52,Fournisseur E
+TXN-100046,2024-06-09,Marketing,992.31,Interne
+TXN-100047,2024-06-09,Marketing,10164.83,Interne
+TXN-101570,2024-06-10,Logistique,3741.71,Fournisseur D
+TXN-100324,2024-06-10,IT & Infrastructure,13481.12,Fournisseur B
+TXN-100042,2024-06-11,Marketing,9096.04,Fournisseur E
+TXN-100040,2024-06-11,Marketing,623.59,Fournisseur A
+TXN-100041,2024-06-11,Marketing,289.71,Fournisseur E
+TXN-100939,2024-06-12,Ventes,238.34,Fournisseur D
+TXN-101851,2024-06-13,Administration,2522.48,Fournisseur B
+TXN-100938,2024-06-14,Ventes,2234.37,Fournisseur B
+TXN-100044,2024-06-14,Marketing,2046.07,Fournisseur B
+TXN-101264,2024-06-14,R&D,1578.34,Fournisseur B
+TXN-100327,2024-06-14,IT & Infrastructure,1118.74,Fournisseur E
+TXN-101852,2024-06-15,Administration,864.03,Interne
+TXN-100322,2024-06-15,IT & Infrastructure,2202.65,Fournisseur C
+TXN-100043,2024-06-15,Marketing,2377.16,Interne
+TXN-101847,2024-06-15,Administration,657.85,Fournisseur E
+TXN-100642,2024-06-15,Ressources Humaines,224.65,Fournisseur C
+TXN-101262,2024-06-16,R&D,7376.55,Fournisseur A
+TXN-100943,2024-06-16,Ventes,2859.78,Fournisseur C
+TXN-100637,2024-06-16,Ressources Humaines,4701.0,Fournisseur D
+TXN-101846,2024-06-17,Administration,1648.05,Fournisseur C
+TXN-101849,2024-06-17,Administration,60.79,Fournisseur E
+TXN-100636,2024-06-17,Ressources Humaines,2896.04,Fournisseur C
+TXN-100038,2024-06-18,Marketing,712.26,Fournisseur C
+TXN-100942,2024-06-18,Ventes,4203.24,Fournisseur D
+TXN-101571,2024-06-18,Logistique,13509.05,Fournisseur A
+TXN-101259,2024-06-18,R&D,11018.23,Fournisseur D
+TXN-101573,2024-06-18,Logistique,766.97,Fournisseur D
+TXN-101569,2024-06-19,Logistique,5560.53,Fournisseur C
+TXN-101844,2024-06-20,Administration,2220.98,Fournisseur A
+TXN-100037,2024-06-20,Marketing,1530.23,Fournisseur D
+TXN-101263,2024-06-20,R&D,2430.08,Fournisseur A
+TXN-101260,2024-06-21,R&D,1086.35,Fournisseur E
+TXN-100049,2024-06-21,Marketing,1744.62,Fournisseur B
+TXN-100328,2024-06-21,IT & Infrastructure,4660.07,Fournisseur B
+TXN-101269,2024-06-21,R&D,89.79,Interne
+TXN-101850,2024-06-21,Administration,1243.28,Fournisseur E
+TXN-100936,2024-06-21,Ventes,1935.51,Fournisseur D
+TXN-101854,2024-06-21,Administration,233.64,Fournisseur D
+TXN-100045,2024-06-22,Marketing,4954.25,Fournisseur E
+TXN-100634,2024-06-22,Ressources Humaines,3025.65,Fournisseur B
+TXN-100941,2024-06-22,Ventes,543.21,Fournisseur C
+TXN-100935,2024-06-22,Ventes,17864.6,Fournisseur B
+TXN-100048,2024-06-23,Marketing,6845.94,Fournisseur C
+TXN-100635,2024-06-24,Ressources Humaines,1326.47,Fournisseur A
+TXN-101845,2024-06-24,Administration,2748.73,Fournisseur A
+TXN-101267,2024-06-25,R&D,2235.63,Fournisseur E
+TXN-100933,2024-06-25,Ventes,5791.41,Fournisseur E
+TXN-101572,2024-06-26,Logistique,7.12,Fournisseur E
+TXN-100934,2024-06-26,Ventes,9730.34,Fournisseur C
+TXN-101566,2024-06-27,Logistique,5708.35,Fournisseur D
+TXN-100039,2024-06-27,Marketing,754.99,Fournisseur A
+TXN-100325,2024-06-27,IT & Infrastructure,4617.51,Fournisseur C
+TXN-100639,2024-06-27,Ressources Humaines,2182.11,Fournisseur C
+TXN-101848,2024-06-27,Administration,3923.39,Fournisseur B
+TXN-101853,2024-06-27,Administration,726.72,Interne
+TXN-101270,2024-06-28,R&D,16117.33,Fournisseur D
+TXN-100643,2024-07-03,Ressources Humaines,3324.52,Fournisseur B
+TXN-100055,2024-07-03,Marketing,3390.81,Fournisseur B
+TXN-100945,2024-07-03,Ventes,3028.2,Fournisseur D
+TXN-101857,2024-07-03,Administration,2048.34,Fournisseur E
+TXN-101581,2024-07-03,Logistique,6624.85,Fournisseur B
+TXN-100331,2024-07-04,IT & Infrastructure,833.17,Fournisseur D
+TXN-100053,2024-07-04,Marketing,4792.82,Interne
+TXN-100958,2024-07-04,Ventes,3637.06,Interne
+TXN-100656,2024-07-05,Ressources Humaines,1003.22,Fournisseur C
+TXN-100058,2024-07-05,Marketing,5802.15,Interne
+TXN-101855,2024-07-05,Administration,4318.24,Fournisseur D
+TXN-100949,2024-07-05,Ventes,244.97,Fournisseur C
+TXN-100957,2024-07-06,Ventes,687.88,Interne
+TXN-100657,2024-07-07,Ressources Humaines,2023.05,Fournisseur C
+TXN-100952,2024-07-07,Ventes,952.13,Fournisseur B
+TXN-101863,2024-07-07,Administration,3505.65,Fournisseur A
+TXN-101574,2024-07-07,Logistique,179.79,Fournisseur A
+TXN-100654,2024-07-07,Ressources Humaines,3976.1,Fournisseur D
+TXN-101864,2024-07-08,Administration,576.9,Fournisseur A
+TXN-100332,2024-07-08,IT & Infrastructure,1954.3,Fournisseur D
+TXN-100944,2024-07-08,Ventes,1525.56,Fournisseur A
+TXN-100947,2024-07-08,Ventes,1006.21,Fournisseur A
+TXN-101582,2024-07-09,Logistique,5601.6,Interne
+TXN-100953,2024-07-10,Ventes,1580.96,Fournisseur A
+TXN-101579,2024-07-10,Logistique,3031.8,Fournisseur A
+TXN-100057,2024-07-10,Marketing,7637.41,Fournisseur D
+TXN-101271,2024-07-11,R&D,13629.57,Interne
+TXN-100644,2024-07-11,Ressources Humaines,298.51,Fournisseur C
+TXN-100648,2024-07-12,Ressources Humaines,637.21,Fournisseur D
+TXN-100649,2024-07-13,Ressources Humaines,4920.08,Fournisseur D
+TXN-100054,2024-07-13,Marketing,2050.08,Interne
+TXN-100956,2024-07-13,Ventes,2627.74,Fournisseur C
+TXN-100330,2024-07-14,IT & Infrastructure,42128.62,Fournisseur B
+TXN-101578,2024-07-14,Logistique,777.4,Fournisseur D
+TXN-100653,2024-07-14,Ressources Humaines,446.77,Fournisseur D
+TXN-101576,2024-07-15,Logistique,2932.26,Fournisseur D
+TXN-100056,2024-07-15,Marketing,10699.16,Fournisseur B
+TXN-101272,2024-07-15,R&D,463.9,Fournisseur D
+TXN-101583,2024-07-15,Logistique,8048.36,Fournisseur D
+TXN-100946,2024-07-15,Ventes,25668.33,Fournisseur B
+TXN-100651,2024-07-15,Ressources Humaines,146.77,Fournisseur A
+TXN-100334,2024-07-15,IT & Infrastructure,4561.63,Fournisseur A
+TXN-100954,2024-07-17,Ventes,1096.63,Fournisseur C
+TXN-101273,2024-07-17,R&D,29190.48,Fournisseur B
+TXN-101861,2024-07-17,Administration,751.38,Fournisseur E
+TXN-100051,2024-07-17,Marketing,930.82,Fournisseur A
+TXN-101580,2024-07-17,Logistique,2136.46,Interne
+TXN-100948,2024-07-19,Ventes,386.9,Fournisseur C
+TXN-101584,2024-07-19,Logistique,574.8,Fournisseur B
+TXN-100645,2024-07-19,Ressources Humaines,3137.43,Interne
+TXN-100052,2024-07-19,Marketing,1536.88,Fournisseur D
+TXN-100333,2024-07-20,IT & Infrastructure,2996.74,Fournisseur E
+TXN-100646,2024-07-20,Ressources Humaines,56.05,Fournisseur E
+TXN-100955,2024-07-21,Ventes,1493.19,Fournisseur C
+TXN-100652,2024-07-21,Ressources Humaines,154.13,Fournisseur C
+TXN-101585,2024-07-21,Logistique,5799.58,Fournisseur A
+TXN-101275,2024-07-21,R&D,12245.33,Fournisseur E
+TXN-101577,2024-07-22,Logistique,431.87,Fournisseur C
+TXN-101575,2024-07-22,Logistique,2017.2,Fournisseur E
+TXN-100655,2024-07-22,Ressources Humaines,1019.05,Fournisseur C
+TXN-100650,2024-07-23,Ressources Humaines,2016.18,Fournisseur C
+TXN-101856,2024-07-23,Administration,3834.41,Fournisseur A
+TXN-101274,2024-07-26,R&D,6856.84,Fournisseur D
+TXN-100050,2024-07-26,Marketing,695.04,Fournisseur A
+TXN-100951,2024-07-26,Ventes,1851.18,Fournisseur B
+TXN-101859,2024-07-26,Administration,1347.24,Fournisseur E
+TXN-101862,2024-07-26,Administration,2367.32,Fournisseur D
+TXN-101858,2024-07-27,Administration,2053.6,Fournisseur A
+TXN-100950,2024-07-27,Ventes,5981.25,Fournisseur B
+TXN-100647,2024-07-27,Ressources Humaines,2318.77,Interne
+TXN-101860,2024-07-28,Administration,129.01,Fournisseur B
+TXN-101870,2024-08-02,Administration,3571.94,Fournisseur C
+TXN-100341,2024-08-02,IT & Infrastructure,2663.89,Interne
+TXN-100343,2024-08-02,IT & Infrastructure,7079.37,
+TXN-101284,2024-08-02,R&D,5116.85,Fournisseur B
+TXN-100959,2024-08-03,Ventes,3671.42,
+TXN-100971,2024-08-03,Ventes,4081.99,Fournisseur C
+TXN-101589,2024-08-03,Logistique,1903.09,Fournisseur B
+TXN-100061,2024-08-03,Marketing,2187.24,Fournisseur A
+TXN-100962,2024-08-04,Ventes,1093.86,Interne
+TXN-100340,2024-08-04,IT & Infrastructure,7310.11,Fournisseur E
+TXN-101279,2024-08-05,R&D,120.96,Fournisseur C
+TXN-101597,2024-08-05,Logistique,1532.21,Fournisseur E
+TXN-100966,2024-08-05,Ventes,4947.64,Fournisseur E
+TXN-101283,2024-08-06,R&D,1618.55,Fournisseur D
+TXN-101277,2024-08-06,R&D,398.26,Fournisseur A
+TXN-101586,2024-08-06,Logistique,1045.75,Fournisseur E
+TXN-100344,2024-08-06,IT & Infrastructure,2111.3,Fournisseur D
+TXN-100666,2024-08-06,Ressources Humaines,836.84,Fournisseur A
+TXN-101596,2024-08-07,Logistique,657.69,Fournisseur C
+TXN-100337,2024-08-07,IT & Infrastructure,11839.45,Fournisseur D
+TXN-101590,2024-08-07,Logistique,4724.65,Fournisseur E
+TXN-101868,2024-08-08,Administration,1103.94,Interne
+TXN-100668,2024-08-08,Ressources Humaines,2623.67,Interne
+TXN-101285,2024-08-08,R&D,412.11,Interne
+TXN-100662,2024-08-08,Ressources Humaines,480.8,Fournisseur B
+TXN-100973,2024-08-08,Ventes,4701.75,Fournisseur D
+TXN-101594,2024-08-08,Logistique,3471.65,Fournisseur B
+TXN-100062,2024-08-09,Marketing,10393.27,Fournisseur C
+TXN-100970,2024-08-10,Ventes,1917.09,Fournisseur E
+TXN-100967,2024-08-10,Ventes,15703.51,Fournisseur E
+TXN-100339,2024-08-10,IT & Infrastructure,7047.87,Interne
+TXN-100960,2024-08-11,Ventes,258.49,Fournisseur D
+TXN-100968,2024-08-11,Ventes,8361.39,Fournisseur E
+TXN-100342,2024-08-11,IT & Infrastructure,1724.22,Fournisseur C
+TXN-101282,2024-08-11,R&D,19074.12,Interne
+TXN-100972,2024-08-11,Ventes,477.88,Fournisseur D
+TXN-100663,2024-08-12,Ressources Humaines,522.24,Fournisseur A
+TXN-100661,2024-08-12,Ressources Humaines,3166.38,Fournisseur B
+TXN-101875,2024-08-12,Administration,761.05,Fournisseur D
+TXN-100064,2024-08-13,Marketing,577.4,Fournisseur E
+TXN-100059,2024-08-13,Marketing,5008.16,Fournisseur C
+TXN-101595,2024-08-13,Logistique,2365.99,Fournisseur C
+TXN-100667,2024-08-13,Ressources Humaines,4242.98,Fournisseur C
+TXN-101587,2024-08-13,Logistique,2636.99,Interne
+TXN-100338,2024-08-13,IT & Infrastructure,2411.9,Fournisseur D
+TXN-100060,2024-08-14,Marketing,9225.69,Interne
+TXN-101276,2024-08-14,R&D,2679.8,Fournisseur E
+TXN-101281,2024-08-15,R&D,3202.37,Fournisseur B
+TXN-100969,2024-08-16,Ventes,6213.26,Fournisseur C
+TXN-101866,2024-08-16,Administration,141.23,Fournisseur E
+TXN-101877,2024-08-16,Administration,1410.27,Fournisseur A
+TXN-101865,2024-08-17,Administration,1404.97,Fournisseur A
+TXN-100335,2024-08-18,IT & Infrastructure,246.61,Fournisseur A
+TXN-101871,2024-08-18,Administration,492.99,Fournisseur C
+TXN-100336,2024-08-18,IT & Infrastructure,14514.39,Fournisseur B
+TXN-100961,2024-08-19,Ventes,4074.39,Fournisseur C
+TXN-100063,2024-08-20,Marketing,10175.48,Fournisseur C
+TXN-101593,2024-08-20,Logistique,1086.15,Fournisseur C
+TXN-100664,2024-08-21,Ressources Humaines,196.16,Fournisseur D
+TXN-101278,2024-08-22,R&D,1245.5,Fournisseur B
+TXN-100964,2024-08-22,Ventes,4700.38,Fournisseur C
+TXN-100658,2024-08-22,Ressources Humaines,7580.96,Fournisseur C
+TXN-101287,2024-08-23,R&D,5649.09,Fournisseur D
+TXN-101873,2024-08-23,Administration,90.1,Fournisseur A
+TXN-100659,2024-08-23,Ressources Humaines,2163.5,Fournisseur C
+TXN-100660,2024-08-23,Ressources Humaines,122.77,Fournisseur A
+TXN-101867,2024-08-23,Administration,3515.28,Fournisseur B
+TXN-101876,2024-08-24,Administration,1195.77,Fournisseur E
+TXN-101869,2024-08-24,Administration,1757.35,Fournisseur B
+TXN-100665,2024-08-24,Ressources Humaines,1374.49,Interne
+TXN-101588,2024-08-25,Logistique,3299.08,Fournisseur D
+TXN-100965,2024-08-25,Ventes,2669.1,Fournisseur C
+TXN-101874,2024-08-25,Administration,63.41,Interne
+TXN-101280,2024-08-26,R&D,5339.92,Interne
+TXN-101592,2024-08-26,Logistique,3724.88,Fournisseur B
+TXN-101286,2024-08-26,R&D,2149.21,Fournisseur A
+TXN-101591,2024-08-26,Logistique,10763.61,Fournisseur C
+TXN-101872,2024-08-27,Administration,1388.31,Interne
+TXN-100963,2024-08-27,Ventes,932.9,Fournisseur E
+TXN-101288,2024-08-28,R&D,18079.98,Fournisseur E
+TXN-101878,2024-09-02,Administration,867.53,Interne
+TXN-100981,2024-09-02,Ventes,346.69,Fournisseur A
+TXN-101598,2024-09-02,Logistique,2270.0,Fournisseur B
+TXN-100073,2024-09-03,Marketing,12752.11,Fournisseur A
+TXN-100348,2024-09-04,IT & Infrastructure,7086.05,Fournisseur E
+TXN-101601,2024-09-04,Logistique,11373.41,Fournisseur B
+TXN-100070,2024-09-04,Marketing,5946.99,Fournisseur D
+TXN-100674,2024-09-05,Ressources Humaines,967.51,Fournisseur A
+TXN-100974,2024-09-05,Ventes,1448.87,Fournisseur E
+TXN-101882,2024-09-05,Administration,1706.57,Interne
+TXN-100354,2024-09-05,IT & Infrastructure,8820.94,Fournisseur B
+TXN-101881,2024-09-05,Administration,1143.58,Fournisseur A
+TXN-100350,2024-09-06,IT & Infrastructure,1617.69,Fournisseur D
+TXN-100351,2024-09-06,IT & Infrastructure,6667.11,Fournisseur B
+TXN-101294,2024-09-07,R&D,6971.84,Fournisseur D
+TXN-101289,2024-09-07,R&D,8896.16,Fournisseur D
+TXN-100670,2024-09-08,Ressources Humaines,11049.98,Fournisseur E
+TXN-100072,2024-09-08,Marketing,2176.34,Fournisseur B
+TXN-101290,2024-09-08,R&D,9265.25,Fournisseur A
+TXN-101884,2024-09-08,Administration,112.7,Fournisseur D
+TXN-100673,2024-09-09,Ressources Humaines,602.07,Fournisseur C
+TXN-101291,2024-09-09,R&D,6629.16,Fournisseur E
+TXN-100066,2024-09-09,Marketing,2822.73,Fournisseur B
+TXN-100672,2024-09-10,Ressources Humaines,3827.05,Fournisseur B
+TXN-100976,2024-09-11,Ventes,7383.61,Fournisseur A
+TXN-101604,2024-09-11,Logistique,1032.51,Fournisseur E
+TXN-101606,2024-09-11,Logistique,359.18,Fournisseur C
+TXN-100355,2024-09-11,IT & Infrastructure,36.79,Fournisseur D
+TXN-101293,2024-09-12,R&D,9676.8,Interne
+TXN-100346,2024-09-12,IT & Infrastructure,2468.7,Fournisseur A
+TXN-100982,2024-09-13,Ventes,10534.07,Fournisseur D
+TXN-100349,2024-09-13,IT & Infrastructure,276.95,Fournisseur D
+TXN-100353,2024-09-14,IT & Infrastructure,731.28,Fournisseur D
+TXN-100065,2024-09-14,Marketing,1978.21,Fournisseur A
+TXN-101879,2024-09-15,Administration,364.08,Fournisseur D
+TXN-100074,2024-09-16,Marketing,629.67,Fournisseur D
+TXN-100979,2024-09-16,Ventes,10684.01,Fournisseur E
+TXN-100347,2024-09-17,IT & Infrastructure,18395.87,Fournisseur E
+TXN-100345,2024-09-17,IT & Infrastructure,14823.56,Fournisseur D
+TXN-101883,2024-09-17,Administration,1563.76,Fournisseur A
+TXN-101605,2024-09-18,Logistique,1704.02,Fournisseur D
+TXN-101603,2024-09-18,Logistique,533.01,Fournisseur C
+TXN-100067,2024-09-19,Marketing,1769.29,Interne
+TXN-100977,2024-09-21,Ventes,2743.54,Fournisseur C
+TXN-101885,2024-09-21,Administration,5330.28,Fournisseur C
+TXN-101600,2024-09-21,Logistique,58.59,Fournisseur C
+TXN-100068,2024-09-21,Marketing,2296.35,Fournisseur E
+TXN-100352,2024-09-21,IT & Infrastructure,1092.68,Fournisseur A
+TXN-101602,2024-09-22,Logistique,13434.6,Fournisseur A
+TXN-100069,2024-09-22,Marketing,107.59,Fournisseur B
+TXN-100671,2024-09-22,Ressources Humaines,1793.61,Fournisseur B
+TXN-101887,2024-09-22,Administration,2850.63,Fournisseur C
+TXN-101880,2024-09-23,Administration,107.48,Fournisseur E
+TXN-100980,2024-09-23,Ventes,773.44,Fournisseur C
+TXN-100669,2024-09-24,Ressources Humaines,8074.66,Interne
+TXN-101888,2024-09-25,Administration,3011.43,Interne
+TXN-100975,2024-09-26,Ventes,2247.9,Interne
+TXN-100071,2024-09-26,Marketing,9401.43,Fournisseur E
+TXN-101886,2024-09-27,Administration,514.6,Fournisseur E
+TXN-101292,2024-09-27,R&D,28386.63,Fournisseur D
+TXN-100356,2024-09-28,IT & Infrastructure,217.47,Fournisseur E
+TXN-101599,2024-09-28,Logistique,7620.5,Fournisseur C
+TXN-100978,2024-09-28,Ventes,9885.99,
+TXN-101898,2024-10-02,Administration,353.98,Fournisseur B
+TXN-100082,2024-10-02,Marketing,2061.79,Interne
+TXN-101612,2024-10-03,Logistique,801.08,Fournisseur A
+TXN-100077,2024-10-04,Marketing,2412.45,Interne
+TXN-100989,2024-10-04,Ventes,4828.55,Fournisseur C
+TXN-100080,2024-10-05,Marketing,3791.04,Fournisseur D
+TXN-101299,2024-10-05,R&D,8330.51,Fournisseur B
+TXN-100076,2024-10-06,Marketing,5211.07,Fournisseur E
+TXN-101613,2024-10-06,Logistique,285.67,Fournisseur D
+TXN-100985,2024-10-07,Ventes,5326.91,Fournisseur E
+TXN-100988,2024-10-07,Ventes,1039.78,Interne
+TXN-101296,2024-10-07,R&D,18692.22,Fournisseur D
+TXN-100992,2024-10-07,Ventes,12472.68,Fournisseur B
+TXN-100079,2024-10-08,Marketing,14532.15,Fournisseur E
+TXN-101609,2024-10-08,Logistique,14040.76,Fournisseur C
+TXN-100993,2024-10-09,Ventes,547.59,Fournisseur B
+TXN-100986,2024-10-11,Ventes,3375.25,Interne
+TXN-100675,2024-10-11,Ressources Humaines,891.26,Fournisseur C
+TXN-100083,2024-10-11,Marketing,1267.14,Fournisseur D
+TXN-101894,2024-10-12,Administration,2007.89,Fournisseur C
+TXN-100984,2024-10-13,Ventes,7049.63,Fournisseur A
+TXN-101896,2024-10-13,Administration,1079.44,Fournisseur A
+TXN-100081,2024-10-14,Marketing,9123.2,Fournisseur B
+TXN-100681,2024-10-14,Ressources Humaines,3807.83,Fournisseur D
+TXN-100679,2024-10-14,Ressources Humaines,2538.9,Fournisseur C
+TXN-100680,2024-10-15,Ressources Humaines,1590.57,Fournisseur C
+TXN-101610,2024-10-17,Logistique,9518.13,Fournisseur E
+TXN-100678,2024-10-17,Ressources Humaines,2047.25,Fournisseur C
+TXN-100360,2024-10-17,IT & Infrastructure,22239.24,Fournisseur B
+TXN-101297,2024-10-18,R&D,10015.16,Interne
+TXN-101607,2024-10-18,Logistique,791.41,Interne
+TXN-100357,2024-10-18,IT & Infrastructure,639.55,Interne
+TXN-101893,2024-10-18,Administration,3276.85,Fournisseur A
+TXN-100683,2024-10-19,Ressources Humaines,9367.73,Fournisseur E
+TXN-101611,2024-10-20,Logistique,3322.39,
+TXN-100358,2024-10-20,IT & Infrastructure,1944.61,Fournisseur D
+TXN-100677,2024-10-21,Ressources Humaines,4216.22,Fournisseur A
+TXN-100359,2024-10-21,IT & Infrastructure,783.54,Interne
+TXN-101897,2024-10-21,Administration,4411.6,Fournisseur C
+TXN-100987,2024-10-21,Ventes,1014.22,Fournisseur B
+TXN-101889,2024-10-22,Administration,738.82,Fournisseur D
+TXN-100983,2024-10-22,Ventes,5968.82,Fournisseur C
+TXN-100991,2024-10-22,Ventes,12.9,Fournisseur A
+TXN-100676,2024-10-22,Ressources Humaines,1020.46,Fournisseur A
+TXN-100361,2024-10-22,IT & Infrastructure,34132.38,Interne
+TXN-100682,2024-10-22,Ressources Humaines,6227.95,Fournisseur D
+TXN-101895,2024-10-23,Administration,6907.78,Fournisseur D
+TXN-100078,2024-10-24,Marketing,2072.8,Fournisseur E
+TXN-101301,2024-10-25,R&D,11214.8,Fournisseur D
+TXN-101608,2024-10-25,Logistique,13302.64,Fournisseur A
+TXN-100990,2024-10-25,Ventes,9026.5,Interne
+TXN-101891,2024-10-26,Administration,1578.34,Fournisseur E
+TXN-101300,2024-10-26,R&D,13491.59,Fournisseur D
+TXN-101295,2024-10-27,R&D,14760.94,Fournisseur A
+TXN-101890,2024-10-27,Administration,247.32,Fournisseur D
+TXN-101298,2024-10-27,R&D,2386.85,Interne
+TXN-101892,2024-10-28,Administration,61.57,Interne
+TXN-100075,2024-10-28,Marketing,2440.62,Fournisseur E
+TXN-100994,2024-10-28,Ventes,4550.33,Fournisseur A
+TXN-100376,2024-11-02,IT & Infrastructure,3043.26,Fournisseur B
+TXN-100086,2024-11-02,Marketing,8585.95,Fournisseur B
+TXN-101002,2024-11-02,Ventes,12154.16,Fournisseur B
+TXN-100685,2024-11-03,Ressources Humaines,9868.71,Fournisseur D
+TXN-100084,2024-11-04,Marketing,4938.56,Fournisseur C
+TXN-101308,2024-11-04,R&D,5850.7,Fournisseur D
+TXN-101006,2024-11-04,Ventes,2800.65,Interne
+TXN-100367,2024-11-04,IT & Infrastructure,410.29,Interne
+TXN-100085,2024-11-05,Marketing,2977.05,Fournisseur E
+TXN-101004,2024-11-05,Ventes,4277.23,Fournisseur B
+TXN-100090,2024-11-05,Marketing,2013.95,Fournisseur B
+TXN-100088,2024-11-05,Marketing,493.49,Fournisseur A
+TXN-100695,2024-11-05,Ressources Humaines,1035.06,Fournisseur B
+TXN-100691,2024-11-06,Ressources Humaines,4208.94,Fournisseur B
+TXN-101618,2024-11-06,Logistique,8493.49,Fournisseur C
+TXN-101904,2024-11-06,Administration,6870.84,Interne
+TXN-101615,2024-11-06,Logistique,2174.05,Fournisseur D
+TXN-100690,2024-11-07,Ressources Humaines,2437.14,Interne
+TXN-101907,2024-11-07,Administration,592.19,Fournisseur A
+TXN-100094,2024-11-07,Marketing,1417.56,Fournisseur E
+TXN-100087,2024-11-08,Marketing,3674.63,Fournisseur B
+TXN-100684,2024-11-08,Ressources Humaines,3378.7,Interne
+TXN-101310,2024-11-08,R&D,9988.64,Fournisseur C
+TXN-101305,2024-11-09,R&D,13277.51,Fournisseur E
+TXN-100997,2024-11-09,Ventes,177.73,Fournisseur D
+TXN-101005,2024-11-09,Ventes,2350.81,Fournisseur B
+TXN-100693,2024-11-09,Ressources Humaines,5714.87,Fournisseur E
+TXN-101309,2024-11-10,R&D,865.99,Fournisseur C
+TXN-101903,2024-11-10,Administration,566.82,Fournisseur D
+TXN-101315,2024-11-10,R&D,5654.55,Fournisseur C
+TXN-100362,2024-11-11,IT & Infrastructure,5399.29,Fournisseur C
+TXN-101001,2024-11-12,Ventes,11522.59,Fournisseur C
+TXN-101311,2024-11-12,R&D,11821.8,Fournisseur C
+TXN-100687,2024-11-12,Ressources Humaines,2073.03,Fournisseur A
+TXN-100366,2024-11-13,IT & Infrastructure,6710.5,Fournisseur D
+TXN-100371,2024-11-13,IT & Infrastructure,529.34,Fournisseur A
+TXN-101900,2024-11-14,Administration,4163.27,Fournisseur A
+TXN-101313,2024-11-14,R&D,196.3,Fournisseur A
+TXN-100375,2024-11-15,IT & Infrastructure,24312.83,Fournisseur A
+TXN-101899,2024-11-15,Administration,294.71,Fournisseur B
+TXN-100091,2024-11-15,Marketing,405.07,Fournisseur E
+TXN-100369,2024-11-16,IT & Infrastructure,2083.54,Interne
+TXN-101616,2024-11-17,Logistique,11088.1,Fournisseur D
+TXN-101614,2024-11-17,Logistique,7980.7,Fournisseur C
+TXN-101314,2024-11-17,R&D,2237.05,Fournisseur B
+TXN-100093,2024-11-17,Marketing,12229.27,Fournisseur C
+TXN-100996,2024-11-17,Ventes,1665.77,Fournisseur C
+TXN-101906,2024-11-17,Administration,6558.23,Fournisseur D
+TXN-100999,2024-11-18,Ventes,579.01,Fournisseur E
+TXN-100365,2024-11-19,IT & Infrastructure,3182.42,Fournisseur C
+TXN-101302,2024-11-19,R&D,1486.44,Fournisseur C
+TXN-100364,2024-11-19,IT & Infrastructure,3827.05,Fournisseur E
+TXN-100368,2024-11-19,IT & Infrastructure,3655.1,Interne
+TXN-100998,2024-11-19,Ventes,9546.59,Fournisseur E
+TXN-101304,2024-11-20,R&D,934.79,Fournisseur D
+TXN-101617,2024-11-20,Logistique,7393.74,Fournisseur E
+TXN-100373,2024-11-20,IT & Infrastructure,2308.16,Fournisseur E
+TXN-100689,2024-11-20,Ressources Humaines,750.0,Interne
+TXN-100092,2024-11-20,Marketing,963.45,Interne
+TXN-100089,2024-11-20,Marketing,3691.28,Fournisseur E
+TXN-101306,2024-11-21,R&D,6695.63,Interne
+TXN-100097,2024-11-21,Marketing,7273.29,Interne
+TXN-100096,2024-11-21,Marketing,1562.44,Fournisseur A
+TXN-101905,2024-11-21,Administration,164.24,Fournisseur A
+TXN-101619,2024-11-21,Logistique,4353.44,Interne
+TXN-101312,2024-11-22,R&D,1102.72,Fournisseur D
+TXN-101003,2024-11-22,Ventes,3141.89,Fournisseur C
+TXN-101303,2024-11-22,R&D,5125.06,Fournisseur C
+TXN-100372,2024-11-23,IT & Infrastructure,4696.12,Fournisseur E
+TXN-100095,2024-11-23,Marketing,908.01,Fournisseur A
+TXN-100692,2024-11-23,Ressources Humaines,655.83,Fournisseur E
+TXN-100995,2024-11-23,Ventes,5380.53,Fournisseur D
+TXN-101620,2024-11-23,Logistique,446.29,Interne
+TXN-101901,2024-11-24,Administration,899.12,Fournisseur D
+TXN-101000,2024-11-24,Ventes,109.23,Fournisseur A
+TXN-100688,2024-11-24,Ressources Humaines,2448.43,Fournisseur A
+TXN-100374,2024-11-25,IT & Infrastructure,355.1,Interne
+TXN-101621,2024-11-25,Logistique,1532.94,Fournisseur E
+TXN-100363,2024-11-25,IT & Infrastructure,63.8,Interne
+TXN-101902,2024-11-26,Administration,2682.87,Fournisseur D
+TXN-100694,2024-11-26,Ressources Humaines,233.8,Interne
+TXN-100686,2024-11-27,Ressources Humaines,3015.79,Interne
+TXN-101307,2024-11-27,R&D,3309.73,Fournisseur B
+TXN-100370,2024-11-27,IT & Infrastructure,2133.9,Fournisseur D
+TXN-100377,2024-12-02,IT & Infrastructure,14603.56,Fournisseur D
+TXN-101013,2024-12-03,Ventes,3504.29,Fournisseur B
+TXN-100697,2024-12-03,Ressources Humaines,729.42,Fournisseur B
+TXN-101015,2024-12-03,Ventes,2550.27,Fournisseur D
+TXN-100099,2024-12-04,Marketing,6586.44,Interne
+TXN-100701,2024-12-04,Ressources Humaines,9360.61,Fournisseur A
+TXN-101631,2024-12-04,Logistique,328.78,Interne
+TXN-101625,2024-12-04,Logistique,5887.85,Fournisseur A
+TXN-101317,2024-12-05,R&D,13967.36,Interne
+TXN-100382,2024-12-05,IT & Infrastructure,6386.69,Fournisseur B
+TXN-100100,2024-12-05,Marketing,9755.77,Interne
+TXN-101316,2024-12-06,R&D,28400.86,Fournisseur E
+TXN-101014,2024-12-06,Ventes,11660.36,Interne
+TXN-100383,2024-12-06,IT & Infrastructure,15910.52,Fournisseur B
+TXN-100379,2024-12-07,IT & Infrastructure,2815.3,Fournisseur C
+TXN-101630,2024-12-07,Logistique,1266.16,Fournisseur E
+TXN-100706,2024-12-07,Ressources Humaines,3719.92,Fournisseur D
+TXN-100705,2024-12-07,Ressources Humaines,3881.76,Fournisseur B
+TXN-100698,2024-12-07,Ressources Humaines,4038.01,Fournisseur E
+TXN-101627,2024-12-08,Logistique,461.06,Fournisseur E
+TXN-101914,2024-12-08,Administration,2275.1,Fournisseur A
+TXN-101017,2024-12-09,Ventes,8993.73,Fournisseur A
+TXN-101919,2024-12-09,Administration,349.36,Fournisseur A
+TXN-101629,2024-12-10,Logistique,1821.18,Fournisseur D
+TXN-101320,2024-12-10,R&D,1472.29,Fournisseur B
+TXN-101011,2024-12-11,Ventes,7169.38,Fournisseur D
+TXN-100385,2024-12-11,IT & Infrastructure,4893.32,Fournisseur A
+TXN-100704,2024-12-12,Ressources Humaines,2597.31,Fournisseur B
+TXN-100381,2024-12-12,IT & Infrastructure,8027.34,Interne
+TXN-100380,2024-12-12,IT & Infrastructure,14238.39,Fournisseur C
+TXN-100702,2024-12-12,Ressources Humaines,995.54,Fournisseur C
+TXN-101909,2024-12-12,Administration,3634.86,Fournisseur E
+TXN-101008,2024-12-13,Ventes,983.84,Fournisseur A
+TXN-100707,2024-12-13,Ressources Humaines,913.22,Fournisseur C
+TXN-100101,2024-12-13,Marketing,44628.61,Fournisseur A
+TXN-100378,2024-12-14,IT & Infrastructure,1371.06,Fournisseur A
+TXN-101908,2024-12-14,Administration,1152.19,Fournisseur C
+TXN-101624,2024-12-15,Logistique,2418.48,Fournisseur A
+TXN-101632,2024-12-15,Logistique,2369.78,Interne
+TXN-101911,2024-12-15,Administration,480.67,Fournisseur C
+TXN-100098,2024-12-16,Marketing,4940.34,Fournisseur E
+TXN-100699,2024-12-16,Ressources Humaines,1368.13,Interne
+TXN-101012,2024-12-17,Ventes,2377.73,Fournisseur D
+TXN-101321,2024-12-17,R&D,6937.09,Fournisseur D
+TXN-100696,2024-12-17,Ressources Humaines,1470.36,Fournisseur E
+TXN-101915,2024-12-18,Administration,4059.85,Fournisseur B
+TXN-100103,2024-12-18,Marketing,10637.32,Fournisseur B
+TXN-101912,2024-12-19,Administration,2933.14,Fournisseur A
+TXN-100384,2024-12-20,IT & Infrastructure,1309.81,Fournisseur A
+TXN-101920,2024-12-20,Administration,814.96,Fournisseur D
+TXN-101009,2024-12-20,Ventes,13302.24,Fournisseur B
+TXN-101626,2024-12-21,Logistique,2806.11,Fournisseur B
+TXN-101318,2024-12-21,R&D,14658.04,Fournisseur D
+TXN-101622,2024-12-21,Logistique,2350.87,Fournisseur A
+TXN-101016,2024-12-21,Ventes,3531.75,Fournisseur E
+TXN-101913,2024-12-21,Administration,382.61,Interne
+TXN-100703,2024-12-22,Ressources Humaines,1476.11,Fournisseur A
+TXN-101910,2024-12-22,Administration,2217.08,Fournisseur A
+TXN-100700,2024-12-23,Ressources Humaines,1381.38,Interne
+TXN-101010,2024-12-25,Ventes,255.55,Interne
+TXN-101623,2024-12-25,Logistique,8510.2,Interne
+TXN-101628,2024-12-25,Logistique,12156.7,Interne
+TXN-101319,2024-12-26,R&D,13361.86,Fournisseur A
+TXN-101007,2024-12-26,Ventes,122.18,Interne
+TXN-100386,2024-12-27,IT & Infrastructure,4610.19,Interne
+TXN-101918,2024-12-27,Administration,1489.25,Fournisseur A
+TXN-101917,2024-12-27,Administration,28.89,Fournisseur D
+TXN-101916,2024-12-27,Administration,3002.23,Interne
+TXN-100102,2024-12-28,Marketing,7949.38,Fournisseur A
+TXN-100388,2025-01-02,IT & Infrastructure,10082.73,Fournisseur C
+TXN-100717,2025-01-02,Ressources Humaines,1041.25,Fournisseur E
+TXN-101927,2025-01-03,Administration,410.77,Fournisseur B
+TXN-101027,2025-01-03,Ventes,3582.12,Fournisseur C
+TXN-100389,2025-01-04,IT & Infrastructure,12751.22,Fournisseur E
+TXN-101324,2025-01-04,R&D,27315.3,Interne
+TXN-101022,2025-01-04,Ventes,1356.6,Fournisseur E
+TXN-101931,2025-01-04,Administration,351.81,Fournisseur E
+TXN-100715,2025-01-05,Ressources Humaines,954.41,Fournisseur B
+TXN-101023,2025-01-05,Ventes,11656.88,Fournisseur D
+TXN-100387,2025-01-05,IT & Infrastructure,23891.94,Fournisseur A
+TXN-100118,2025-01-06,Marketing,3750.99,Fournisseur B
+TXN-101921,2025-01-06,Administration,6168.91,Fournisseur A
+TXN-100710,2025-01-07,Ressources Humaines,5299.51,Interne
+TXN-100711,2025-01-07,Ressources Humaines,1490.26,Fournisseur E
+TXN-100113,2025-01-07,Marketing,2245.74,Interne
+TXN-100709,2025-01-08,Ressources Humaines,3214.3,Fournisseur B
+TXN-101924,2025-01-08,Administration,1237.72,Fournisseur B
+TXN-100390,2025-01-08,IT & Infrastructure,390.66,Fournisseur D
+TXN-100393,2025-01-08,IT & Infrastructure,10420.05,Fournisseur B
+TXN-101029,2025-01-09,Ventes,10743.01,Fournisseur C
+TXN-100104,2025-01-09,Marketing,1086.6,Fournisseur C
+TXN-101021,2025-01-09,Ventes,115.02,Fournisseur C
+TXN-100106,2025-01-09,Marketing,164.55,Fournisseur B
+TXN-100716,2025-01-09,Ressources Humaines,4737.73,Fournisseur A
+TXN-101925,2025-01-10,Administration,1276.65,Fournisseur C
+TXN-101926,2025-01-10,Administration,89.78,Fournisseur C
+TXN-101928,2025-01-10,Administration,117.44,Fournisseur A
+TXN-100114,2025-01-10,Marketing,5739.3,Fournisseur B
+TXN-101634,2025-01-11,Logistique,4585.01,Fournisseur B
+TXN-100112,2025-01-11,Marketing,6743.12,Fournisseur A
+TXN-101028,2025-01-11,Ventes,6027.78,Fournisseur D
+TXN-101018,2025-01-12,Ventes,18706.85,Fournisseur A
+TXN-100708,2025-01-12,Ressources Humaines,2918.75,Fournisseur C
+TXN-101932,2025-01-14,Administration,4607.45,Interne
+TXN-100111,2025-01-14,Marketing,5337.77,Fournisseur D
+TXN-101328,2025-01-15,R&D,5365.19,Fournisseur C
+TXN-100105,2025-01-16,Marketing,11722.88,Fournisseur B
+TXN-100712,2025-01-16,Ressources Humaines,2394.05,Interne
+TXN-101922,2025-01-17,Administration,2089.26,Interne
+TXN-101019,2025-01-17,Ventes,3531.77,Interne
+TXN-101327,2025-01-18,R&D,2975.53,Fournisseur E
+TXN-100117,2025-01-18,Marketing,662.85,Fournisseur A
+TXN-100714,2025-01-18,Ressources Humaines,5744.37,Fournisseur B
+TXN-101636,2025-01-19,Logistique,3493.97,Fournisseur D
+TXN-101325,2025-01-19,R&D,16966.76,Fournisseur A
+TXN-100713,2025-01-19,Ressources Humaines,3343.63,Fournisseur B
+TXN-101635,2025-01-19,Logistique,4082.15,Fournisseur B
+TXN-100391,2025-01-20,IT & Infrastructure,1820.75,Fournisseur C
+TXN-101639,2025-01-20,Logistique,27953.57,Fournisseur D
+TXN-101025,2025-01-22,Ventes,7542.34,Fournisseur B
+TXN-101641,2025-01-23,Logistique,868.26,Fournisseur C
+TXN-101633,2025-01-23,Logistique,3541.07,Fournisseur B
+TXN-101326,2025-01-23,R&D,2287.05,Fournisseur D
+TXN-100108,2025-01-24,Marketing,5060.23,Interne
+TXN-101923,2025-01-24,Administration,3348.83,Fournisseur C
+TXN-101640,2025-01-24,Logistique,580.73,Fournisseur C
+TXN-101026,2025-01-24,Ventes,497.42,Fournisseur C
+TXN-100392,2025-01-25,IT & Infrastructure,2787.21,Fournisseur A
+TXN-100110,2025-01-25,Marketing,1651.17,Fournisseur A
+TXN-101323,2025-01-25,R&D,8744.14,Fournisseur C
+TXN-101929,2025-01-25,Administration,970.87,Interne
+TXN-101322,2025-01-26,R&D,15570.15,Fournisseur B
+TXN-101024,2025-01-26,Ventes,1354.23,Interne
+TXN-100115,2025-01-26,Marketing,2753.02,Fournisseur A
+TXN-100116,2025-01-26,Marketing,1366.23,Fournisseur E
+TXN-101930,2025-01-26,Administration,2841.94,Fournisseur D
+TXN-101637,2025-01-27,Logistique,1390.78,Fournisseur C
+TXN-101020,2025-01-27,Ventes,719.94,Fournisseur A
+TXN-101638,2025-01-27,Logistique,1648.27,Fournisseur C
+TXN-100109,2025-01-27,Marketing,1758.36,Fournisseur A
+TXN-100107,2025-01-28,Marketing,101.31,Interne
+TXN-101646,2025-02-02,Logistique,1870.89,Fournisseur A
+TXN-101644,2025-02-02,Logistique,12466.37,Fournisseur B
+TXN-101334,2025-02-02,R&D,20516.06,Fournisseur E
+TXN-101336,2025-02-02,R&D,5891.83,Fournisseur D
+TXN-100124,2025-02-02,Marketing,4680.28,Fournisseur C
+TXN-101038,2025-02-02,Ventes,5338.39,Fournisseur B
+TXN-101331,2025-02-03,R&D,4227.9,Interne
+TXN-101034,2025-02-03,Ventes,1266.91,Fournisseur E
+TXN-101032,2025-02-03,Ventes,2485.65,Fournisseur C
+TXN-101333,2025-02-04,R&D,1713.04,Fournisseur E
+TXN-100127,2025-02-04,Marketing,19819.94,Fournisseur E
+TXN-101337,2025-02-04,R&D,6586.73,Fournisseur D
+TXN-101648,2025-02-04,Logistique,1484.56,Fournisseur D
+TXN-100128,2025-02-04,Marketing,3693.8,Fournisseur A
+TXN-101649,2025-02-05,Logistique,1650.76,Fournisseur D
+TXN-100728,2025-02-05,Ressources Humaines,5321.47,Fournisseur E
+TXN-100397,2025-02-06,IT & Infrastructure,1606.62,Fournisseur A
+TXN-100399,2025-02-06,IT & Infrastructure,9156.37,Fournisseur A
+TXN-101938,2025-02-07,Administration,1668.83,Fournisseur E
+TXN-100398,2025-02-08,IT & Infrastructure,2535.47,Fournisseur C
+TXN-100729,2025-02-08,Ressources Humaines,4534.96,Fournisseur B
+TXN-100120,2025-02-08,Marketing,3148.31,Fournisseur B
+TXN-101339,2025-02-08,R&D,15690.57,Fournisseur B
+TXN-100718,2025-02-08,Ressources Humaines,10640.51,Fournisseur A
+TXN-101041,2025-02-08,Ventes,513.42,Fournisseur C
+TXN-100727,2025-02-09,Ressources Humaines,302.37,Fournisseur C
+TXN-100123,2025-02-09,Marketing,2400.54,Fournisseur A
+TXN-101030,2025-02-10,Ventes,1373.27,Fournisseur B
+TXN-101329,2025-02-10,R&D,4434.21,Fournisseur A
+TXN-101933,2025-02-10,Administration,1693.17,Fournisseur A
+TXN-101037,2025-02-11,Ventes,16206.02,Fournisseur D
+TXN-101937,2025-02-11,Administration,2719.13,Fournisseur B
+TXN-100721,2025-02-13,Ressources Humaines,167.25,Fournisseur A
+TXN-100731,2025-02-15,Ressources Humaines,5234.95,Fournisseur D
+TXN-100730,2025-02-15,Ressources Humaines,1772.14,Interne
+TXN-101651,2025-02-15,Logistique,7168.32,Interne
+TXN-100723,2025-02-16,Ressources Humaines,955.57,Fournisseur E
+TXN-101330,2025-02-16,R&D,4914.5,Fournisseur E
+TXN-101332,2025-02-16,R&D,4793.78,Interne
+TXN-100396,2025-02-16,IT & Infrastructure,11452.6,Fournisseur D
+TXN-101650,2025-02-16,Logistique,7365.04,Fournisseur D
+TXN-101035,2025-02-17,Ventes,347.21,Fournisseur C
+TXN-100401,2025-02-17,IT & Infrastructure,1316.12,Fournisseur D
+TXN-100732,2025-02-17,Ressources Humaines,169.65,Fournisseur E
+TXN-101941,2025-02-18,Administration,861.41,Fournisseur A
+TXN-101643,2025-02-18,Logistique,8562.6,Interne
+TXN-100395,2025-02-18,IT & Infrastructure,3045.89,Fournisseur C
+TXN-101039,2025-02-18,Ventes,220.03,Fournisseur B
+TXN-101936,2025-02-19,Administration,5540.89,Fournisseur C
+TXN-101335,2025-02-19,R&D,7851.12,Fournisseur C
+TXN-101939,2025-02-19,Administration,729.17,Fournisseur B
+TXN-100121,2025-02-19,Marketing,75.35,Fournisseur D
+TXN-101645,2025-02-20,Logistique,350.62,Fournisseur B
+TXN-101934,2025-02-21,Administration,88.07,Interne
+TXN-100720,2025-02-21,Ressources Humaines,198.56,Fournisseur E
+TXN-101935,2025-02-21,Administration,7396.6,Fournisseur C
+TXN-101033,2025-02-22,Ventes,23453.94,Fournisseur A
+TXN-101036,2025-02-22,Ventes,10517.51,Fournisseur E
+TXN-100724,2025-02-22,Ressources Humaines,865.85,Fournisseur A
+TXN-101338,2025-02-22,R&D,2902.06,Fournisseur B
+TXN-100726,2025-02-22,Ressources Humaines,228.73,Fournisseur D
+TXN-100394,2025-02-22,IT & Infrastructure,31990.72,Interne
+TXN-100725,2025-02-24,Ressources Humaines,1702.44,Fournisseur A
+TXN-101647,2025-02-24,Logistique,6910.88,Fournisseur A
+TXN-100722,2025-02-25,Ressources Humaines,2281.34,Fournisseur B
+TXN-100400,2025-02-25,IT & Infrastructure,5315.05,Fournisseur C
+TXN-101940,2025-02-25,Administration,1087.16,Fournisseur A
+TXN-100119,2025-02-26,Marketing,609.8,Fournisseur B
+TXN-100125,2025-02-26,Marketing,5871.67,Fournisseur D
+TXN-100126,2025-02-26,Marketing,1215.04,Fournisseur A
+TXN-100719,2025-02-27,Ressources Humaines,354.39,Fournisseur A
+TXN-100122,2025-02-27,Marketing,10915.4,Fournisseur C
+TXN-101642,2025-02-27,Logistique,679.4,Fournisseur C
+TXN-101031,2025-02-28,Ventes,4549.08,Fournisseur B
+TXN-101040,2025-02-28,Ventes,87.0,Fournisseur E
+TXN-101956,2025-03-02,Administration,630.43,Interne
+TXN-100409,2025-03-02,IT & Infrastructure,11878.0,Fournisseur E
+TXN-100411,2025-03-02,IT & Infrastructure,835.47,Interne
+TXN-100736,2025-03-03,Ressources Humaines,3470.48,Fournisseur E
+TXN-101345,2025-03-03,R&D,7681.3,Fournisseur B
+TXN-101949,2025-03-04,Administration,396.38,Fournisseur A
+TXN-100740,2025-03-04,Ressources Humaines,14543.47,Fournisseur B
+TXN-100410,2025-03-04,IT & Infrastructure,859.06,Fournisseur E
+TXN-101346,2025-03-04,R&D,23158.18,Fournisseur B
+TXN-100129,2025-03-04,Marketing,859.38,Interne
+TXN-101943,2025-03-05,Administration,2191.86,Interne
+TXN-100402,2025-03-05,IT & Infrastructure,5070.01,Fournisseur E
+TXN-100132,2025-03-05,Marketing,11177.78,Fournisseur C
+TXN-101048,2025-03-07,Ventes,5258.45,Fournisseur D
+TXN-100737,2025-03-07,Ressources Humaines,882.36,Fournisseur A
+TXN-100135,2025-03-08,Marketing,3846.08,Fournisseur C
+TXN-100131,2025-03-09,Marketing,7922.45,Fournisseur A
+TXN-101950,2025-03-09,Administration,970.51,Fournisseur A
+TXN-101652,2025-03-09,Logistique,1071.18,Fournisseur C
+TXN-101944,2025-03-09,Administration,459.71,
+TXN-100413,2025-03-09,IT & Infrastructure,491.09,Fournisseur C
+TXN-100408,2025-03-09,IT & Infrastructure,2324.31,Fournisseur A
+TXN-100138,2025-03-10,Marketing,585.16,Fournisseur C
+TXN-100407,2025-03-10,IT & Infrastructure,7556.88,Fournisseur B
+TXN-100412,2025-03-10,IT & Infrastructure,4306.97,Fournisseur D
+TXN-101951,2025-03-11,Administration,1120.06,Fournisseur E
+TXN-100136,2025-03-11,Marketing,675.13,Fournisseur D
+TXN-100137,2025-03-11,Marketing,4087.35,Interne
+TXN-100734,2025-03-11,Ressources Humaines,177.49,Fournisseur D
+TXN-100139,2025-03-12,Marketing,3468.49,Fournisseur B
+TXN-100733,2025-03-12,Ressources Humaines,3202.45,Fournisseur C
+TXN-100134,2025-03-13,Marketing,6057.86,Fournisseur D
+TXN-101952,2025-03-14,Administration,3478.09,Fournisseur A
+TXN-100133,2025-03-14,Marketing,4845.01,Fournisseur A
+TXN-101344,2025-03-14,R&D,7420.81,Fournisseur E
+TXN-100414,2025-03-14,IT & Infrastructure,1857.37,Fournisseur D
+TXN-101953,2025-03-15,Administration,4253.56,Fournisseur B
+TXN-101047,2025-03-15,Ventes,10911.18,Fournisseur C
+TXN-100741,2025-03-15,Ressources Humaines,3582.87,Interne
+TXN-101946,2025-03-16,Administration,26.24,Fournisseur E
+TXN-101045,2025-03-16,Ventes,14728.28,Interne
+TXN-101044,2025-03-16,Ventes,3001.49,Fournisseur E
+TXN-100405,2025-03-16,IT & Infrastructure,16774.48,Fournisseur D
+TXN-101945,2025-03-16,Administration,1736.38,Fournisseur E
+TXN-100403,2025-03-17,IT & Infrastructure,4405.33,Fournisseur E
+TXN-100739,2025-03-18,Ressources Humaines,1904.29,Fournisseur E
+TXN-101654,2025-03-18,Logistique,37216.21,Fournisseur D
+TXN-100738,2025-03-18,Ressources Humaines,413.81,Fournisseur C
+TXN-101653,2025-03-19,Logistique,3635.73,Interne
+TXN-101340,2025-03-19,R&D,15553.37,Fournisseur B
+TXN-100130,2025-03-19,Marketing,3822.45,Fournisseur B
+TXN-100735,2025-03-19,Ressources Humaines,2896.62,Fournisseur C
+TXN-100140,2025-03-20,Marketing,2690.38,Fournisseur B
+TXN-100406,2025-03-21,IT & Infrastructure,2437.88,Fournisseur B
+TXN-101955,2025-03-22,Administration,2153.97,Fournisseur C
+TXN-100404,2025-03-22,IT & Infrastructure,7914.94,Fournisseur C
+TXN-101042,2025-03-22,Ventes,8781.45,Fournisseur B
+TXN-101656,2025-03-23,Logistique,1054.83,Fournisseur E
+TXN-101947,2025-03-24,Administration,1473.4,Fournisseur B
+TXN-101342,2025-03-24,R&D,9138.8,Fournisseur C
+TXN-101954,2025-03-25,Administration,696.69,Fournisseur A
+TXN-101043,2025-03-25,Ventes,8511.2,Fournisseur B
+TXN-101341,2025-03-26,R&D,20174.45,Fournisseur B
+TXN-101046,2025-03-26,Ventes,13609.68,Fournisseur E
+TXN-101655,2025-03-27,Logistique,1987.67,Fournisseur B
+TXN-101343,2025-03-28,R&D,3241.67,Fournisseur A
+TXN-101942,2025-03-28,Administration,518.24,Fournisseur B
+TXN-101948,2025-03-28,Administration,737.18,Interne
+TXN-101350,2025-04-02,R&D,13563.62,Fournisseur C
+TXN-100746,2025-04-02,Ressources Humaines,411.48,Fournisseur E
+TXN-100143,2025-04-02,Marketing,3248.3,Fournisseur B
+TXN-101051,2025-04-03,Ventes,880.15,Fournisseur A
+TXN-100141,2025-04-03,Marketing,2061.51,Fournisseur B
+TXN-100749,2025-04-03,Ressources Humaines,88.53,Fournisseur C
+TXN-100424,2025-04-03,IT & Infrastructure,16884.81,Fournisseur E
+TXN-100743,2025-04-03,Ressources Humaines,2154.52,Fournisseur C
+TXN-101049,2025-04-04,Ventes,4146.13,Fournisseur E
+TXN-100142,2025-04-06,Marketing,4862.31,Interne
+TXN-100421,2025-04-06,IT & Infrastructure,2828.83,Interne
+TXN-101352,2025-04-06,R&D,5030.75,Fournisseur A
+TXN-100416,2025-04-07,IT & Infrastructure,214.82,Fournisseur E
+TXN-101958,2025-04-08,Administration,248.59,Fournisseur B
+TXN-100751,2025-04-08,Ressources Humaines,4150.3,Fournisseur D
+TXN-101666,2025-04-09,Logistique,2260.29,Fournisseur A
+TXN-101658,2025-04-09,Logistique,1501.65,Fournisseur A
+TXN-101659,2025-04-10,Logistique,3620.36,Interne
+TXN-100744,2025-04-11,Ressources Humaines,8184.28,Interne
+TXN-100423,2025-04-11,IT & Infrastructure,2245.04,Fournisseur D
+TXN-100425,2025-04-11,IT & Infrastructure,4073.17,Fournisseur A
+TXN-100747,2025-04-12,Ressources Humaines,4872.23,Fournisseur C
+TXN-101348,2025-04-12,R&D,13242.92,Interne
+TXN-100415,2025-04-13,IT & Infrastructure,2661.52,Fournisseur D
+TXN-101667,2025-04-13,Logistique,2194.22,Interne
+TXN-101664,2025-04-13,Logistique,20501.74,Fournisseur D
+TXN-101351,2025-04-14,R&D,12187.3,Fournisseur D
+TXN-101662,2025-04-14,Logistique,2092.44,Fournisseur C
+TXN-101665,2025-04-14,Logistique,1977.23,Fournisseur B
+TXN-100420,2025-04-14,IT & Infrastructure,2117.29,Fournisseur E
+TXN-100145,2025-04-15,Marketing,14580.58,Fournisseur E
+TXN-101964,2025-04-16,Administration,3046.25,Fournisseur C
+TXN-101957,2025-04-17,Administration,1573.56,Fournisseur A
+TXN-100144,2025-04-18,Marketing,3046.18,Interne
+TXN-100427,2025-04-18,IT & Infrastructure,5977.32,Fournisseur A
+TXN-101349,2025-04-18,R&D,4350.99,Fournisseur D
+TXN-101961,2025-04-18,Administration,545.03,Interne
+TXN-101663,2025-04-18,Logistique,3331.64,Interne
+TXN-101661,2025-04-18,Logistique,1151.98,Fournisseur D
+TXN-101053,2025-04-19,Ventes,1412.43,Fournisseur B
+TXN-100148,2025-04-19,Marketing,6053.5,Fournisseur A
+TXN-101959,2025-04-19,Administration,1445.33,Fournisseur C
+TXN-101347,2025-04-20,R&D,2546.57,Fournisseur B
+TXN-101052,2025-04-20,Ventes,17808.48,Fournisseur E
+TXN-101050,2025-04-21,Ventes,13227.78,Fournisseur A
+TXN-101963,2025-04-21,Administration,547.27,Fournisseur A
+TXN-101056,2025-04-21,Ventes,3201.26,Fournisseur E
+TXN-101657,2025-04-21,Logistique,3290.88,Fournisseur B
+TXN-101054,2025-04-22,Ventes,6930.2,Fournisseur A
+TXN-100419,2025-04-22,IT & Infrastructure,4028.51,Fournisseur C
+TXN-100428,2025-04-22,IT & Infrastructure,2938.69,Fournisseur D
+TXN-101353,2025-04-22,R&D,7653.34,Interne
+TXN-100750,2025-04-22,Ressources Humaines,2840.68,Fournisseur D
+TXN-100426,2025-04-23,IT & Infrastructure,3936.95,Fournisseur D
+TXN-101354,2025-04-23,R&D,3699.99,Fournisseur B
+TXN-101055,2025-04-24,Ventes,17142.92,Fournisseur E
+TXN-100418,2025-04-24,IT & Infrastructure,1117.85,Interne
+TXN-100745,2025-04-25,Ressources Humaines,1349.29,Interne
+TXN-100752,2025-04-25,Ressources Humaines,949.61,Fournisseur B
+TXN-101960,2025-04-25,Administration,1473.6,Fournisseur B
+TXN-100146,2025-04-26,Marketing,10884.24,Fournisseur A
+TXN-100422,2025-04-26,IT & Infrastructure,544.65,Interne
+TXN-100748,2025-04-27,Ressources Humaines,2861.74,Fournisseur E
+TXN-101965,2025-04-27,Administration,2324.9,Interne
+TXN-101966,2025-04-27,Administration,3215.9,Fournisseur E
+TXN-100147,2025-04-27,Marketing,4840.89,Fournisseur D
+TXN-101660,2025-04-27,Logistique,1357.0,Fournisseur D
+TXN-101962,2025-04-28,Administration,4775.98,Fournisseur B
+TXN-100742,2025-04-28,Ressources Humaines,2633.13,Fournisseur C
+TXN-100417,2025-04-28,IT & Infrastructure,13273.19,Fournisseur A
+TXN-101355,2025-04-28,R&D,9321.59,Fournisseur B
+TXN-101357,2025-05-02,R&D,1024.18,Fournisseur B
+TXN-101065,2025-05-02,Ventes,7440.11,Fournisseur D
+TXN-101363,2025-05-02,R&D,10300.01,Interne
+TXN-101677,2025-05-02,Logistique,2675.5,Fournisseur C
+TXN-100754,2025-05-02,Ressources Humaines,342.25,Fournisseur E
+TXN-100756,2025-05-03,Ressources Humaines,493.67,Fournisseur C
+TXN-101356,2025-05-03,R&D,1543.2,Fournisseur C
+TXN-101360,2025-05-03,R&D,20961.74,Fournisseur A
+TXN-100432,2025-05-03,IT & Infrastructure,26.72,Fournisseur C
+TXN-101364,2025-05-03,R&D,4099.26,Interne
+TXN-100149,2025-05-04,Marketing,5080.35,Fournisseur B
+TXN-101971,2025-05-04,Administration,6520.86,Fournisseur A
+TXN-100436,2025-05-04,IT & Infrastructure,615.27,Interne
+TXN-101067,2025-05-04,Ventes,768.45,Fournisseur B
+TXN-100758,2025-05-05,Ressources Humaines,8.29,Fournisseur A
+TXN-101365,2025-05-05,R&D,3448.29,Fournisseur E
+TXN-101674,2025-05-05,Logistique,7799.44,Fournisseur C
+TXN-100765,2025-05-05,Ressources Humaines,2695.44,Fournisseur A
+TXN-100760,2025-05-06,Ressources Humaines,2442.86,Fournisseur E
+TXN-101368,2025-05-06,R&D,5816.34,Fournisseur D
+TXN-100150,2025-05-06,Marketing,592.87,Fournisseur A
+TXN-101061,2025-05-07,Ventes,5831.37,Fournisseur D
+TXN-100440,2025-05-09,IT & Infrastructure,13448.39,Fournisseur E
+TXN-101366,2025-05-09,R&D,923.75,Fournisseur B
+TXN-100764,2025-05-09,Ressources Humaines,948.29,Fournisseur B
+TXN-101062,2025-05-09,Ventes,4025.67,Interne
+TXN-101672,2025-05-09,Logistique,1302.56,Fournisseur B
+TXN-100759,2025-05-09,Ressources Humaines,7147.77,Fournisseur E
+TXN-101361,2025-05-09,R&D,902.55,Interne
+TXN-100753,2025-05-10,Ressources Humaines,842.69,Fournisseur B
+TXN-100430,2025-05-10,IT & Infrastructure,5107.59,Fournisseur D
+TXN-101369,2025-05-10,R&D,11134.35,Fournisseur C
+TXN-101059,2025-05-11,Ventes,3723.24,Fournisseur D
+TXN-101367,2025-05-11,R&D,121.36,Fournisseur A
+TXN-101673,2025-05-12,Logistique,2289.2,Interne
+TXN-101362,2025-05-12,R&D,6472.62,Fournisseur D
+TXN-101671,2025-05-13,Logistique,3468.03,Fournisseur D
+TXN-101676,2025-05-13,Logistique,3892.62,Fournisseur A
+TXN-101359,2025-05-14,R&D,3949.05,Fournisseur E
+TXN-101969,2025-05-14,Administration,964.84,Fournisseur D
+TXN-100153,2025-05-14,Marketing,3844.78,Interne
+TXN-101970,2025-05-15,Administration,725.63,Fournisseur A
+TXN-100157,2025-05-15,Marketing,2422.9,Fournisseur B
+TXN-101668,2025-05-15,Logistique,8484.08,Fournisseur B
+TXN-100154,2025-05-16,Marketing,3206.66,Interne
+TXN-100434,2025-05-16,IT & Infrastructure,221.28,Fournisseur C
+TXN-100435,2025-05-17,IT & Infrastructure,2322.08,Fournisseur B
+TXN-100152,2025-05-17,Marketing,1892.73,Fournisseur C
+TXN-100438,2025-05-17,IT & Infrastructure,2447.08,Fournisseur A
+TXN-100151,2025-05-17,Marketing,14866.33,Fournisseur A
+TXN-101967,2025-05-17,Administration,3280.6,Fournisseur D
+TXN-101060,2025-05-18,Ventes,1332.79,Interne
+TXN-100158,2025-05-18,Marketing,8973.11,Fournisseur A
+TXN-100433,2025-05-18,IT & Infrastructure,20036.58,Fournisseur E
+TXN-101358,2025-05-18,R&D,2678.21,Fournisseur B
+TXN-101968,2025-05-19,Administration,9072.4,Fournisseur E
+TXN-100431,2025-05-19,IT & Infrastructure,6561.56,Fournisseur D
+TXN-100761,2025-05-20,Ressources Humaines,3199.04,Fournisseur E
+TXN-101675,2025-05-20,Logistique,1899.27,Interne
+TXN-100429,2025-05-21,IT & Infrastructure,7180.54,Fournisseur C
+TXN-101066,2025-05-22,Ventes,1945.84,Fournisseur A
+TXN-100155,2025-05-22,Marketing,2193.32,Fournisseur E
+TXN-100441,2025-05-22,IT & Infrastructure,2263.88,Interne
+TXN-101058,2025-05-22,Ventes,14423.18,Fournisseur D
+TXN-101063,2025-05-23,Ventes,5166.05,Fournisseur D
+TXN-101678,2025-05-23,Logistique,1334.31,Fournisseur A
+TXN-100156,2025-05-23,Marketing,4721.41,Fournisseur D
+TXN-101370,2025-05-23,R&D,13000.47,Fournisseur A
+TXN-101670,2025-05-24,Logistique,1757.66,Fournisseur C
+TXN-101057,2025-05-24,Ventes,2873.64,Fournisseur D
+TXN-100762,2025-05-24,Ressources Humaines,3111.88,Fournisseur B
+TXN-100755,2025-05-24,Ressources Humaines,6483.0,Interne
+TXN-100763,2025-05-24,Ressources Humaines,856.39,Fournisseur B
+TXN-101679,2025-05-25,Logistique,1540.23,Interne
+TXN-101669,2025-05-27,Logistique,1366.57,Fournisseur C
+TXN-101064,2025-05-27,Ventes,3712.07,Fournisseur D
+TXN-100159,2025-05-27,Marketing,199.87,Fournisseur E
+TXN-100757,2025-05-28,Ressources Humaines,582.44,Fournisseur D
+TXN-100437,2025-05-28,IT & Infrastructure,1006.19,Fournisseur E
+TXN-100439,2025-05-28,IT & Infrastructure,2049.94,Fournisseur C
+TXN-101980,2025-06-02,Administration,343.9,Fournisseur B
+TXN-101684,2025-06-02,Logistique,3762.31,Fournisseur A
+TXN-101686,2025-06-02,Logistique,1308.72,Interne
+TXN-101380,2025-06-03,R&D,20602.38,Fournisseur A
+TXN-100766,2025-06-03,Ressources Humaines,5010.63,Fournisseur E
+TXN-101373,2025-06-04,R&D,4981.39,Interne
+TXN-101074,2025-06-04,Ventes,3550.46,Fournisseur B
+TXN-101982,2025-06-04,Administration,1511.43,Fournisseur A
+TXN-100449,2025-06-04,IT & Infrastructure,868.76,Fournisseur B
+TXN-101080,2025-06-04,Ventes,1318.88,Fournisseur E
+TXN-100448,2025-06-05,IT & Infrastructure,8712.87,Interne
+TXN-101681,2025-06-05,Logistique,8197.34,Fournisseur D
+TXN-100774,2025-06-06,Ressources Humaines,3425.74,Interne
+TXN-100771,2025-06-06,Ressources Humaines,3286.54,Fournisseur C
+TXN-101973,2025-06-06,Administration,208.15,Interne
+TXN-101069,2025-06-07,Ventes,198.61,Fournisseur A
+TXN-101372,2025-06-07,R&D,567.75,Fournisseur D
+TXN-101073,2025-06-08,Ventes,4950.32,Fournisseur E
+TXN-100773,2025-06-09,Ressources Humaines,1741.91,Fournisseur C
+TXN-101371,2025-06-10,R&D,844.82,Fournisseur A
+TXN-100164,2025-06-10,Marketing,13728.96,Fournisseur A
+TXN-101075,2025-06-11,Ventes,2491.07,Fournisseur A
+TXN-101977,2025-06-11,Administration,1099.44,Interne
+TXN-100769,2025-06-11,Ressources Humaines,4957.43,Fournisseur B
+TXN-101972,2025-06-11,Administration,1550.33,Fournisseur B
+TXN-100445,2025-06-11,IT & Infrastructure,4082.52,Interne
+TXN-101070,2025-06-12,Ventes,3674.6,Fournisseur E
+TXN-101077,2025-06-12,Ventes,3928.01,Fournisseur E
+TXN-101976,2025-06-12,Administration,312.1,Fournisseur A
+TXN-101683,2025-06-13,Logistique,13031.61,Fournisseur B
+TXN-100443,2025-06-13,IT & Infrastructure,852.13,Fournisseur B
+TXN-100446,2025-06-13,IT & Infrastructure,7764.01,Fournisseur C
+TXN-100447,2025-06-13,IT & Infrastructure,4867.09,Fournisseur B
+TXN-100768,2025-06-14,Ressources Humaines,135.11,Interne
+TXN-100770,2025-06-14,Ressources Humaines,1975.69,Fournisseur A
+TXN-101975,2025-06-15,Administration,1253.38,Interne
+TXN-101072,2025-06-15,Ventes,10538.92,Fournisseur E
+TXN-100163,2025-06-16,Marketing,7696.2,Fournisseur B
+TXN-100442,2025-06-16,IT & Infrastructure,17736.6,Fournisseur B
+TXN-101983,2025-06-17,Administration,6.35,Fournisseur D
+TXN-101374,2025-06-18,R&D,835.4,Fournisseur B
+TXN-101081,2025-06-18,Ventes,3536.14,Fournisseur E
+TXN-101978,2025-06-19,Administration,8100.32,Fournisseur E
+TXN-100161,2025-06-19,Marketing,11911.09,Fournisseur B
+TXN-100444,2025-06-19,IT & Infrastructure,3006.58,Fournisseur C
+TXN-101379,2025-06-20,R&D,8132.72,Fournisseur C
+TXN-101376,2025-06-20,R&D,5012.8,Fournisseur B
+TXN-100450,2025-06-20,IT & Infrastructure,9054.77,Fournisseur A
+TXN-101377,2025-06-21,R&D,1819.98,Fournisseur D
+TXN-100767,2025-06-21,Ressources Humaines,223.14,Fournisseur C
+TXN-101078,2025-06-22,Ventes,2451.75,Interne
+TXN-100772,2025-06-23,Ressources Humaines,4416.02,Interne
+TXN-101079,2025-06-23,Ventes,5779.68,Fournisseur D
+TXN-100162,2025-06-23,Marketing,1382.69,Fournisseur C
+TXN-100160,2025-06-24,Marketing,1775.99,Interne
+TXN-101076,2025-06-24,Ventes,672.26,Fournisseur E
+TXN-101981,2025-06-25,Administration,454.56,Interne
+TXN-101974,2025-06-25,Administration,57.63,Interne
+TXN-101068,2025-06-25,Ventes,4770.57,Fournisseur C
+TXN-101071,2025-06-27,Ventes,1094.24,Fournisseur C
+TXN-101685,2025-06-27,Logistique,4811.64,Fournisseur A
+TXN-101680,2025-06-27,Logistique,6411.02,Interne
+TXN-101082,2025-06-27,Ventes,346.19,Fournisseur B
+TXN-100165,2025-06-27,Marketing,808.59,Fournisseur A
+TXN-101979,2025-06-28,Administration,3835.41,Fournisseur B
+TXN-101375,2025-06-28,R&D,10121.65,Fournisseur D
+TXN-101682,2025-06-28,Logistique,1509.54,Fournisseur D
+TXN-101378,2025-06-28,R&D,9398.54,Fournisseur C
+TXN-100171,2025-07-02,Marketing,1677.05,Fournisseur A
+TXN-101088,2025-07-03,Ventes,6636.94,Fournisseur D
+TXN-100458,2025-07-03,IT & Infrastructure,344.91,Fournisseur B
+TXN-101693,2025-07-03,Logistique,4698.91,Fournisseur C
+TXN-101984,2025-07-03,Administration,1607.79,Fournisseur B
+TXN-101393,2025-07-04,R&D,385.14,Fournisseur A
+TXN-101988,2025-07-04,Administration,722.38,Interne
+TXN-101986,2025-07-04,Administration,1769.59,Fournisseur E
+TXN-100168,2025-07-05,Marketing,4637.53,Fournisseur C
+TXN-100776,2025-07-05,Ressources Humaines,4089.44,Fournisseur B
+TXN-101381,2025-07-07,R&D,73.75,Fournisseur D
+TXN-101394,2025-07-08,R&D,3120.46,Fournisseur A
+TXN-101383,2025-07-08,R&D,19131.65,Fournisseur D
+TXN-100778,2025-07-08,Ressources Humaines,1628.12,Fournisseur B
+TXN-100174,2025-07-09,Marketing,2590.44,Fournisseur E
+TXN-100780,2025-07-09,Ressources Humaines,6607.36,Fournisseur D
+TXN-100457,2025-07-10,IT & Infrastructure,4499.44,Fournisseur D
+TXN-101388,2025-07-10,R&D,15991.14,Fournisseur E
+TXN-100779,2025-07-11,Ressources Humaines,2341.47,Fournisseur D
+TXN-100461,2025-07-13,IT & Infrastructure,6956.93,Interne
+TXN-100166,2025-07-13,Marketing,2031.6,Fournisseur E
+TXN-100176,2025-07-13,Marketing,1108.02,Fournisseur A
+TXN-100172,2025-07-14,Marketing,2284.83,Interne
+TXN-100781,2025-07-14,Ressources Humaines,1253.15,Fournisseur D
+TXN-100175,2025-07-14,Marketing,1118.08,Fournisseur B
+TXN-101083,2025-07-15,Ventes,2403.11,Interne
+TXN-101688,2025-07-15,Logistique,586.13,Fournisseur D
+TXN-101987,2025-07-15,Administration,3918.45,Fournisseur D
+TXN-101391,2025-07-16,R&D,6669.11,Fournisseur E
+TXN-100453,2025-07-16,IT & Infrastructure,1775.67,Interne
+TXN-101695,2025-07-16,Logistique,4080.05,Fournisseur B
+TXN-100462,2025-07-16,IT & Infrastructure,4804.41,Fournisseur A
+TXN-100460,2025-07-16,IT & Infrastructure,2653.15,Fournisseur C
+TXN-101387,2025-07-16,R&D,24.65,Interne
+TXN-101386,2025-07-17,R&D,1828.33,Fournisseur E
+TXN-101385,2025-07-17,R&D,4744.81,Fournisseur A
+TXN-101384,2025-07-17,R&D,3481.47,Fournisseur A
+TXN-100169,2025-07-17,Marketing,15000.83,Fournisseur A
+TXN-100455,2025-07-17,IT & Infrastructure,15235.49,Fournisseur D
+TXN-101086,2025-07-18,Ventes,3883.89,Fournisseur E
+TXN-100167,2025-07-19,Marketing,1116.08,Fournisseur A
+TXN-100775,2025-07-19,Ressources Humaines,1561.96,Fournisseur E
+TXN-101087,2025-07-19,Ventes,948.64,Fournisseur E
+TXN-101989,2025-07-20,Administration,2540.07,Fournisseur D
+TXN-100170,2025-07-20,Marketing,7477.45,Fournisseur D
+TXN-101091,2025-07-20,Ventes,11567.17,Fournisseur C
+TXN-100459,2025-07-21,IT & Infrastructure,4552.35,Fournisseur E
+TXN-101689,2025-07-21,Logistique,9541.1,Fournisseur D
+TXN-101084,2025-07-21,Ventes,10909.71,Fournisseur B
+TXN-100456,2025-07-22,IT & Infrastructure,2431.14,Fournisseur B
+TXN-100451,2025-07-22,IT & Infrastructure,490.07,Fournisseur B
+TXN-101390,2025-07-22,R&D,463.59,Fournisseur D
+TXN-101382,2025-07-22,R&D,3333.38,Fournisseur C
+TXN-101692,2025-07-22,Logistique,5861.08,Fournisseur B
+TXN-100454,2025-07-22,IT & Infrastructure,8910.4,Fournisseur E
+TXN-101089,2025-07-23,Ventes,7614.36,Fournisseur D
+TXN-101389,2025-07-23,R&D,5740.18,Fournisseur E
+TXN-101990,2025-07-23,Administration,3766.88,Fournisseur E
+TXN-101687,2025-07-24,Logistique,2472.86,Fournisseur D
+TXN-101690,2025-07-24,Logistique,4880.67,Fournisseur E
+TXN-101985,2025-07-24,Administration,3572.07,Fournisseur E
+TXN-100173,2025-07-24,Marketing,3779.67,Fournisseur C
+TXN-101392,2025-07-24,R&D,1822.88,Fournisseur C
+TXN-101085,2025-07-24,Ventes,8147.34,Fournisseur A
+TXN-101694,2025-07-25,Logistique,7052.0,Fournisseur A
+TXN-101090,2025-07-25,Ventes,213.66,Fournisseur C
+TXN-100452,2025-07-27,IT & Infrastructure,3654.3,Fournisseur D
+TXN-101691,2025-07-27,Logistique,73.48,Fournisseur D
+TXN-100777,2025-07-28,Ressources Humaines,10269.2,Fournisseur D
+TXN-100183,2025-08-02,Marketing,157.23,Fournisseur A
+TXN-100182,2025-08-02,Marketing,13210.23,Fournisseur A
+TXN-100184,2025-08-03,Marketing,7120.26,Interne
+TXN-100789,2025-08-03,Ressources Humaines,478.54,Fournisseur C
+TXN-102003,2025-08-03,Administration,367.22,Interne
+TXN-101403,2025-08-04,R&D,2394.05,Fournisseur D
+TXN-102000,2025-08-04,Administration,170.66,Fournisseur E
+TXN-101092,2025-08-04,Ventes,1132.23,Interne
+TXN-101395,2025-08-04,R&D,659.33,Fournisseur E
+TXN-101405,2025-08-05,R&D,4328.58,Fournisseur C
+TXN-101401,2025-08-05,R&D,1124.82,Fournisseur A
+TXN-100782,2025-08-05,Ressources Humaines,742.08,Fournisseur A
+TXN-101096,2025-08-06,Ventes,2901.17,Fournisseur E
+TXN-102001,2025-08-06,Administration,1616.68,Fournisseur E
+TXN-101404,2025-08-06,R&D,973.31,Fournisseur A
+TXN-100179,2025-08-07,Marketing,3193.02,Fournisseur A
+TXN-101701,2025-08-07,Logistique,1708.96,Fournisseur E
+TXN-101705,2025-08-07,Logistique,2312.55,Fournisseur B
+TXN-101397,2025-08-07,R&D,4380.73,Fournisseur B
+TXN-100470,2025-08-08,IT & Infrastructure,2706.06,Fournisseur D
+TXN-100177,2025-08-08,Marketing,6015.16,Fournisseur E
+TXN-100473,2025-08-08,IT & Infrastructure,8218.1,Fournisseur C
+TXN-101407,2025-08-09,R&D,2782.58,Fournisseur B
+TXN-100472,2025-08-09,IT & Infrastructure,1213.29,Fournisseur B
+TXN-101409,2025-08-10,R&D,2259.45,Fournisseur D
+TXN-101703,2025-08-11,Logistique,1278.21,Fournisseur B
+TXN-101408,2025-08-11,R&D,12036.59,Interne
+TXN-101093,2025-08-11,Ventes,27242.69,Interne
+TXN-101992,2025-08-11,Administration,355.42,Fournisseur E
+TXN-101994,2025-08-11,Administration,3743.92,Fournisseur D
+TXN-101995,2025-08-11,Administration,2664.18,Interne
+TXN-101400,2025-08-13,R&D,7603.02,Fournisseur B
+TXN-102002,2025-08-13,Administration,1466.08,Fournisseur B
+TXN-101700,2025-08-13,Logistique,3225.67,Fournisseur C
+TXN-100794,2025-08-14,Ressources Humaines,2726.18,Fournisseur E
+TXN-100796,2025-08-14,Ressources Humaines,1394.22,Fournisseur D
+TXN-100469,2025-08-14,IT & Infrastructure,247.26,Interne
+TXN-100468,2025-08-14,IT & Infrastructure,2549.45,Fournisseur D
+TXN-101991,2025-08-14,Administration,934.08,Fournisseur D
+TXN-100791,2025-08-15,Ressources Humaines,3242.57,Fournisseur D
+TXN-101402,2025-08-15,R&D,100.58,Fournisseur C
+TXN-101399,2025-08-15,R&D,983.62,Fournisseur B
+TXN-100790,2025-08-15,Ressources Humaines,1310.88,Interne
+TXN-100785,2025-08-15,Ressources Humaines,437.81,Fournisseur E
+TXN-100793,2025-08-15,Ressources Humaines,3703.18,Fournisseur D
+TXN-101698,2025-08-16,Logistique,1824.42,Fournisseur C
+TXN-101707,2025-08-16,Logistique,652.62,Interne
+TXN-101697,2025-08-16,Logistique,1972.19,Fournisseur E
+TXN-100786,2025-08-16,Ressources Humaines,1348.68,Fournisseur D
+TXN-100474,2025-08-17,IT & Infrastructure,3698.54,Fournisseur C
+TXN-101706,2025-08-17,Logistique,4311.49,Fournisseur B
+TXN-100783,2025-08-18,Ressources Humaines,4275.91,Interne
+TXN-100787,2025-08-18,Ressources Humaines,303.73,Fournisseur E
+TXN-101094,2025-08-18,Ventes,3594.15,Fournisseur B
+TXN-100181,2025-08-19,Marketing,130.67,Fournisseur E
+TXN-101699,2025-08-19,Logistique,7450.72,Interne
+TXN-101398,2025-08-19,R&D,5956.45,Fournisseur C
+TXN-101993,2025-08-19,Administration,2624.51,Fournisseur E
+TXN-100471,2025-08-19,IT & Infrastructure,4882.23,Fournisseur D
+TXN-101396,2025-08-20,R&D,3922.22,Fournisseur C
+TXN-100788,2025-08-21,Ressources Humaines,502.17,Fournisseur A
+TXN-102004,2025-08-21,Administration,658.98,Fournisseur C
+TXN-101999,2025-08-21,Administration,751.44,Fournisseur A
+TXN-100467,2025-08-22,IT & Infrastructure,2857.78,Fournisseur A
+TXN-100466,2025-08-22,IT & Infrastructure,3083.04,Fournisseur B
+TXN-100465,2025-08-22,IT & Infrastructure,10787.2,Fournisseur E
+TXN-101996,2025-08-22,Administration,197.91,Fournisseur B
+TXN-100178,2025-08-22,Marketing,7595.1,Interne
+TXN-101696,2025-08-23,Logistique,4182.82,Fournisseur C
+TXN-101708,2025-08-24,Logistique,4412.65,Fournisseur A
+TXN-101702,2025-08-25,Logistique,1434.01,Fournisseur B
+TXN-100463,2025-08-25,IT & Infrastructure,6441.88,Fournisseur E
+TXN-100180,2025-08-26,Marketing,10551.36,Fournisseur B
+TXN-101998,2025-08-26,Administration,1393.92,Fournisseur B
+TXN-101098,2025-08-26,Ventes,4557.45,Fournisseur E
+TXN-100792,2025-08-26,Ressources Humaines,779.61,Fournisseur C
+TXN-101095,2025-08-26,Ventes,2123.59,Fournisseur C
+TXN-101097,2025-08-26,Ventes,3080.8,Fournisseur A
+TXN-101704,2025-08-26,Logistique,2313.34,Fournisseur A
+TXN-100784,2025-08-27,Ressources Humaines,3508.98,Fournisseur E
+TXN-101997,2025-08-27,Administration,2131.99,Fournisseur E
+TXN-101406,2025-08-27,R&D,12341.39,Fournisseur B
+TXN-100795,2025-08-27,Ressources Humaines,923.17,Fournisseur D
+TXN-100464,2025-08-28,IT & Infrastructure,6322.0,Fournisseur A
+TXN-100191,2025-09-02,Marketing,6953.49,Fournisseur B
+TXN-100479,2025-09-02,IT & Infrastructure,2838.89,Fournisseur C
+TXN-101416,2025-09-02,R&D,1503.82,Fournisseur C
+TXN-101413,2025-09-02,R&D,4651.26,Fournisseur A
+TXN-100190,2025-09-03,Marketing,6849.1,Fournisseur B
+TXN-101418,2025-09-03,R&D,5869.69,Fournisseur B
+TXN-101100,2025-09-03,Ventes,4042.79,Fournisseur E
+TXN-102013,2025-09-03,Administration,322.13,Fournisseur E
+TXN-100187,2025-09-04,Marketing,259.14,Fournisseur E
+TXN-101106,2025-09-04,Ventes,3067.4,Fournisseur D
+TXN-100798,2025-09-04,Ressources Humaines,7.62,Fournisseur E
+TXN-100192,2025-09-04,Marketing,5083.5,Interne
+TXN-100475,2025-09-05,IT & Infrastructure,17632.36,Fournisseur C
+TXN-101414,2025-09-06,R&D,6523.33,
+TXN-101412,2025-09-07,R&D,1772.35,Fournisseur A
+TXN-102006,2025-09-07,Administration,2176.21,Fournisseur B
+TXN-100801,2025-09-07,Ressources Humaines,3542.6,Fournisseur B
+TXN-101112,2025-09-08,Ventes,1187.93,
+TXN-101111,2025-09-08,Ventes,3587.62,Fournisseur B
+TXN-101105,2025-09-08,Ventes,7042.02,Fournisseur C
+TXN-100477,2025-09-09,IT & Infrastructure,4845.9,Fournisseur B
+TXN-102011,2025-09-09,Administration,1754.6,Interne
+TXN-101709,2025-09-09,Logistique,5999.44,Fournisseur D
+TXN-102007,2025-09-09,Administration,1932.1,Fournisseur C
+TXN-102005,2025-09-09,Administration,1299.19,Fournisseur C
+TXN-102008,2025-09-09,Administration,971.08,Fournisseur A
+TXN-100482,2025-09-09,IT & Infrastructure,2919.2,Fournisseur E
+TXN-101411,2025-09-09,R&D,11893.13,Fournisseur D
+TXN-102010,2025-09-10,Administration,5509.68,Fournisseur D
+TXN-101422,2025-09-10,R&D,740.91,Fournisseur A
+TXN-101415,2025-09-10,R&D,2889.03,Fournisseur A
+TXN-101108,2025-09-10,Ventes,1248.83,Fournisseur B
+TXN-101712,2025-09-11,Logistique,312.94,Fournisseur A
+TXN-102014,2025-09-11,Administration,2503.77,Fournisseur A
+TXN-101421,2025-09-11,R&D,5589.03,Fournisseur E
+TXN-101710,2025-09-12,Logistique,12582.6,Fournisseur C
+TXN-100480,2025-09-12,IT & Infrastructure,13203.21,Fournisseur D
+TXN-100802,2025-09-12,Ressources Humaines,406.34,Fournisseur D
+TXN-100800,2025-09-12,Ressources Humaines,22004.58,Fournisseur D
+TXN-101101,2025-09-13,Ventes,6774.24,Fournisseur B
+TXN-100476,2025-09-14,IT & Infrastructure,5251.95,Fournisseur E
+TXN-102009,2025-09-14,Administration,438.76,Fournisseur D
+TXN-100188,2025-09-14,Marketing,4823.74,Fournisseur A
+TXN-100195,2025-09-15,Marketing,1348.0,Fournisseur A
+TXN-101419,2025-09-15,R&D,1850.57,Fournisseur B
+TXN-101104,2025-09-16,Ventes,2696.87,Fournisseur D
+TXN-100185,2025-09-16,Marketing,1097.32,Interne
+TXN-100186,2025-09-16,Marketing,4317.82,Fournisseur D
+TXN-100193,2025-09-16,Marketing,261.95,Fournisseur E
+TXN-101109,2025-09-16,Ventes,751.82,Interne
+TXN-101102,2025-09-18,Ventes,293.2,
+TXN-100483,2025-09-19,IT & Infrastructure,6032.42,Fournisseur A
+TXN-102012,2025-09-19,Administration,1283.7,Fournisseur E
+TXN-102015,2025-09-20,Administration,1627.68,Fournisseur B
+TXN-101107,2025-09-22,Ventes,26.76,Fournisseur E
+TXN-100194,2025-09-22,Marketing,2545.9,Fournisseur D
+TXN-101711,2025-09-23,Logistique,9714.93,Fournisseur A
+TXN-100189,2025-09-23,Marketing,6142.09,Interne
+TXN-101410,2025-09-23,R&D,5018.82,Fournisseur B
+TXN-101714,2025-09-24,Logistique,3856.73,Fournisseur B
+TXN-101417,2025-09-24,R&D,677.53,Fournisseur C
+TXN-101099,2025-09-25,Ventes,11031.54,Fournisseur C
+TXN-100481,2025-09-25,IT & Infrastructure,9558.99,Fournisseur E
+TXN-101713,2025-09-27,Logistique,5050.24,Fournisseur B
+TXN-101103,2025-09-27,Ventes,6469.48,Fournisseur B
+TXN-100478,2025-09-27,IT & Infrastructure,94.7,Fournisseur A
+TXN-101423,2025-09-27,R&D,14009.59,Fournisseur E
+TXN-101420,2025-09-28,R&D,426.99,Interne
+TXN-100797,2025-09-28,Ressources Humaines,459.75,Fournisseur A
+TXN-100799,2025-09-28,Ressources Humaines,4013.13,Fournisseur B
+TXN-101110,2025-09-28,Ventes,4485.87,Fournisseur A
+TXN-101122,2025-10-02,Ventes,2793.55,Fournisseur D
+TXN-101118,2025-10-02,Ventes,223.68,Fournisseur B
+TXN-101426,2025-10-02,R&D,7036.75,Fournisseur A
+TXN-100196,2025-10-03,Marketing,29523.86,Fournisseur D
+TXN-100493,2025-10-03,IT & Infrastructure,7792.97,Fournisseur C
+TXN-101428,2025-10-04,R&D,4734.74,Fournisseur A
+TXN-101120,2025-10-04,Ventes,6474.22,Interne
+TXN-101721,2025-10-04,Logistique,3277.78,Fournisseur C
+TXN-100487,2025-10-04,IT & Infrastructure,991.05,Interne
+TXN-101727,2025-10-05,Logistique,3599.91,Fournisseur E
+TXN-101116,2025-10-05,Ventes,2184.29,Fournisseur A
+TXN-101717,2025-10-05,Logistique,915.47,Fournisseur A
+TXN-101725,2025-10-05,Logistique,3438.77,Fournisseur D
+TXN-101715,2025-10-06,Logistique,3798.32,Fournisseur C
+TXN-101125,2025-10-06,Ventes,5923.85,Fournisseur B
+TXN-101723,2025-10-06,Logistique,2405.61,Fournisseur B
+TXN-101429,2025-10-07,R&D,13470.02,Fournisseur E
+TXN-102017,2025-10-07,Administration,34.0,Fournisseur E
+TXN-100810,2025-10-07,Ressources Humaines,1843.65,Fournisseur C
+TXN-101121,2025-10-07,Ventes,9759.83,Fournisseur C
+TXN-101427,2025-10-09,R&D,11386.83,Fournisseur A
+TXN-101719,2025-10-09,Logistique,2631.94,Fournisseur E
+TXN-101716,2025-10-10,Logistique,436.71,Fournisseur D
+TXN-100490,2025-10-10,IT & Infrastructure,3347.48,Fournisseur B
+TXN-101124,2025-10-11,Ventes,3619.82,Fournisseur B
+TXN-101720,2025-10-11,Logistique,2693.52,Fournisseur C
+TXN-100492,2025-10-13,IT & Infrastructure,5523.6,Fournisseur B
+TXN-101724,2025-10-13,Logistique,324.07,Fournisseur A
+TXN-101123,2025-10-14,Ventes,7876.21,Fournisseur E
+TXN-102019,2025-10-14,Administration,599.87,Fournisseur A
+TXN-100197,2025-10-14,Marketing,4552.3,Fournisseur D
+TXN-100491,2025-10-14,IT & Infrastructure,2501.11,Fournisseur B
+TXN-101722,2025-10-15,Logistique,6237.5,Fournisseur D
+TXN-100486,2025-10-15,IT & Infrastructure,2916.85,Fournisseur A
+TXN-100806,2025-10-16,Ressources Humaines,4557.14,Fournisseur C
+TXN-102018,2025-10-16,Administration,11921.18,Interne
+TXN-101728,2025-10-16,Logistique,781.18,Interne
+TXN-100200,2025-10-17,Marketing,5040.19,Fournisseur C
+TXN-101113,2025-10-18,Ventes,8025.53,Fournisseur B
+TXN-100807,2025-10-19,Ressources Humaines,1421.31,Interne
+TXN-102021,2025-10-19,Administration,2213.11,Fournisseur C
+TXN-100199,2025-10-19,Marketing,1378.02,Fournisseur E
+TXN-101424,2025-10-19,R&D,17091.46,Fournisseur D
+TXN-101425,2025-10-19,R&D,11971.34,Fournisseur C
+TXN-102020,2025-10-20,Administration,2890.91,Fournisseur A
+TXN-100494,2025-10-20,IT & Infrastructure,3844.35,Interne
+TXN-101114,2025-10-20,Ventes,2954.84,Interne
+TXN-101718,2025-10-20,Logistique,3772.58,Fournisseur E
+TXN-100488,2025-10-21,IT & Infrastructure,12907.49,Fournisseur A
+TXN-100803,2025-10-22,Ressources Humaines,2260.22,Interne
+TXN-100484,2025-10-23,IT & Infrastructure,4365.01,Fournisseur A
+TXN-100198,2025-10-23,Marketing,2453.65,Fournisseur B
+TXN-102016,2025-10-24,Administration,4891.75,Fournisseur C
+TXN-101119,2025-10-24,Ventes,179.64,Fournisseur C
+TXN-100808,2025-10-25,Ressources Humaines,4931.35,Fournisseur C
+TXN-101115,2025-10-25,Ventes,6436.77,Fournisseur E
+TXN-101117,2025-10-27,Ventes,1162.64,Fournisseur C
+TXN-100809,2025-10-27,Ressources Humaines,8182.3,Fournisseur B
+TXN-101726,2025-10-27,Logistique,3097.33,Fournisseur D
+TXN-100489,2025-10-28,IT & Infrastructure,424.41,Fournisseur B
+TXN-100485,2025-10-28,IT & Infrastructure,15908.64,Fournisseur A
+TXN-100805,2025-10-28,Ressources Humaines,3977.67,Fournisseur A
+TXN-100804,2025-10-28,Ressources Humaines,2614.37,Fournisseur A
+TXN-102027,2025-11-02,Administration,1061.47,Fournisseur E
+TXN-101730,2025-11-02,Logistique,676.99,Fournisseur C
+TXN-100818,2025-11-03,Ressources Humaines,1638.41,Fournisseur B
+TXN-101734,2025-11-03,Logistique,1507.27,Fournisseur E
+TXN-101432,2025-11-04,R&D,1526.35,Interne
+TXN-100206,2025-11-04,Marketing,660.4,Fournisseur B
+TXN-100819,2025-11-04,Ressources Humaines,1689.72,Interne
+TXN-100502,2025-11-04,IT & Infrastructure,12727.71,Fournisseur C
+TXN-101131,2025-11-04,Ventes,26208.71,Fournisseur A
+TXN-100203,2025-11-05,Marketing,2780.5,Fournisseur A
+TXN-101733,2025-11-05,Logistique,26921.82,Fournisseur C
+TXN-102030,2025-11-05,Administration,3750.08,Fournisseur A
+TXN-101438,2025-11-05,R&D,8355.28,Fournisseur E
+TXN-102025,2025-11-06,Administration,2085.91,Fournisseur C
+TXN-101731,2025-11-07,Logistique,3087.77,Fournisseur A
+TXN-101729,2025-11-07,Logistique,799.18,Fournisseur B
+TXN-101435,2025-11-07,R&D,3487.4,Fournisseur A
+TXN-100501,2025-11-08,IT & Infrastructure,2062.42,Fournisseur A
+TXN-102024,2025-11-09,Administration,590.59,Interne
+TXN-100499,2025-11-09,IT & Infrastructure,8255.23,Fournisseur A
+TXN-102028,2025-11-09,Administration,696.3,Fournisseur A
+TXN-101437,2025-11-10,R&D,5977.18,Fournisseur A
+TXN-102026,2025-11-10,Administration,6588.56,Fournisseur E
+TXN-100498,2025-11-10,IT & Infrastructure,5744.4,Fournisseur D
+TXN-100497,2025-11-10,IT & Infrastructure,6619.23,Fournisseur A
+TXN-101433,2025-11-11,R&D,7864.16,Fournisseur A
+TXN-101126,2025-11-13,Ventes,6097.5,Fournisseur C
+TXN-100813,2025-11-13,Ressources Humaines,8791.98,Fournisseur B
+TXN-101732,2025-11-13,Logistique,2728.92,Fournisseur B
+TXN-100815,2025-11-13,Ressources Humaines,1255.58,Fournisseur B
+TXN-101436,2025-11-14,R&D,3230.8,Fournisseur D
+TXN-101132,2025-11-14,Ventes,2157.88,Fournisseur D
+TXN-101430,2025-11-14,R&D,1369.46,Fournisseur B
+TXN-101735,2025-11-14,Logistique,8374.45,Fournisseur E
+TXN-101130,2025-11-15,Ventes,1107.77,Fournisseur A
+TXN-100500,2025-11-15,IT & Infrastructure,17476.17,Fournisseur A
+TXN-100814,2025-11-16,Ressources Humaines,7259.04,Fournisseur A
+TXN-100816,2025-11-16,Ressources Humaines,1398.05,Fournisseur E
+TXN-101128,2025-11-16,Ventes,5823.66,Fournisseur C
+TXN-101440,2025-11-16,R&D,191.58,Fournisseur D
+TXN-100495,2025-11-17,IT & Infrastructure,7728.65,Fournisseur E
+TXN-102029,2025-11-19,Administration,151.12,Interne
+TXN-100201,2025-11-20,Marketing,3619.53,Fournisseur C
+TXN-100811,2025-11-20,Ressources Humaines,1591.82,Interne
+TXN-101129,2025-11-21,Ventes,527.04,Interne
+TXN-101133,2025-11-23,Ventes,2104.95,Fournisseur B
+TXN-100812,2025-11-23,Ressources Humaines,510.42,Fournisseur C
+TXN-101134,2025-11-23,Ventes,6958.25,Fournisseur D
+TXN-101439,2025-11-23,R&D,5291.16,Fournisseur E
+TXN-101441,2025-11-23,R&D,25910.22,Fournisseur D
+TXN-101127,2025-11-24,Ventes,10426.45,Interne
+TXN-101431,2025-11-25,R&D,464.06,Fournisseur E
+TXN-102022,2025-11-25,Administration,960.89,Fournisseur C
+TXN-102023,2025-11-25,Administration,7356.0,Interne
+TXN-101434,2025-11-26,R&D,11751.37,Fournisseur A
+TXN-100202,2025-11-26,Marketing,30472.97,Fournisseur C
+TXN-100496,2025-11-26,IT & Infrastructure,6998.5,Fournisseur A
+TXN-100205,2025-11-27,Marketing,10272.88,Fournisseur B
+TXN-100820,2025-11-28,Ressources Humaines,2205.81,Fournisseur D
+TXN-100817,2025-11-28,Ressources Humaines,4389.09,Fournisseur C
+TXN-100204,2025-11-28,Marketing,4713.04,Fournisseur A
+TXN-100503,2025-12-02,IT & Infrastructure,6479.59,Fournisseur C
+TXN-101448,2025-12-02,R&D,14860.8,Fournisseur A
+TXN-102036,2025-12-02,Administration,2743.86,Fournisseur C
+TXN-102032,2025-12-02,Administration,4493.68,Fournisseur B
+TXN-101442,2025-12-03,R&D,8109.55,Fournisseur A
+TXN-100505,2025-12-04,IT & Infrastructure,1535.63,Fournisseur C
+TXN-100835,2025-12-04,Ressources Humaines,3531.38,Fournisseur C
+TXN-100826,2025-12-05,Ressources Humaines,4272.47,Interne
+TXN-101745,2025-12-06,Logistique,11104.89,Fournisseur B
+TXN-101742,2025-12-06,Logistique,5720.68,Fournisseur B
+TXN-101741,2025-12-06,Logistique,8002.57,Fournisseur C
+TXN-101739,2025-12-06,Logistique,145.84,Fournisseur A
+TXN-100827,2025-12-07,Ressources Humaines,97.8,Fournisseur D
+TXN-100508,2025-12-08,IT & Infrastructure,8511.49,Fournisseur B
+TXN-101449,2025-12-08,R&D,33046.0,Fournisseur C
+TXN-101445,2025-12-08,R&D,6535.46,Fournisseur A
+TXN-101737,2025-12-08,Logistique,3766.64,Fournisseur B
+TXN-101138,2025-12-08,Ventes,1845.2,Fournisseur D
+TXN-101447,2025-12-09,R&D,5873.04,Interne
+TXN-101744,2025-12-09,Logistique,6837.66,Fournisseur E
+TXN-102033,2025-12-09,Administration,6062.02,Fournisseur C
+TXN-100209,2025-12-10,Marketing,5508.11,Fournisseur B
+TXN-102031,2025-12-10,Administration,647.41,Fournisseur C
+TXN-100214,2025-12-11,Marketing,1357.35,Fournisseur E
+TXN-101450,2025-12-11,R&D,11209.03,Fournisseur B
+TXN-100822,2025-12-11,Ressources Humaines,2174.27,Fournisseur D
+TXN-101451,2025-12-11,R&D,1664.18,Fournisseur C
+TXN-100506,2025-12-12,IT & Infrastructure,2407.75,Fournisseur D
+TXN-100212,2025-12-13,Marketing,4044.1,Fournisseur D
+TXN-102034,2025-12-13,Administration,103.37,Fournisseur E
+TXN-101141,2025-12-13,Ventes,11400.75,Interne
+TXN-101736,2025-12-13,Logistique,1496.08,Fournisseur C
+TXN-100215,2025-12-15,Marketing,1309.6,Interne
+TXN-101740,2025-12-15,Logistique,990.74,Interne
+TXN-100219,2025-12-15,Marketing,7598.52,Interne
+TXN-101444,2025-12-15,R&D,933.26,Fournisseur D
+TXN-101738,2025-12-16,Logistique,2342.66,Fournisseur D
+TXN-100211,2025-12-16,Marketing,4889.65,Fournisseur B
+TXN-101140,2025-12-17,Ventes,2545.81,Fournisseur A
+TXN-101142,2025-12-17,Ventes,7249.96,Fournisseur C
+TXN-100830,2025-12-17,Ressources Humaines,4798.5,Fournisseur B
+TXN-100213,2025-12-18,Marketing,271.21,Fournisseur D
+TXN-100207,2025-12-18,Marketing,11567.28,Fournisseur D
+TXN-100821,2025-12-18,Ressources Humaines,1389.77,Fournisseur E
+TXN-101743,2025-12-18,Logistique,3061.32,Fournisseur B
+TXN-100208,2025-12-19,Marketing,5922.89,Fournisseur D
+TXN-100823,2025-12-20,Ressources Humaines,696.24,Fournisseur A
+TXN-100216,2025-12-21,Marketing,388.23,Fournisseur D
+TXN-100834,2025-12-21,Ressources Humaines,1450.36,Fournisseur A
+TXN-100833,2025-12-21,Ressources Humaines,129.72,Fournisseur B
+TXN-100507,2025-12-21,IT & Infrastructure,35723.68,Fournisseur D
+TXN-102035,2025-12-22,Administration,8789.74,Interne
+TXN-100832,2025-12-22,Ressources Humaines,3666.75,Fournisseur C
+TXN-100825,2025-12-23,Ressources Humaines,1260.46,Fournisseur D
+TXN-100210,2025-12-23,Marketing,2797.55,Fournisseur C
+TXN-101443,2025-12-24,R&D,255.9,Fournisseur E
+TXN-100504,2025-12-24,IT & Infrastructure,12175.24,Fournisseur A
+TXN-101135,2025-12-25,Ventes,13043.35,Fournisseur C
+TXN-101136,2025-12-25,Ventes,5388.56,Fournisseur E
+TXN-100829,2025-12-25,Ressources Humaines,581.16,Fournisseur C
+TXN-100217,2025-12-25,Marketing,2310.54,Fournisseur A
+TXN-100824,2025-12-26,Ressources Humaines,632.12,Fournisseur B
+TXN-100831,2025-12-26,Ressources Humaines,4254.68,Fournisseur C
+TXN-100218,2025-12-26,Marketing,299.61,Fournisseur E
+TXN-101446,2025-12-27,R&D,121.91,Fournisseur C
+TXN-100828,2025-12-27,Ressources Humaines,5119.61,Fournisseur E
+TXN-101137,2025-12-27,Ventes,11045.25,Fournisseur C
+TXN-101139,2025-12-27,Ventes,3363.64,Fournisseur E
+TXN-101456,2026-01-02,R&D,3663.27,Fournisseur B
+TXN-100519,2026-01-02,IT & Infrastructure,2394.61,Fournisseur D
+TXN-100836,2026-01-02,Ressources Humaines,736.47,Interne
+TXN-100220,2026-01-03,Marketing,4674.07,Interne
+TXN-101750,2026-01-03,Logistique,68.26,Fournisseur C
+TXN-101754,2026-01-03,Logistique,2438.77,Interne
+TXN-100838,2026-01-03,Ressources Humaines,1202.56,Fournisseur E
+TXN-102041,2026-01-04,Administration,3652.33,Fournisseur D
+TXN-102039,2026-01-05,Administration,885.95,Fournisseur E
+TXN-100842,2026-01-06,Ressources Humaines,845.73,Fournisseur A
+TXN-101746,2026-01-06,Logistique,2745.9,Fournisseur C
+TXN-100509,2026-01-06,IT & Infrastructure,9528.24,Fournisseur C
+TXN-102043,2026-01-06,Administration,1003.82,Fournisseur A
+TXN-100511,2026-01-06,IT & Infrastructure,14833.75,Fournisseur E
+TXN-101748,2026-01-07,Logistique,2684.66,Fournisseur D
+TXN-101457,2026-01-07,R&D,6070.07,Fournisseur C
+TXN-100518,2026-01-08,IT & Infrastructure,2377.49,Interne
+TXN-100839,2026-01-08,Ressources Humaines,415.6,Fournisseur D
+TXN-100226,2026-01-08,Marketing,825.97,Fournisseur D
+TXN-100837,2026-01-08,Ressources Humaines,2092.56,Fournisseur B
+TXN-101143,2026-01-08,Ventes,1632.41,Interne
+TXN-101149,2026-01-09,Ventes,4467.07,Fournisseur B
+TXN-101148,2026-01-09,Ventes,3363.53,Fournisseur E
+TXN-102040,2026-01-10,Administration,974.45,Interne
+TXN-101458,2026-01-10,R&D,3020.24,Fournisseur C
+TXN-101452,2026-01-10,R&D,2091.88,Fournisseur C
+TXN-102044,2026-01-11,Administration,4078.96,Fournisseur C
+TXN-100521,2026-01-12,IT & Infrastructure,6659.64,Interne
+TXN-101144,2026-01-12,Ventes,216.86,Fournisseur B
+TXN-102038,2026-01-12,Administration,1511.65,Fournisseur B
+TXN-100224,2026-01-13,Marketing,169.61,Fournisseur C
+TXN-100841,2026-01-13,Ressources Humaines,5523.25,Fournisseur A
+TXN-102042,2026-01-13,Administration,5733.65,Fournisseur C
+TXN-100222,2026-01-13,Marketing,5529.48,Interne
+TXN-100514,2026-01-14,IT & Infrastructure,8871.32,Fournisseur B
+TXN-100516,2026-01-14,IT & Infrastructure,59.15,Fournisseur D
+TXN-100840,2026-01-14,Ressources Humaines,17574.38,Fournisseur A
+TXN-100228,2026-01-15,Marketing,7886.24,Fournisseur C
+TXN-100229,2026-01-15,Marketing,3225.37,Fournisseur E
+TXN-101756,2026-01-15,Logistique,464.02,Interne
+TXN-101760,2026-01-16,Logistique,9036.7,Fournisseur B
+TXN-101454,2026-01-16,R&D,5238.79,Fournisseur A
+TXN-101753,2026-01-16,Logistique,2530.96,Fournisseur C
+TXN-101459,2026-01-17,R&D,3287.66,Fournisseur D
+TXN-101461,2026-01-17,R&D,4987.94,Interne
+TXN-100515,2026-01-18,IT & Infrastructure,1323.04,Fournisseur B
+TXN-101751,2026-01-19,Logistique,3398.24,Fournisseur B
+TXN-100227,2026-01-20,Marketing,1695.06,Fournisseur A
+TXN-101758,2026-01-20,Logistique,6446.78,Fournisseur E
+TXN-101757,2026-01-20,Logistique,1365.63,Fournisseur A
+TXN-101145,2026-01-21,Ventes,6820.9,Interne
+TXN-100223,2026-01-21,Marketing,1696.68,Fournisseur E
+TXN-102037,2026-01-21,Administration,402.49,Fournisseur E
+TXN-100225,2026-01-21,Marketing,13471.85,Fournisseur A
+TXN-100520,2026-01-22,IT & Infrastructure,7384.33,Fournisseur D
+TXN-101759,2026-01-22,Logistique,213.16,Fournisseur C
+TXN-101747,2026-01-22,Logistique,5320.44,Fournisseur D
+TXN-101749,2026-01-23,Logistique,1526.99,Fournisseur A
+TXN-102045,2026-01-23,Administration,1403.1,Fournisseur C
+TXN-100843,2026-01-24,Ressources Humaines,5183.19,Fournisseur D
+TXN-101146,2026-01-24,Ventes,21254.12,Interne
+TXN-101150,2026-01-24,Ventes,8220.89,Fournisseur E
+TXN-101752,2026-01-24,Logistique,3358.1,Fournisseur E
+TXN-100510,2026-01-26,IT & Infrastructure,10539.56,Fournisseur C
+TXN-100221,2026-01-26,Marketing,10183.81,Fournisseur A
+TXN-101453,2026-01-26,R&D,4748.38,Fournisseur A
+TXN-101755,2026-01-26,Logistique,3554.9,Fournisseur C
+TXN-101455,2026-01-26,R&D,13613.93,Fournisseur A
+TXN-100512,2026-01-27,IT & Infrastructure,1320.16,Fournisseur E
+TXN-100513,2026-01-27,IT & Infrastructure,1817.27,Fournisseur E
+TXN-100517,2026-01-27,IT & Infrastructure,1563.37,Fournisseur B
+TXN-101460,2026-01-27,R&D,34343.49,Fournisseur C
+TXN-101147,2026-01-28,Ventes,19092.91,Fournisseur D
+TXN-100527,2026-02-02,IT & Infrastructure,6163.88,Fournisseur A
+TXN-100522,2026-02-02,IT & Infrastructure,2099.39,Fournisseur A
+TXN-100854,2026-02-02,Ressources Humaines,199.2,Fournisseur C
+TXN-101154,2026-02-03,Ventes,10138.37,Interne
+TXN-100526,2026-02-03,IT & Infrastructure,12293.6,Fournisseur C
+TXN-101475,2026-02-05,R&D,73.67,Fournisseur C
+TXN-100853,2026-02-05,Ressources Humaines,2400.88,Interne
+TXN-100236,2026-02-05,Marketing,3027.8,Fournisseur D
+TXN-101767,2026-02-06,Logistique,6094.29,Fournisseur C
+TXN-100531,2026-02-06,IT & Infrastructure,6071.97,Fournisseur E
+TXN-100848,2026-02-06,Ressources Humaines,29.81,Fournisseur E
+TXN-101469,2026-02-07,R&D,1798.05,Fournisseur D
+TXN-100528,2026-02-07,IT & Infrastructure,24081.91,Fournisseur D
+TXN-102046,2026-02-07,Administration,13150.94,Fournisseur D
+TXN-102052,2026-02-08,Administration,1652.71,Fournisseur B
+TXN-101761,2026-02-09,Logistique,3856.52,Fournisseur B
+TXN-101474,2026-02-09,R&D,6291.91,Fournisseur E
+TXN-101465,2026-02-09,R&D,2339.12,Fournisseur A
+TXN-100523,2026-02-10,IT & Infrastructure,4966.46,Fournisseur C
+TXN-101462,2026-02-10,R&D,844.45,Fournisseur D
+TXN-101159,2026-02-12,Ventes,3895.84,Fournisseur C
+TXN-100856,2026-02-12,Ressources Humaines,279.85,Fournisseur B
+TXN-100238,2026-02-12,Marketing,2665.4,Fournisseur B
+TXN-101763,2026-02-12,Logistique,8029.43,Fournisseur C
+TXN-101473,2026-02-13,R&D,4206.37,Fournisseur A
+TXN-101163,2026-02-14,Ventes,6013.74,Interne
+TXN-101463,2026-02-14,R&D,2423.86,Fournisseur B
+TXN-100237,2026-02-14,Marketing,1829.29,Fournisseur E
+TXN-101158,2026-02-14,Ventes,748.89,Fournisseur B
+TXN-101160,2026-02-14,Ventes,792.0,Fournisseur B
+TXN-101156,2026-02-14,Ventes,4340.81,Fournisseur B
+TXN-101162,2026-02-15,Ventes,1642.87,Fournisseur A
+TXN-100844,2026-02-15,Ressources Humaines,469.04,Fournisseur A
+TXN-101471,2026-02-16,R&D,28852.79,Fournisseur E
+TXN-100849,2026-02-16,Ressources Humaines,3387.19,Fournisseur C
+TXN-100851,2026-02-16,Ressources Humaines,4284.94,Fournisseur B
+TXN-100233,2026-02-17,Marketing,8324.62,Fournisseur B
+TXN-101768,2026-02-17,Logistique,9837.53,Fournisseur B
+TXN-100524,2026-02-17,IT & Infrastructure,4719.63,Fournisseur D
+TXN-101468,2026-02-17,R&D,9863.92,Fournisseur D
+TXN-101155,2026-02-17,Ventes,4643.54,Fournisseur C
+TXN-101161,2026-02-17,Ventes,1236.43,Fournisseur B
+TXN-101157,2026-02-18,Ventes,4948.01,Fournisseur D
+TXN-100858,2026-02-18,Ressources Humaines,949.3,Fournisseur E
+TXN-100845,2026-02-19,Ressources Humaines,17.29,Interne
+TXN-100530,2026-02-19,IT & Infrastructure,8275.15,Interne
+TXN-100847,2026-02-20,Ressources Humaines,7125.67,Interne
+TXN-101470,2026-02-20,R&D,1075.74,Fournisseur E
+TXN-101766,2026-02-20,Logistique,2389.87,Interne
+TXN-100525,2026-02-20,IT & Infrastructure,2180.04,Fournisseur E
+TXN-100850,2026-02-21,Ressources Humaines,872.42,Fournisseur D
+TXN-100857,2026-02-21,Ressources Humaines,7007.75,Fournisseur C
+TXN-102051,2026-02-21,Administration,2686.85,Interne
+TXN-100846,2026-02-21,Ressources Humaines,2574.97,Fournisseur A
+TXN-100230,2026-02-22,Marketing,3493.66,Fournisseur C
+TXN-102047,2026-02-22,Administration,1678.32,Fournisseur B
+TXN-102049,2026-02-22,Administration,3672.34,Fournisseur A
+TXN-102050,2026-02-22,Administration,386.93,Fournisseur C
+TXN-101165,2026-02-22,Ventes,2985.45,Fournisseur A
+TXN-101764,2026-02-23,Logistique,8723.23,Fournisseur C
+TXN-101152,2026-02-23,Ventes,13798.06,Fournisseur C
+TXN-101151,2026-02-23,Ventes,1335.06,Fournisseur D
+TXN-100231,2026-02-24,Marketing,15618.78,Fournisseur E
+TXN-101164,2026-02-24,Ventes,2989.65,Interne
+TXN-100234,2026-02-24,Marketing,14319.62,Interne
+TXN-101466,2026-02-25,R&D,2640.63,Fournisseur C
+TXN-100529,2026-02-26,IT & Infrastructure,4839.53,Interne
+TXN-101153,2026-02-26,Ventes,8404.06,Fournisseur D
+TXN-101467,2026-02-26,R&D,12787.49,Fournisseur D
+TXN-101762,2026-02-27,Logistique,2460.59,Fournisseur A
+TXN-101464,2026-02-27,R&D,3391.64,Fournisseur A
+TXN-101472,2026-02-27,R&D,438.04,Fournisseur D
+TXN-100852,2026-02-27,Ressources Humaines,5568.59,Fournisseur E
+TXN-101765,2026-02-28,Logistique,3032.66,Interne
+TXN-102048,2026-02-28,Administration,727.76,Fournisseur D
+TXN-100855,2026-02-28,Ressources Humaines,1182.06,Fournisseur B
+TXN-100235,2026-02-28,Marketing,118.56,Fournisseur D
+TXN-100232,2026-02-28,Marketing,9272.63,Fournisseur E
+TXN-102059,2026-03-02,Administration,401.2,Fournisseur C
+TXN-100539,2026-03-02,IT & Infrastructure,2897.89,Fournisseur E
+TXN-101168,2026-03-03,Ventes,5833.49,Fournisseur E
+TXN-101774,2026-03-03,Logistique,9262.87,Fournisseur A
+TXN-100542,2026-03-03,IT & Infrastructure,6575.07,Fournisseur A
+TXN-101487,2026-03-03,R&D,10448.82,Interne
+TXN-100243,2026-03-04,Marketing,12811.29,Fournisseur B
+TXN-101770,2026-03-04,Logistique,14348.37,Fournisseur A
+TXN-100863,2026-03-04,Ressources Humaines,10392.23,Interne
+TXN-101166,2026-03-06,Ventes,6079.63,Fournisseur E
+TXN-100862,2026-03-06,Ressources Humaines,664.92,Fournisseur C
+TXN-101171,2026-03-06,Ventes,11562.5,Fournisseur A
+TXN-102060,2026-03-07,Administration,87.92,Fournisseur C
+TXN-100545,2026-03-07,IT & Infrastructure,7767.03,Fournisseur E
+TXN-102062,2026-03-07,Administration,127.93,Fournisseur D
+TXN-100859,2026-03-07,Ressources Humaines,1745.56,Fournisseur A
+TXN-100533,2026-03-08,IT & Infrastructure,23193.36,Fournisseur A
+TXN-100239,2026-03-08,Marketing,10979.64,Fournisseur B
+TXN-101169,2026-03-08,Ventes,2700.28,Fournisseur E
+TXN-102058,2026-03-08,Administration,6520.71,Fournisseur D
+TXN-101477,2026-03-11,R&D,14957.74,Fournisseur B
+TXN-100532,2026-03-11,IT & Infrastructure,3417.98,Fournisseur C
+TXN-100535,2026-03-11,IT & Infrastructure,817.32,Fournisseur B
+TXN-102055,2026-03-12,Administration,806.75,Fournisseur E
+TXN-102065,2026-03-12,Administration,2699.34,Fournisseur A
+TXN-101167,2026-03-12,Ventes,4148.23,Fournisseur C
+TXN-100544,2026-03-12,IT & Infrastructure,3846.25,Fournisseur A
+TXN-101476,2026-03-13,R&D,986.28,Fournisseur D
+TXN-101773,2026-03-13,Logistique,7818.41,Fournisseur D
+TXN-101486,2026-03-13,R&D,10514.91,Fournisseur D
+TXN-100537,2026-03-13,IT & Infrastructure,2103.91,Fournisseur B
+TXN-101772,2026-03-13,Logistique,186.82,Fournisseur D
+TXN-102063,2026-03-14,Administration,878.31,Fournisseur C
+TXN-100543,2026-03-14,IT & Infrastructure,1213.38,Fournisseur D
+TXN-101484,2026-03-14,R&D,2552.79,Fournisseur B
+TXN-101170,2026-03-15,Ventes,12793.73,Fournisseur E
+TXN-100240,2026-03-15,Marketing,14545.78,Fournisseur E
+TXN-100242,2026-03-15,Marketing,39184.65,Fournisseur A
+TXN-101173,2026-03-16,Ventes,5463.93,Fournisseur A
+TXN-101482,2026-03-16,R&D,1160.34,Fournisseur D
+TXN-101483,2026-03-16,R&D,706.51,Fournisseur A
+TXN-100534,2026-03-16,IT & Infrastructure,453.08,Fournisseur C
+TXN-102053,2026-03-16,Administration,1374.74,Fournisseur C
+TXN-100241,2026-03-17,Marketing,2144.64,Interne
+TXN-102054,2026-03-17,Administration,2628.07,Fournisseur D
+TXN-101485,2026-03-18,R&D,1834.06,Fournisseur B
+TXN-102064,2026-03-19,Administration,4669.07,Fournisseur E
+TXN-100864,2026-03-20,Ressources Humaines,6828.45,Fournisseur E
+TXN-100860,2026-03-20,Ressources Humaines,6963.32,Fournisseur D
+TXN-100540,2026-03-20,IT & Infrastructure,1553.74,Fournisseur A
+TXN-101479,2026-03-21,R&D,217.01,Fournisseur A
+TXN-100541,2026-03-22,IT & Infrastructure,1199.92,Fournisseur A
+TXN-101771,2026-03-23,Logistique,8030.86,Fournisseur C
+TXN-102061,2026-03-23,Administration,947.86,Fournisseur E
+TXN-101172,2026-03-23,Ventes,9268.81,Interne
+TXN-101480,2026-03-23,R&D,2563.11,Fournisseur D
+TXN-100538,2026-03-23,IT & Infrastructure,11748.39,Fournisseur E
+TXN-101478,2026-03-25,R&D,30848.67,Fournisseur D
+TXN-102056,2026-03-26,Administration,3482.32,Fournisseur A
+TXN-102057,2026-03-26,Administration,4636.72,Fournisseur B
+TXN-100536,2026-03-27,IT & Infrastructure,5067.67,Fournisseur D
+TXN-101769,2026-03-28,Logistique,4801.45,Fournisseur B
+TXN-100861,2026-03-28,Ressources Humaines,8862.62,Fournisseur D
+TXN-101481,2026-03-28,R&D,3960.55,Fournisseur A
+TXN-102071,2026-04-02,Administration,938.8,Interne
+TXN-102069,2026-04-02,Administration,1425.6,Fournisseur A
+TXN-101177,2026-04-02,Ventes,3181.65,Fournisseur C
+TXN-101776,2026-04-03,Logistique,10598.16,Interne
+TXN-101489,2026-04-04,R&D,13532.07,Fournisseur E
+TXN-102072,2026-04-04,Administration,1896.68,Fournisseur C
+TXN-101778,2026-04-04,Logistique,699.72,Interne
+TXN-101186,2026-04-05,Ventes,1796.92,Fournisseur A
+TXN-100872,2026-04-05,Ressources Humaines,733.93,Fournisseur A
+TXN-101183,2026-04-06,Ventes,3609.01,Fournisseur B
+TXN-101777,2026-04-06,Logistique,3760.74,Fournisseur C
+TXN-100866,2026-04-07,Ressources Humaines,6021.5,Fournisseur A
+TXN-100871,2026-04-07,Ressources Humaines,8024.74,Interne
+TXN-100865,2026-04-08,Ressources Humaines,2437.46,Fournisseur D
+TXN-100870,2026-04-09,Ressources Humaines,2297.8,Fournisseur A
+TXN-100869,2026-04-09,Ressources Humaines,7535.76,Fournisseur A
+TXN-100245,2026-04-10,Marketing,10018.95,Fournisseur C
+TXN-100250,2026-04-10,Marketing,4673.99,Fournisseur D
+TXN-101181,2026-04-11,Ventes,3513.59,Interne
+TXN-100867,2026-04-11,Ressources Humaines,192.94,Fournisseur E
+TXN-100248,2026-04-11,Marketing,683.9,Fournisseur D
+TXN-101775,2026-04-11,Logistique,7283.86,Fournisseur A
+TXN-102068,2026-04-12,Administration,1533.78,Fournisseur D
+TXN-100551,2026-04-12,IT & Infrastructure,6602.9,Interne
+TXN-101187,2026-04-12,Ventes,706.18,Fournisseur D
+TXN-102073,2026-04-13,Administration,162.02,Fournisseur C
+TXN-100249,2026-04-13,Marketing,1748.02,Fournisseur E
+TXN-101182,2026-04-13,Ventes,3380.31,Fournisseur C
+TXN-102070,2026-04-14,Administration,1693.06,Fournisseur E
+TXN-102066,2026-04-15,Administration,2597.16,Fournisseur A
+TXN-101179,2026-04-15,Ventes,4276.08,Fournisseur E
+TXN-101175,2026-04-15,Ventes,1292.56,Fournisseur D
+TXN-100548,2026-04-15,IT & Infrastructure,7332.34,Fournisseur D
+TXN-100549,2026-04-15,IT & Infrastructure,16223.42,Fournisseur B
+TXN-100246,2026-04-16,Marketing,17430.95,Interne
+TXN-101178,2026-04-17,Ventes,4758.33,Fournisseur D
+TXN-102067,2026-04-19,Administration,11590.98,Fournisseur B
+TXN-100868,2026-04-20,Ressources Humaines,2242.19,Fournisseur C
+TXN-100247,2026-04-20,Marketing,4177.62,Fournisseur E
+TXN-101184,2026-04-22,Ventes,2635.96,Fournisseur E
+TXN-101779,2026-04-22,Logistique,11828.0,Fournisseur D
+TXN-101185,2026-04-23,Ventes,2555.16,Fournisseur B
+TXN-101180,2026-04-23,Ventes,9291.11,Fournisseur B
+TXN-100546,2026-04-24,IT & Infrastructure,13400.34,Interne
+TXN-101492,2026-04-24,R&D,334.02,Interne
+TXN-101488,2026-04-24,R&D,37719.44,Interne
+TXN-101780,2026-04-24,Logistique,5764.88,Fournisseur C
+TXN-101490,2026-04-25,R&D,22607.97,Interne
+TXN-101174,2026-04-25,Ventes,12726.79,Fournisseur B
+TXN-101491,2026-04-26,R&D,1731.01,Fournisseur C
+TXN-101188,2026-04-26,Ventes,1425.88,Fournisseur E
+TXN-100244,2026-04-27,Marketing,5621.98,Fournisseur E
+TXN-100550,2026-04-28,IT & Infrastructure,7751.41,Fournisseur E
+TXN-101176,2026-04-28,Ventes,1158.11,Fournisseur C
+TXN-100547,2026-04-28,IT & Infrastructure,10749.0,Fournisseur B
+TXN-101493,2026-05-02,R&D,664.2,Interne
+TXN-101500,2026-05-02,R&D,1131.42,Fournisseur A
+TXN-100880,2026-05-02,Ressources Humaines,7976.33,Fournisseur D
+TXN-100254,2026-05-02,Marketing,661.99,Fournisseur C
+TXN-101785,2026-05-03,Logistique,10884.02,Interne
+TXN-101497,2026-05-03,R&D,113.22,Interne
+TXN-101190,2026-05-04,Ventes,2156.6,Fournisseur D
+TXN-102076,2026-05-05,Administration,7298.28,Interne
+TXN-100873,2026-05-05,Ressources Humaines,3423.98,Fournisseur C
+TXN-101501,2026-05-06,R&D,893.28,Fournisseur E
+TXN-101189,2026-05-08,Ventes,2720.26,Interne
+TXN-100255,2026-05-09,Marketing,1812.3,Fournisseur B
+TXN-101495,2026-05-09,R&D,5700.65,Fournisseur B
+TXN-100556,2026-05-09,IT & Infrastructure,3932.46,Fournisseur C
+TXN-101503,2026-05-09,R&D,17825.24,Fournisseur E
+TXN-100559,2026-05-09,IT & Infrastructure,4647.17,Fournisseur D
+TXN-101782,2026-05-10,Logistique,2948.82,Fournisseur E
+TXN-100252,2026-05-10,Marketing,3482.01,Fournisseur A
+TXN-101192,2026-05-10,Ventes,15935.79,Fournisseur E
+TXN-100560,2026-05-11,IT & Infrastructure,3073.17,Fournisseur D
+TXN-100882,2026-05-11,Ressources Humaines,159.18,Fournisseur E
+TXN-102075,2026-05-11,Administration,905.77,Fournisseur A
+TXN-100251,2026-05-11,Marketing,596.7,Fournisseur C
+TXN-100877,2026-05-12,Ressources Humaines,1627.88,Fournisseur E
+TXN-100558,2026-05-12,IT & Infrastructure,9385.71,Fournisseur C
+TXN-100552,2026-05-12,IT & Infrastructure,1748.58,Fournisseur E
+TXN-100875,2026-05-12,Ressources Humaines,2234.37,Interne
+TXN-101781,2026-05-14,Logistique,5178.76,Fournisseur B
+TXN-102077,2026-05-14,Administration,3795.52,Fournisseur C
+TXN-100874,2026-05-14,Ressources Humaines,1353.22,Fournisseur B
+TXN-101787,2026-05-15,Logistique,10946.84,Fournisseur D
+TXN-100881,2026-05-15,Ressources Humaines,1615.37,Interne
+TXN-101193,2026-05-16,Ventes,8397.14,Fournisseur B
+TXN-100878,2026-05-16,Ressources Humaines,6996.02,Fournisseur B
+TXN-101786,2026-05-17,Logistique,5856.09,Fournisseur E
+TXN-100259,2026-05-18,Marketing,17190.17,Fournisseur E
+TXN-100253,2026-05-18,Marketing,10716.13,Fournisseur D
+TXN-100879,2026-05-18,Ressources Humaines,3123.72,Fournisseur A
+TXN-100257,2026-05-19,Marketing,2375.92,Interne
+TXN-101502,2026-05-19,R&D,3806.03,Interne
+TXN-101499,2026-05-19,R&D,2267.52,Fournisseur A
+TXN-101783,2026-05-20,Logistique,1745.21,Fournisseur A
+TXN-100256,2026-05-20,Marketing,4129.45,Fournisseur D
+TXN-101494,2026-05-20,R&D,2753.75,Interne
+TXN-102074,2026-05-21,Administration,3114.74,Interne
+TXN-100554,2026-05-21,IT & Infrastructure,4564.05,Fournisseur C
+TXN-100555,2026-05-22,IT & Infrastructure,2683.13,Fournisseur B
+TXN-100553,2026-05-23,IT & Infrastructure,7473.63,Fournisseur E
+TXN-101498,2026-05-23,R&D,11426.75,Fournisseur D
+TXN-100876,2026-05-23,Ressources Humaines,1179.02,Fournisseur A
+TXN-102078,2026-05-24,Administration,3979.45,Fournisseur A
+TXN-101784,2026-05-27,Logistique,2060.44,Interne
+TXN-101496,2026-05-27,R&D,20301.25,Interne
+TXN-101191,2026-05-28,Ventes,22341.36,Fournisseur A
+TXN-100557,2026-05-28,IT & Infrastructure,18249.27,Fournisseur D
+TXN-100258,2026-05-28,Marketing,221.67,Interne
+TXN-100564,2026-06-02,IT & Infrastructure,4861.8,Fournisseur D
+TXN-100573,2026-06-02,IT & Infrastructure,4733.71,Fournisseur D
+TXN-100568,2026-06-02,IT & Infrastructure,6277.0,Fournisseur C
+TXN-102085,2026-06-02,Administration,477.8,Fournisseur B
+TXN-100265,2026-06-02,Marketing,292.95,Fournisseur A
+TXN-101504,2026-06-02,R&D,11915.39,Fournisseur A
+TXN-100565,2026-06-03,IT & Infrastructure,1432.99,Fournisseur E
+TXN-101199,2026-06-03,Ventes,1280.45,Fournisseur D
+TXN-100891,2026-06-04,Ressources Humaines,2274.07,Fournisseur E
+TXN-100890,2026-06-04,Ressources Humaines,5175.54,Fournisseur C
+TXN-101197,2026-06-04,Ventes,1224.57,Fournisseur D
+TXN-100260,2026-06-04,Marketing,2673.27,Fournisseur E
+TXN-100888,2026-06-04,Ressources Humaines,334.19,Fournisseur E
+TXN-101205,2026-06-06,Ventes,7893.7,Fournisseur B
+TXN-100261,2026-06-06,Marketing,5026.53,Fournisseur B
+TXN-101790,2026-06-06,Logistique,2264.21,Fournisseur A
+TXN-100889,2026-06-07,Ressources Humaines,576.86,Fournisseur A
+TXN-102086,2026-06-08,Administration,703.71,Interne
+TXN-102091,2026-06-09,Administration,2321.4,Fournisseur C
+TXN-100266,2026-06-10,Marketing,2375.39,Fournisseur A
+TXN-101198,2026-06-10,Ventes,378.19,Fournisseur A
+TXN-100575,2026-06-10,IT & Infrastructure,7248.18,Fournisseur E
+TXN-101507,2026-06-10,R&D,42.41,Fournisseur C
+TXN-101508,2026-06-10,R&D,845.91,Interne
+TXN-101194,2026-06-11,Ventes,3836.95,Fournisseur C
+TXN-100561,2026-06-11,IT & Infrastructure,5904.11,Fournisseur A
+TXN-100884,2026-06-11,Ressources Humaines,5669.2,Fournisseur C
+TXN-101797,2026-06-13,Logistique,907.09,Fournisseur A
+TXN-102084,2026-06-13,Administration,451.06,Fournisseur A
+TXN-100572,2026-06-14,IT & Infrastructure,365.99,Fournisseur C
+TXN-101201,2026-06-14,Ventes,6203.04,Fournisseur A
+TXN-101792,2026-06-14,Logistique,4009.42,Fournisseur D
+TXN-100571,2026-06-15,IT & Infrastructure,6468.34,Fournisseur B
+TXN-101798,2026-06-15,Logistique,11487.72,Fournisseur A
+TXN-102080,2026-06-15,Administration,123.82,Fournisseur B
+TXN-102082,2026-06-15,Administration,532.4,Fournisseur C
+TXN-102087,2026-06-15,Administration,58.2,Fournisseur E
+TXN-100267,2026-06-15,Marketing,1836.8,Interne
+TXN-100886,2026-06-16,Ressources Humaines,5997.7,Fournisseur A
+TXN-102088,2026-06-16,Administration,1571.21,Fournisseur E
+TXN-102089,2026-06-16,Administration,2032.55,Fournisseur C
+TXN-101791,2026-06-16,Logistique,924.88,Interne
+TXN-100567,2026-06-17,IT & Infrastructure,7889.57,Fournisseur A
+TXN-100563,2026-06-17,IT & Infrastructure,1442.37,Fournisseur E
+TXN-101506,2026-06-18,R&D,37295.48,Fournisseur C
+TXN-101796,2026-06-18,Logistique,1760.14,Fournisseur A
+TXN-102092,2026-06-19,Administration,577.24,Fournisseur C
+TXN-101195,2026-06-19,Ventes,1600.35,Interne
+TXN-100264,2026-06-19,Marketing,9007.7,Fournisseur C
+TXN-100566,2026-06-20,IT & Infrastructure,1410.96,Fournisseur E
+TXN-101202,2026-06-20,Ventes,191.11,Fournisseur A
+TXN-102081,2026-06-20,Administration,712.34,Fournisseur E
+TXN-101795,2026-06-21,Logistique,1831.98,Interne
+TXN-102090,2026-06-21,Administration,5427.84,Fournisseur C
+TXN-102093,2026-06-21,Administration,2273.56,Fournisseur E
+TXN-100883,2026-06-21,Ressources Humaines,1002.13,Fournisseur A
+TXN-100569,2026-06-22,IT & Infrastructure,1478.55,Fournisseur A
+TXN-100574,2026-06-23,IT & Infrastructure,696.15,Fournisseur E
+TXN-101206,2026-06-23,Ventes,2372.86,Fournisseur B
+TXN-100887,2026-06-23,Ressources Humaines,4493.89,Fournisseur C
+TXN-101505,2026-06-23,R&D,13870.9,Fournisseur A
+TXN-101793,2026-06-23,Logistique,1890.75,Fournisseur D
+TXN-100262,2026-06-24,Marketing,11483.16,Interne
+TXN-101203,2026-06-24,Ventes,5928.76,Interne
+TXN-101788,2026-06-24,Logistique,10655.07,Fournisseur C
+TXN-101207,2026-06-25,Ventes,5909.78,Fournisseur A
+TXN-100269,2026-06-25,Marketing,4829.12,Fournisseur E
+TXN-100570,2026-06-25,IT & Infrastructure,2248.37,Fournisseur B
+TXN-100562,2026-06-26,IT & Infrastructure,1201.12,Fournisseur E
+TXN-101196,2026-06-26,Ventes,935.87,Fournisseur D
+TXN-101794,2026-06-26,Logistique,2082.24,Fournisseur D
+TXN-100885,2026-06-27,Ressources Humaines,81.87,Fournisseur D
+TXN-101200,2026-06-27,Ventes,3522.23,Fournisseur D
+TXN-102079,2026-06-27,Administration,50.96,Fournisseur B
+TXN-102083,2026-06-27,Administration,1580.45,Fournisseur D
+TXN-100268,2026-06-28,Marketing,2256.08,Fournisseur C
+TXN-101789,2026-06-28,Logistique,2726.28,Fournisseur D
+TXN-101204,2026-06-28,Ventes,9157.63,Fournisseur B
+TXN-100263,2026-06-28,Marketing,1406.81,Interne
+TXN-102098,2026-07-02,Administration,506.55,Fournisseur E
+TXN-101806,2026-07-02,Logistique,4436.68,Fournisseur C
+TXN-100586,2026-07-03,IT & Infrastructure,7050.23,Fournisseur B
+TXN-101808,2026-07-03,Logistique,946.28,Interne
+TXN-100271,2026-07-03,Marketing,2645.19,Fournisseur C
+TXN-100589,2026-07-03,IT & Infrastructure,2228.83,Fournisseur A
+TXN-100894,2026-07-04,Ressources Humaines,2115.38,Fournisseur D
+TXN-101209,2026-07-04,Ventes,7703.58,Fournisseur D
+TXN-100272,2026-07-04,Marketing,415.71,Fournisseur E
+TXN-100582,2026-07-05,IT & Infrastructure,4937.46,Fournisseur C
+TXN-100583,2026-07-05,IT & Infrastructure,15637.5,Fournisseur A
+TXN-100585,2026-07-07,IT & Infrastructure,3160.54,Fournisseur E
+TXN-101210,2026-07-07,Ventes,9300.1,Fournisseur C
+TXN-101518,2026-07-08,R&D,1997.05,Interne
+TXN-100577,2026-07-08,IT & Infrastructure,1362.38,Fournisseur D
+TXN-101801,2026-07-08,Logistique,2215.52,Fournisseur C
+TXN-102102,2026-07-09,Administration,822.32,Fournisseur C
+TXN-101512,2026-07-09,R&D,2763.59,Fournisseur D
+TXN-101509,2026-07-10,R&D,2151.29,Interne
+TXN-101211,2026-07-10,Ventes,1743.49,Fournisseur B
+TXN-101516,2026-07-11,R&D,2920.52,Fournisseur A
+TXN-101520,2026-07-11,R&D,14508.41,Fournisseur C
+TXN-102095,2026-07-12,Administration,1106.55,Fournisseur A
+TXN-101800,2026-07-13,Logistique,16766.23,Fournisseur E
+TXN-102099,2026-07-13,Administration,608.69,Fournisseur C
+TXN-101521,2026-07-13,R&D,1611.93,Fournisseur E
+TXN-100895,2026-07-13,Ressources Humaines,835.7,Fournisseur A
+TXN-101803,2026-07-13,Logistique,3725.54,Fournisseur C
+TXN-100892,2026-07-14,Ressources Humaines,15018.07,Interne
+TXN-101804,2026-07-14,Logistique,3546.41,Interne
+TXN-100576,2026-07-15,IT & Infrastructure,4981.98,Fournisseur C
+TXN-100893,2026-07-15,Ressources Humaines,6252.7,Fournisseur A
+TXN-101515,2026-07-16,R&D,7027.66,Fournisseur D
+TXN-101802,2026-07-16,Logistique,1959.37,Fournisseur B
+TXN-101517,2026-07-17,R&D,3372.56,Interne
+TXN-101805,2026-07-17,Logistique,511.25,Fournisseur A
+TXN-101511,2026-07-18,R&D,1575.09,Fournisseur C
+TXN-102100,2026-07-19,Administration,3586.2,Fournisseur B
+TXN-100578,2026-07-19,IT & Infrastructure,2060.55,Fournisseur E
+TXN-102101,2026-07-20,Administration,5426.94,Fournisseur C
+TXN-101799,2026-07-20,Logistique,6890.67,Fournisseur A
+TXN-100273,2026-07-20,Marketing,9886.3,Interne
+TXN-100588,2026-07-21,IT & Infrastructure,1686.03,Fournisseur E
+TXN-100274,2026-07-21,Marketing,4903.0,Fournisseur D
+TXN-100579,2026-07-21,IT & Infrastructure,11499.43,Fournisseur D
+TXN-100277,2026-07-21,Marketing,171.22,Fournisseur C
+TXN-100587,2026-07-21,IT & Infrastructure,1280.67,Fournisseur B
+TXN-101519,2026-07-22,R&D,6914.99,Interne
+TXN-100275,2026-07-22,Marketing,11460.0,Fournisseur A
+TXN-101212,2026-07-22,Ventes,3047.91,Interne
+TXN-101208,2026-07-23,Ventes,28081.75,Fournisseur A
+TXN-101510,2026-07-23,R&D,1898.38,Fournisseur B
+TXN-102097,2026-07-24,Administration,1803.24,Fournisseur A
+TXN-102096,2026-07-24,Administration,3346.2,Fournisseur A
+TXN-102094,2026-07-25,Administration,631.03,Fournisseur A
+TXN-100584,2026-07-25,IT & Infrastructure,1545.4,Interne
+TXN-100276,2026-07-25,Marketing,10106.55,Interne
+TXN-100580,2026-07-26,IT & Infrastructure,2270.35,Fournisseur C
+TXN-101807,2026-07-26,Logistique,497.79,Fournisseur A
+TXN-101522,2026-07-26,R&D,3945.5,Fournisseur C
+TXN-100581,2026-07-27,IT & Infrastructure,1525.2,Fournisseur C
+TXN-100896,2026-07-27,Ressources Humaines,4132.21,Interne
+TXN-101514,2026-07-27,R&D,4326.16,Fournisseur E
+TXN-101513,2026-07-28,R&D,4979.85,Fournisseur A
+TXN-100270,2026-07-28,Marketing,1998.62,Fournisseur E
+TXN-101523,2026-07-28,R&D,728.48,Fournisseur D
+TXN-101223,2026-08-02,Ventes,634.27,Fournisseur C
+TXN-101219,2026-08-03,Ventes,6534.03,Fournisseur B
+TXN-101222,2026-08-03,Ventes,2476.24,Fournisseur C
+TXN-101531,2026-08-04,R&D,7524.21,Fournisseur D
+TXN-100592,2026-08-04,IT & Infrastructure,10355.84,Fournisseur D
+TXN-100597,2026-08-04,IT & Infrastructure,2258.27,Fournisseur D
+TXN-101814,2026-08-05,Logistique,2615.67,Fournisseur D
+TXN-102104,2026-08-05,Administration,1334.45,Fournisseur E
+TXN-100281,2026-08-05,Marketing,43.71,Fournisseur B
+TXN-101526,2026-08-06,R&D,2323.08,Fournisseur A
+TXN-101217,2026-08-06,Ventes,13044.58,Fournisseur E
+TXN-101218,2026-08-06,Ventes,5287.2,Fournisseur A
+TXN-101810,2026-08-07,Logistique,3633.41,Interne
+TXN-102111,2026-08-07,Administration,2748.36,Fournisseur C
+TXN-100897,2026-08-07,Ressources Humaines,2014.09,Fournisseur A
+TXN-101214,2026-08-08,Ventes,1417.57,Fournisseur D
+TXN-101812,2026-08-08,Logistique,3430.08,Fournisseur B
+TXN-102105,2026-08-09,Administration,908.23,Fournisseur B
+TXN-101215,2026-08-10,Ventes,1989.19,Fournisseur D
+TXN-101811,2026-08-10,Logistique,7719.5,Fournisseur E
+TXN-100906,2026-08-10,Ressources Humaines,1743.34,Interne
+TXN-102113,2026-08-11,Administration,2188.95,Fournisseur C
+TXN-101815,2026-08-11,Logistique,184.79,Fournisseur D
+TXN-100591,2026-08-11,IT & Infrastructure,2755.89,Fournisseur B
+TXN-102110,2026-08-12,Administration,186.38,Fournisseur B
+TXN-100905,2026-08-12,Ressources Humaines,4462.59,Fournisseur C
+TXN-100903,2026-08-12,Ressources Humaines,1085.39,Fournisseur B
+TXN-101532,2026-08-12,R&D,8889.36,Interne
+TXN-100594,2026-08-12,IT & Infrastructure,9662.59,Fournisseur B
+TXN-100898,2026-08-12,Ressources Humaines,1025.94,Fournisseur C
+TXN-101534,2026-08-13,R&D,4600.12,Interne
+TXN-100287,2026-08-13,Marketing,8381.18,Interne
+TXN-100280,2026-08-14,Marketing,3920.8,Fournisseur C
+TXN-100286,2026-08-14,Marketing,5075.89,Interne
+TXN-100901,2026-08-14,Ressources Humaines,368.85,Fournisseur B
+TXN-100590,2026-08-14,IT & Infrastructure,14624.81,Fournisseur C
+TXN-100902,2026-08-15,Ressources Humaines,3422.98,Interne
+TXN-100904,2026-08-15,Ressources Humaines,6474.06,Fournisseur C
+TXN-101533,2026-08-15,R&D,6955.95,Fournisseur E
+TXN-101213,2026-08-16,Ventes,3352.89,Fournisseur B
+TXN-100288,2026-08-16,Marketing,581.19,Fournisseur E
+TXN-101527,2026-08-16,R&D,8197.34,Interne
+TXN-100282,2026-08-16,Marketing,3664.42,Fournisseur E
+TXN-101529,2026-08-16,R&D,3494.61,Fournisseur D
+TXN-100899,2026-08-17,Ressources Humaines,3040.41,Fournisseur B
+TXN-101224,2026-08-17,Ventes,4364.76,Fournisseur D
+TXN-101816,2026-08-17,Logistique,2182.48,Fournisseur E
+TXN-101525,2026-08-18,R&D,3200.55,Fournisseur E
+TXN-102109,2026-08-18,Administration,144.64,Fournisseur B
+TXN-100289,2026-08-19,Marketing,4906.59,Fournisseur B
+TXN-101524,2026-08-19,R&D,2901.28,Fournisseur E
+TXN-100598,2026-08-19,IT & Infrastructure,3560.48,Fournisseur E
+TXN-100285,2026-08-20,Marketing,9091.94,Fournisseur C
+TXN-101221,2026-08-20,Ventes,7360.38,Fournisseur C
+TXN-100284,2026-08-20,Marketing,340.27,Fournisseur A
+TXN-101813,2026-08-21,Logistique,5691.67,Interne
+TXN-101216,2026-08-21,Ventes,1753.59,Interne
+TXN-100900,2026-08-21,Ressources Humaines,2818.33,Interne
+TXN-100279,2026-08-21,Marketing,808.28,Fournisseur D
+TXN-101528,2026-08-22,R&D,4307.92,Fournisseur D
+TXN-100290,2026-08-22,Marketing,1469.7,Fournisseur C
+TXN-100595,2026-08-23,IT & Infrastructure,405.27,Fournisseur C
+TXN-102103,2026-08-23,Administration,745.69,Fournisseur D
+TXN-101220,2026-08-25,Ventes,913.03,Fournisseur B
+TXN-102107,2026-08-25,Administration,2978.53,Fournisseur D
+TXN-100283,2026-08-25,Marketing,3471.01,Fournisseur B
+TXN-100599,2026-08-25,IT & Infrastructure,5700.27,Fournisseur E
+TXN-101530,2026-08-25,R&D,12438.9,Fournisseur E
+TXN-101809,2026-08-25,Logistique,2153.52,Fournisseur E
+TXN-102108,2026-08-26,Administration,4722.25,Fournisseur A
+TXN-102112,2026-08-26,Administration,1282.54,Fournisseur D
+TXN-100278,2026-08-26,Marketing,507.59,Fournisseur B
+TXN-101817,2026-08-27,Logistique,8022.54,Fournisseur D
+TXN-102106,2026-08-27,Administration,1116.44,Interne
+TXN-100593,2026-08-27,IT & Infrastructure,5837.52,Fournisseur B
+TXN-100596,2026-08-28,IT & Infrastructure,1637.06,Fournisseur B
+TXN-101250,2024-05-10,R&D,23336.34,Fournisseur B
+TXN-100825,2025-12-23,Ressources Humaines,1260.46,Fournisseur D
+TXN-101919,2024-12-09,Administration,349.36,Fournisseur A
+TXN-101868,2024-08-08,Administration,1103.94,Interne
+TXN-102019,2025-10-14,Administration,599.87,Fournisseur A
+TXN-100938,2024-06-14,Ventes,2234.37,
+TXN-100843,2026-01-24,Ressources Humaines,5183.19,Fournisseur D
+TXN-101641,2025-01-23,Logistique,868.26,Fournisseur C
+TXN-101174,2026-04-25,Ventes,12726.79,Fournisseur B
+TXN-101663,2025-04-18,Logistique,3331.64,Interne
+TXN-100567,2026-06-17,IT & Infrastructure,7889.57,Fournisseur A
+TXN-100768,2025-06-14,Ressources Humaines,135.11,Interne
+TXN-100757,2025-05-28,Ressources Humaines,582.44,Fournisseur D
+TXN-102083,2026-06-27,Administration,1580.45,Fournisseur D
+TXN-101518,2026-07-08,R&D,1997.05,Interne
+TXN-101829,2024-04-07,Administration,4220.13,Fournisseur A
+TXN-101043,2025-03-25,Ventes,8511.2,Fournisseur B
+TXN-100889,2026-06-07,Ressources Humaines,576.86,Fournisseur A
+TXN-100773,2025-06-09,Ressources Humaines,1741.91,Fournisseur C
+TXN-100527,2026-02-02,IT & Infrastructure,6163.88,Fournisseur A
+TXN-101093,2025-08-11,Ventes,27242.69,Interne
