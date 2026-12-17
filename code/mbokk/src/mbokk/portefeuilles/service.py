@@ -320,6 +320,7 @@ class Portefeuilles:
     def devis_envoi(self, client_id: str, telephone_dest: str, montant: int) -> tuple[Devis, str]:
         """Calcule les frais et montre le bénéficiaire, sans rien débiter."""
         self._montant(montant)
+        self._verifier_numero(telephone_dest)
         client, dest = self.client(client_id), self.par_telephone(telephone_dest)
         self.verifier_actif(client)
         if dest.id == client.id:
@@ -332,6 +333,19 @@ class Portefeuilles:
                       montant, frais, montant + frais,
                       int((self.horloge() + DUREE_DEVIS).timestamp()))
         return devis, signer_devis(devis, self.secret)
+
+    def _verifier_numero(self, telephone: str) -> None:
+        """Un numéro impossible dans son pays reçoit une explication, pas « inconnu »."""
+        from mbokk.cellules import numero_invalide, pays_du_telephone  # module partagé
+
+        tel = normaliser_telephone(telephone, self.indicatif)
+        try:
+            pays_du_telephone(tel)
+        except ValueError:
+            return                       # hors de l'union : la recherche dira « inconnu »
+        message = numero_invalide(tel)
+        if message:
+            raise OperationRefusee("numero_invalide", message)
 
     def envoyer(self, client_id: str, jeton: str) -> int:
         """Exécute un devis signé. Le même devis ne s'exécute qu'une fois."""

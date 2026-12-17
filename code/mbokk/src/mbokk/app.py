@@ -10,6 +10,8 @@ from psycopg_pool import ConnectionPool
 from mbokk import journal
 from mbokk.acces.api import Acces
 from mbokk.acces.http import routeur as routeur_acces
+from mbokk.avances.api import Avances
+from mbokk.avances.http import routeur as routeur_avances
 from mbokk.backoffice.api import Backoffice
 from mbokk.backoffice.http import routeur as routeur_restitutions
 from mbokk.base import migrations_en_attente, ouvrir_reserve
@@ -73,6 +75,7 @@ def creer_app(reglages: Reglages | None = None, reserve: ConnectionPool | None =
                                                     tontines.retards))
         app.state.backoffice = Backoffice(r, app.state.grand_livre, pf)
         app.state.reclamations = Reclamations(r, app.state.backoffice)
+        app.state.avances = Avances(r, app.state.grand_livre, pf, devise=reglages.devise)
         yield
         if reserve is None:
             r.close()
@@ -121,6 +124,7 @@ def creer_app(reglages: Reglages | None = None, reserve: ConnectionPool | None =
     app.include_router(routeur_credit)
     app.include_router(routeur_restitutions)
     app.include_router(routeur_reclamations)
+    app.include_router(routeur_avances)
     if reglages.demo:
         from mbokk.demo import routeur as routeur_demo  # jamais chargé en production
         app.include_router(routeur_demo)

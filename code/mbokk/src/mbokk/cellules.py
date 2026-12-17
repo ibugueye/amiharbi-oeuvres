@@ -74,3 +74,78 @@ def verifier(p: ProfilCellule, langues_disponibles: set[str] | None = None) -> l
         if not getattr(p, champ).strip() or getattr(p, champ).startswith("à "):
             problemes.append(f"{champ} : à renseigner avant l'ouverture")
     return problemes
+
+
+# -- Plusieurs pays dans une même cellule (chapitre 26) ----------------------------------
+@dataclass(frozen=True)
+class Pays:
+    """Ce qui change d'un pays à l'autre à l'intérieur d'une même union monétaire.
+
+    Même devise, même banque centrale, même rail : ces pays partagent la cellule de
+    l'union, son grand livre et ses règles. Restent nationaux : l'indicatif, les langues,
+    la cellule de renseignement financier, l'autorité de protection des données,
+    l'autorisation d'exercer et les déclarations qui vont avec."""
+    code: str
+    nom: str
+    cellule: str                  # la zone de la cellule qui l'héberge
+    indicatif: str
+    langues: tuple[str, ...]
+    renseignement_financier: str
+    protection_donnees: str
+    autorisation: str             # sur quoi repose le droit d'exercer dans ce pays
+    chiffres: int                 # longueur du numéro national, sans l'indicatif
+
+
+PAYS: dict[str, Pays] = {
+    "SN": Pays("SN", "Sénégal", "SN", "221", ("fr", "wo"), "CENTIF du Sénégal",
+               "Commission de protection des données personnelles (CDP)",
+               "agrément d'établissement de monnaie électronique (BCEAO)", 9),
+    "CI": Pays("CI", "Côte d'Ivoire", "SN", "225", ("fr",), "CENTIF de Côte d'Ivoire",
+               "ARTCI, autorité de protection des données",
+               "autorisation de la BCEAO d'exercer dans un autre État de l'Union", 10),
+}
+
+
+def pays_du_telephone(telephone: str) -> Pays:
+    """Le pays d'une cliente se lit dans l'indicatif de son numéro, au format +XXX…"""
+    for p in PAYS.values():
+        if telephone.startswith("+" + p.indicatif):
+            return p
+    raise ValueError(f"Aucun pays ouvert pour le numéro {telephone}")
+
+
+def numero_invalide(telephone: str) -> str | None:
+    """Un message pour la cliente si le numéro ne peut pas exister dans son pays."""
+    p = pays_du_telephone(telephone)
+    national = telephone[1 + len(p.indicatif):]
+    if len(national) == p.chiffres:
+        return None
+    if p.code == "CI" and len(national) == 8:
+        # Depuis le 31 janvier 2021, les numéros ivoiriens ont dix chiffres.
+        return ("Ancien numéro ivoirien à 8 chiffres : ajoutez devant le préfixe de "
+                "l'opérateur (01, 05 ou 07)")
+    return f"Un numéro en +{p.indicatif} a {p.chiffres} chiffres après l'indicatif"
+
+
+def verifier_pays(p: Pays, langues_disponibles: set[str] | None = None) -> list[str]:
+    """Ce qui manque avant d'ouvrir un pays dans sa cellule. Liste vide : il peut ouvrir."""
+    from mbokk.canaux.api import TEXTES
+
+    problemes = []
+    hote = PROFILS.get(p.cellule)
+    if hote is None:
+        problemes.append(f"cellule hôte inconnue : {p.cellule}")
+    if not p.indicatif.isdigit():
+        problemes.append(f"indicatif invalide : {p.indicatif}")
+    disponibles = langues_disponibles if langues_disponibles is not None else set(TEXTES)
+    for langue in p.langues:
+        if langue not in disponibles:
+            problemes.append(f"textes USSD absents pour la langue {langue}")
+    for champ in ("renseignement_financier", "protection_donnees", "autorisation"):
+        valeur = getattr(p, champ)
+        if not valeur.strip() or valeur.startswith("à "):
+            problemes.append(f"{champ} : à renseigner avant l'ouverture")
+    autres = [q for q in PAYS.values() if q.code != p.code and q.indicatif == p.indicatif]
+    if autres:
+        problemes.append(f"indicatif {p.indicatif} déjà pris par {autres[0].nom}")
+    return problemes
