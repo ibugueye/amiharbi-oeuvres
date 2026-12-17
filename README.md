@@ -75,6 +75,7 @@ La mémoire de Ngor, la transmission entre générations, les transformations du
 | L'IA en s'amusant | |
 | Chef de projet data | |
 | Kaggle au Sénégal | [`code/amiharbi-sector-datasets`](code/amiharbi-sector-datasets) |
+| Construire une plate-forme fintech | [`code/mbokk`](code/mbokk) |
 
 ---
 
@@ -91,6 +92,9 @@ La mémoire de Ngor, la transmission entre générations, les transformations du
 | [`code/finance-interactive-app`](code/finance-interactive-app) | Cours interactif de finance et trésorerie (Streamlit) |
 | [`code/amiharbi-simulation-phase9`](code/amiharbi-simulation-phase9) | Simulation stratégique multi-pages (Streamlit) |
 | [`code/amiharbi-sector-datasets`](code/amiharbi-sector-datasets) | Jeux de données sectoriels : finance, télécom, hôtellerie, assurance, secteur public |
+| [`code/mbokk`](code/mbokk) | Mbokk, néobanque fictive du livre *Construire une plate-forme fintech* : API FastAPI et PostgreSQL (grand livre, paiements, tontine, crédit, fraude, conformité, cellules), 184 tests, démonstration dans le navigateur (`make demo`) |
+
+Mbokk se lance autrement : voir [`code/mbokk/README.md`](code/mbokk/README.md) (`make installer`, `make migrer`, `make tests`, `make demo`).
 
 Pour lancer une application Streamlit :
 

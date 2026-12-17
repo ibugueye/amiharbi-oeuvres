@@ -1,0 +1,9 @@
+# Répartiteur (exemple) : TLS automatique, deux copies, une copie pas prête ne reçoit rien.
+api.mbokk.exemple {
+	reverse_proxy api-1:8000 api-2:8000 {
+		lb_policy round_robin
+		health_uri /pret
+		health_interval 5s
+	}
+	header Strict-Transport-Security "max-age=31536000"
+}

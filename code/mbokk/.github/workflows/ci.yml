@@ -1,0 +1,25 @@
+name: verification
+on: [push, pull_request, workflow_call]
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    services:
+      base:
+        image: postgres:16
+        env:
+          POSTGRES_USER: mbokk
+          POSTGRES_PASSWORD: mbokk
+          POSTGRES_DB: mbokk_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U mbokk" --health-interval 2s --health-retries 15
+    env:
+      MBOKK_BASE_TEST: postgresql://mbokk:mbokk@localhost:5432/mbokk_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: make verifier

@@ -1,0 +1,28 @@
+services:
+  base:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: mbokk
+      POSTGRES_PASSWORD: mbokk          # mot de passe de développement uniquement
+      POSTGRES_DB: mbokk
+    ports: ["5432:5432"]
+    volumes:
+      - donnees:/var/lib/postgresql/data
+      - ./scripts/init-test.sql:/docker-entrypoint-initdb.d/init-test.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "mbokk"]
+      interval: 2s
+      retries: 15
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      MBOKK_BASE: postgresql://mbokk:mbokk@base:5432/mbokk
+    ports: ["8000:8000"]
+    depends_on:
+      base:
+        condition: service_healthy
+
+volumes:
+  donnees:

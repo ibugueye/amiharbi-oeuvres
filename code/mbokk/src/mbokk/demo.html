@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Démonstration Mbokk</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0d1b1f);--ink:light-dark(#10201f,#e8efed);--mute:light-dark(#55625f,#9fb0ab);--deep:#0e4f55;--card:light-dark(#fff,#13272b);--line:light-dark(#dcd6c9,#26403f);--acc:#ff5a36;--ok:light-dark(#127a4a,#4fd08f);--bad:light-dark(#b3261e,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{line-height:1.1;margin:0}
+button,select,input{font:inherit}
+button{cursor:pointer;min-height:44px;border-radius:12px;border:0;padding:0 16px;font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+.band{padding:24px max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--deep);color:#f1f7f5}
+header h1{font-size:clamp(28px,4vw,40px)}
+header p{margin:8px 0 0;max-width:70ch;color:#cfe3df}
+main{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+.phone{background:#0b1416;border-radius:40px;padding:12px;max-width:380px;margin:0 auto;width:100%}
+.screen{background:var(--card);border-radius:30px;overflow:hidden;min-height:620px;display:flex;flex-direction:column}
+.top{background:var(--deep);color:#fff;margin:14px 10px 0;border-radius:22px;padding:16px 18px}
+.top .who{font-size:13px;color:#cfe3df}
+.top .bal{font-size:34px;font-weight:700}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:10px}
+.tabs button{background:transparent;color:var(--mute);padding:0 4px;font-size:13px}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.view{padding:6px 18px 18px;display:flex;flex-direction:column;gap:12px}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:6px 0}
+.row:last-child{border-bottom:0}
+.primary{background:var(--acc);color:#fff}
+.ghost{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.field{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.field select,.field input{font-size:16px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px}
+.box{background:var(--bg);border-radius:14px;padding:10px 14px}
+.msg{border-radius:12px;padding:10px 12px;font-size:14px}
+.ok{background:light-dark(#e3f4ea,#123a28);color:var(--ok)}
+.bad{background:light-dark(#fbe4e1,#3a1714);color:var(--bad)}
+.info{background:light-dark(#e6f0f1,#163235)}
+.small{font-size:13px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;border-radius:99px;padding:3px 10px;background:var(--bg)}.chip.on{background:var(--deep);color:#fff}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:end}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px}
+.panel h3{font-size:17px;margin-bottom:8px}
+.acct{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:14px}
+.acct span:nth-child(even){text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.ent{border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:14px;margin-bottom:8px}
+.ent table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ent td:last-child{text-align:right}
+.neg{color:var(--bad)}.pos{color:var(--ok)}
+.ledger{max-height:560px;overflow:auto}
+code{font-size:12.5px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Démonstration Mbokk, branchée sur l'API</h1>
+  <p>Cette page s'enregistre comme le téléphone de Ndèye, signe chaque requête (HMAC-SHA256, horodatage, nonce) et appelle les vraies routes. À droite, le grand livre et la boîte d'envoi, lus dans PostgreSQL. Personnages et montants fictifs.</p>
+</div></header>
+
+<main class="band wrap">
+  <section aria-label="Téléphone de Ndèye">
+    <div class="phone"><div class="screen">
+      <div class="top">
+        <div class="who" id="who">Connexion…</div>
+        <div class="bal" id="bal">–</div>
+        <div class="who" id="dev"></div>
+      </div>
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-v="acc">Accueil</button>
+        <button role="tab" aria-selected="false" data-v="env">Envoyer</button>
+        <button role="tab" aria-selected="false" data-v="ton">Tontine</button>
+        <button role="tab" aria-selected="false" data-v="cre">Crédit</button>
+      </div>
+      <div class="view" id="view"><p class="small">Préparation de la démonstration…</p></div>
+    </div></div>
+    <p class="small" style="text-align:center">Code secret de démonstration : 2468</p>
+  </section>
+
+  <section aria-label="Coulisses" style="display:grid;gap:18px">
+    <h2>Coulisses, lues dans la base</h2>
+    <div class="ctl">
+      <label class="field">Rail PI-SPI pour Moussa Ba
+        <select id="rail"><option value="normal">Répond normalement</option><option value="muet">Ne répond pas (ordre exécuté)</option><option value="muet_refus">Ne répond pas, puis refus</option></select></label>
+      <button class="ghost" id="rejeu-nonce">Rejouer la même requête signée</button>
+      <button class="ghost" id="rejeu-jeton">Renvoyer le dernier envoi confirmé</button>
+      <button class="ghost" id="second">Ajouter un second téléphone</button>
+    </div>
+    <div class="msg info" id="cmsg" hidden></div>
+    <div class="grid2">
+      <div class="panel"><h3>Soldes</h3><div class="acct" id="soldes"></div></div>
+      <div class="panel"><h3>Boîte d'envoi</h3><div class="acct" id="evs"></div></div>
+    </div>
+    <div class="panel"><h3>Grand livre (crédit +, débit −)</h3><div class="ledger" id="ledger"></div></div>
+  </section>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const F = n => Number(n).toLocaleString('fr-FR') + ' F';
+const CODE = '2468';
+const enc = new TextEncoder();
+let INFO = null, DEV = null, vue = 'acc', dernier = null, dernierEnvoi = null, paiement = null, flash = null;
+
+const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function signer(cle, methode, chemin, h, nonce, corps) {
+  const empreinte = hex(await crypto.subtle.digest('SHA-256', enc.encode(corps)));
+  const message = [methode, chemin, String(h), nonce, empreinte].join('\n');
+  const k = await crypto.subtle.importKey('raw', b64(cle), {name: 'HMAC', hash: 'SHA-256'}, false, ['sign']);
+  return hex(await crypto.subtle.sign('HMAC', k, enc.encode(message)));
+}
+async function envoyer(req) {
+  const r = await fetch(req.chemin, {method: req.methode, headers: req.entetes, body: req.corps || undefined});
+  let j = null; try { j = await r.json(); } catch {}
+  return {statut: r.status, json: j};
+}
+async function appel(methode, chemin, objet, avecCode) {
+  const corps = objet === undefined ? '' : JSON.stringify(objet);
+  const h = Math.floor(Date.now() / 1000), nonce = hex(crypto.getRandomValues(new Uint8Array(12)));
+  const entetes = {'Content-Type': 'application/json', 'X-Appareil': DEV.appareil, 'X-Horodatage': String(h),
+    'X-Nonce': nonce, 'X-Signature': await signer(DEV.cle, methode, chemin, h, nonce, corps)};
+  if (avecCode) entetes['X-Code-Secret'] = CODE;
+  dernier = {methode, chemin, entetes, corps};
+  return envoyer(dernier);
+}
+async function brut(methode, chemin, objet) {
+  const r = await fetch(chemin, {method: methode, headers: {'Content-Type': 'application/json'}, body: objet ? JSON.stringify(objet) : undefined});
+  let j = null; try { j = await r.json(); } catch {}
+  return {statut: r.status, json: j};
+}
+const erreur = r => (r.json && r.json.detail && (r.json.detail.message || r.json.detail)) || ('Erreur ' + r.statut);
+
+async function enregistrer(nom) {
+  await brut('POST', '/v1/acces/code-sms', {telephone: INFO.ndeye});
+  const sms = await brut('GET', '/demo/sms/' + INFO.ndeye);
+  const code = (sms.json.texte.match(/\d{6}/) || [''])[0];
+  const r = await brut('POST', '/v1/acces/appareils', {telephone: INFO.ndeye, code, nom});
+  if (r.statut !== 201) throw new Error(erreur(r));
+  DEV = {appareil: r.json.appareil, cle: r.json.cle, nom};
+  await appel('PUT', '/v1/acces/code-secret', {code: CODE}, true);
+  try { sessionStorage.setItem('mbokk-demo-appareil', JSON.stringify(DEV)); } catch {}
+  return code;
+}
+
+const V = {};
+V.acc = async () => {
+  const r = await appel('GET', '/v1/moi');
+  return `<h3>Bonjour ${esc(r.json.nom.split(' ')[0])}</h3>
+  <div class="box"><div class="row"><span>Niveau d'identification</span><b>${esc(r.json.niveau)}</b></div>
+  <div class="row"><span>Appareil</span><b>${esc(DEV.appareil)}</b></div></div>
+  <p class="small">Chaque écran appelle l'API avec une requête signée par la clé de cet appareil.</p>`;
+};
+V.env = async () => {
+  if (paiement && paiement.devis) {
+    const d = paiement.devis;
+    return `<h3>Vérifiez avant de confirmer</h3><div class="box">
+      <div class="row"><span>Bénéficiaire</span><b>${esc(d.beneficiaire || paiement.nom)}</b></div>
+      ${d.correspondance ? `<div class="row"><span>Vérification du nom</span><b>${esc(d.correspondance)}</b></div>` : ''}
+      <div class="row"><span>Montant</span><b>${F(d.montant)}</b></div>
+      <div class="row"><span>Frais</span><b>${F(d.frais)}</b></div>
+      <div class="row"><span>Total</span><b>${F(d.total)}</b></div></div>
+      <button class="primary" data-a="confirmer">Confirmer avec mon code</button>
+      <button class="ghost" data-a="annuler">Annuler</button>`;
+  }
+  if (paiement && paiement.pid) {
+    const r = await appel('GET', '/v1/paiements/' + paiement.pid);
+    const p = r.json;
+    return `<h3>Envoi PI-SPI à Moussa Ba</h3><div class="box">
+      <div class="row"><span>Référence</span><b>${esc(p.id)}</b></div>
+      <div class="row"><span>État</span><b>${esc(p.etat)}</b></div>
+      ${p.motif ? `<div class="row"><span>Motif</span><b>${esc(p.motif)}</b></div>` : ''}</div>
+      ${p.etat === 'envoye' ? `<div class="msg info">Le rail n'a pas répondu : statut inconnu. Mbokk ne rembourse pas sur un silence ; le travailleur interroge à nouveau le rail.</div><button class="ghost" data-a="relancer">Faire passer le travailleur</button>` : ''}
+      ${p.etat === 'annule' ? '<div class="msg ok">Refus définitif du rail : l\'envoi a été annulé et vous avez été remboursée.</div>' : ''}
+      ${p.etat === 'confirme' ? '<div class="msg ok">Le rail a confirmé l\'envoi.</div>' : ''}
+      <button class="ghost" data-a="annuler">Nouvel envoi</button>`;
+  }
+  return `<h3>Envoyer de l'argent</h3>
+    <label class="field">À qui <select id="dest"><option value="m">Aminata Sarr, cliente Mbokk</option><option value="p">Moussa Ba, autre réseau (PI-SPI)</option></select></label>
+    <label class="field">Montant en francs CFA <input id="mt" type="number" inputmode="numeric" min="100" step="100" value="15000"></label>
+    <button class="primary" data-a="devis">Voir les frais</button>
+    ${flash ? `<div class="msg bad">${esc(flash)}</div>` : ''}`;
+};
+V.ton = async () => {
+  const r = await appel('GET', '/v1/cercles/' + INFO.cercle);
+  if (r.statut !== 200) return `<div class="msg bad">${esc(erreur(r))}</div>`;
+  const c = r.json, t = c.tours.find(x => x.statut === 'ouvert') || c.tours.at(-1);
+  const nom = id => (INFO.noms[id] || id).split(' ')[0];
+  const moi = Object.keys(INFO.noms).find(id => INFO.noms[id].startsWith('Ndèye'));
+  const ordre = c.tours.map(x => x.beneficiaire);
+  return `<h3>${esc(c.nom)}</h3><div class="box">
+    <div class="row"><span>Cotisation</span><b>${F(c.cotisation)}</b></div>
+    <div class="row"><span>Tour ${t.numero}, cagnotte pour</span><b>${esc(nom(t.beneficiaire))}</b></div>
+    <div class="small">Graine publiée : <code>${esc(c.graine)}</code>. Ordre : ${ordre.map(nom).map(esc).join(', ')}.</div></div>
+    <div class="chips">${ordre.map(id => `<span class="chip ${t.payes.includes(id) ? 'on' : ''}">${esc(nom(id))} ${t.payes.includes(id) ? '✓' : '·'}</span>`).join('')}</div>
+    ${t.manquants.includes(moi) ? '<button class="primary" data-a="cotiser">Cotiser</button>' : '<div class="msg ok">Votre cotisation de ce tour est payée.</div>'}
+    <button class="ghost" data-a="autres">Les autres membres cotisent</button>`;
+};
+V.cre = async () => `<h3>Demander un crédit</h3>
+  <label class="field">Montant <input id="cr" type="number" inputmode="numeric" min="5000" step="5000" value="150000"></label>
+  <button class="primary" data-a="credit">Demander</button>
+  <p class="small">La décision vient de la grille de score de l'IMF partenaire, calculée sur l'historique en base. Une nouvelle cliente sans historique sera probablement refusée, avec ses raisons.</p>
+  ${flash ? `<div class="msg info">${esc(flash)}</div>` : ''}`;
+
+function msg(t, ok) { const m = $('cmsg'); m.hidden = false; m.className = 'msg ' + (ok ? 'ok' : 'bad'); m.textContent = t; }
+const A = {};
+A.devis = async () => {
+  flash = null;
+  const m = Math.round(Number($('mt').value)), d = $('dest').value;
+  if (d === 'm') {
+    const r = await appel('POST', '/v1/envois/devis', {telephone: '771000002', montant: m});
+    if (r.statut !== 200) { flash = erreur(r); return; }
+    paiement = {type: 'interne', devis: r.json};
+  } else {
+    const r = await appel('POST', '/v1/paiements/devis', {rail: 'PISPI', beneficiaire: INFO.moussa, nom: 'Moussa Ba', montant: m});
+    if (r.statut !== 200) { flash = erreur(r); return; }
+    paiement = {type: 'pispi', nom: 'Moussa Ba', devis: r.json};
+  }
+};
+A.annuler = async () => { paiement = null; };
+A.confirmer = async () => {
+  const p = paiement;
+  if (p.type === 'interne') {
+    const r = await appel('POST', '/v1/envois', {jeton: p.devis.jeton}, true);
+    if (r.statut !== 201) { msg(erreur(r)); return; }
+    dernierEnvoi = p.devis.jeton;
+    msg('Envoi passé : écriture n° ' + r.json.ecriture + '.', true); paiement = null;
+  } else {
+    const r = await appel('POST', '/v1/paiements', {jeton: p.devis.jeton}, true);
+    if (r.statut !== 202) { msg(erreur(r)); return; }
+    const pid = JSON.parse(atob(p.devis.jeton.split('.')[0].replace(/-/g, '+').replace(/_/g, '/'))).id;
+    paiement = {type: 'pispi', pid};
+    msg('Paiement ' + pid + ' : état « ' + r.json.etat + ' ».', r.json.etat !== 'echoue');
+  }
+};
+A.relancer = async () => { const r = await brut('POST', '/demo/relancer/' + paiement.pid); msg('Le travailleur a interrogé le rail : état « ' + r.json.etat + ' ».', true); };
+A.cotiser = async () => { const r = await appel('POST', '/v1/cercles/' + INFO.cercle + '/cotisations', undefined, true); r.statut === 201 ? msg('Cotisation payée pour le tour ' + r.json.tour + '.', true) : msg(erreur(r)); };
+A.autres = async () => { const r = await brut('POST', '/demo/autres-cotisent'); msg(r.json.cotisantes.length ? r.json.cotisantes.length + ' membre(s) ont cotisé ; si le tour est complet, la cagnotte est versée.' : 'Les autres membres ont déjà cotisé.', true); };
+A.credit = async () => {
+  const r = await appel('POST', '/v1/credit/demandes', {montant: Math.round(Number($('cr').value))});
+  const DEC = {acceptee: 'acceptée', refusee: 'refusée', revue: 'à examiner par un analyste'};
+  flash = r.statut === 201 ? 'Décision : ' + (DEC[r.json.decision] || r.json.decision) + (r.json.raisons.length ? '. Raisons : ' + r.json.raisons.join(' ; ') : '') : erreur(r);
+};
+
+async function coulisses() {
+  const r = await brut('GET', '/demo/coulisses');
+  const c = r.json;
+  $('soldes').innerHTML = c.soldes.map(s => `<span>${esc(s.nom)}</span><span>${F(s.solde)}</span>`).join('');
+  $('evs').innerHTML = c.evenements.map(e => `<span>${esc(e.type)}</span><span class="small">n° ${e.id}</span>`).join('');
+  $('ledger').innerHTML = c.ecritures.map(e => `<div class="ent"><b>N° ${e.id} · ${esc(e.libelle)}</b><div class="small">clé : <code>${esc(e.cle)}</code></div><table>${e.lignes.map(l => `<tr><td>${esc(l.compte)}</td><td class="${l.montant < 0 ? 'neg' : 'pos'}">${l.montant > 0 ? '+' : ''}${F(l.montant)}</td></tr>`).join('')}</table></div>`).join('');
+}
+async function dessiner() {
+  for (const b of document.querySelectorAll('.tabs button')) b.setAttribute('aria-selected', b.dataset.v === vue);
+  const moi = await appel('GET', '/v1/moi');
+  $('who').textContent = moi.json.nom + ' · portefeuille';
+  $('bal').textContent = F(moi.json.solde);
+  $('dev').textContent = 'Appareil ' + DEV.appareil + ' (' + DEV.nom + ')';
+  $('view').innerHTML = await V[vue]();
+  await coulisses();
+}
+
+document.addEventListener('click', async ev => {
+  const t = ev.target.closest('[data-v],[data-a]');
+  if (!t) return;
+  try {
+    if (t.dataset.v) { vue = t.dataset.v; flash = null; } else await A[t.dataset.a]();
+  } catch (e) { msg(e.message); }
+  await dessiner();
+});
+$('rail').addEventListener('change', async () => { await brut('POST', '/demo/rail/' + $('rail').value); msg('Rail simulé réglé : ' + $('rail').selectedOptions[0].text + '.', true); });
+$('rejeu-nonce').addEventListener('click', async () => {
+  if (!dernier) return;
+  const r = await envoyer(dernier);
+  msg('Même requête, même nonce, même signature : réponse ' + r.statut + (r.statut === 401 ? ' (refusée, anti-rejeu).' : '.'), r.statut === 401);
+});
+$('rejeu-jeton').addEventListener('click', async () => {
+  if (!dernierEnvoi) { msg('Faites d\'abord un envoi à Aminata.'); return; }
+  const r = await appel('POST', '/v1/envois', {jeton: dernierEnvoi}, true);
+  msg('Même devis renvoyé avec une nouvelle signature : réponse ' + r.statut + ', écriture n° ' + (r.json && r.json.ecriture) + '. Aucun doublon dans le grand livre.', true);
+  await dessiner();
+});
+$('second').addEventListener('click', async () => {
+  const code = await enregistrer('Second téléphone');
+  msg('Second appareil enregistré avec le code SMS ' + code + '. Il est en quarantaine : essayez un envoi.', true);
+  await dessiner();
+});
+
+(async () => {
+  try {
+    INFO = (await brut('POST', '/demo/preparer')).json;
+    try { DEV = JSON.parse(sessionStorage.getItem('mbokk-demo-appareil') || 'null'); } catch {}
+    if (DEV && (await appel('GET', '/v1/moi')).statut !== 200) DEV = null;
+    if (!DEV) await enregistrer('Navigateur de démonstration');
+    await dessiner();
+  } catch (e) { $('view').innerHTML = `<div class="msg bad">${esc(e.message)}</div>`; }
+})();
+}
+</script>
+</body>
+</html>

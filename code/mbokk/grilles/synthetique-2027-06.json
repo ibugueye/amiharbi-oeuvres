@@ -1,0 +1,156 @@
+{
+ "version": "synthetique-2027-06",
+ "base": 0,
+ "pdo": 20,
+ "variables": [
+  {
+   "nom": "tontine_part_retard",
+   "bornes": [
+    0.083,
+    0.182,
+    0.3,
+    0.455
+   ],
+   "points": [
+    109,
+    113,
+    86,
+    75,
+    20
+   ],
+   "manquant": 59
+  },
+  {
+   "nom": "rentrees_par_jour",
+   "bornes": [
+    2366.667,
+    3988.627,
+    5642.393,
+    8063.333
+   ],
+   "points": [
+    42,
+    56,
+    67,
+    77,
+    100
+   ],
+   "manquant": 6
+  },
+  {
+   "nom": "part_retiree",
+   "bornes": [
+    0.694,
+    0.882,
+    1.133,
+    1.619
+   ],
+   "points": [
+    66,
+    68,
+    66,
+    62,
+    53
+   ],
+   "manquant": 37
+  },
+  {
+   "nom": "tontine_retard_max",
+   "bornes": [
+    1.0,
+    3.0,
+    8.0,
+    28.0
+   ],
+   "points": [
+    63,
+    62,
+    62,
+    62,
+    62
+   ],
+   "manquant": 62
+  },
+  {
+   "nom": "jours_rentree",
+   "bornes": [
+    6.0,
+    9.0,
+    29.0,
+    36.0
+   ],
+   "points": [
+    60,
+    60,
+    58,
+    66,
+    69
+   ],
+   "manquant": 38
+  },
+  {
+   "nom": "irregularite",
+   "bornes": [
+    0.516,
+    0.682,
+    1.45,
+    1.7
+   ],
+   "points": [
+    62,
+    62,
+    62,
+    62,
+    62
+   ],
+   "manquant": 62
+  },
+  {
+   "nom": "envois",
+   "bornes": [
+    11.0,
+    15.0,
+    22.0,
+    28.0
+   ],
+   "points": [
+    66,
+    65,
+    61,
+    60,
+    56
+   ],
+   "manquant": 91
+  },
+  {
+   "nom": "contacts",
+   "bornes": [
+    5.0,
+    6.0
+   ],
+   "points": [
+    61,
+    63,
+    65
+   ],
+   "manquant": 55
+  },
+  {
+   "nom": "ratio_pret_rentrees",
+   "bornes": [
+    6.932,
+    9.065,
+    11.201,
+    13.817
+   ],
+   "points": [
+    65,
+    64,
+    65,
+    62,
+    56
+   ],
+   "manquant": 25
+  }
+ ]
+}

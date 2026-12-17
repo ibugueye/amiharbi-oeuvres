@@ -1,0 +1,33 @@
+# Livraison (chapitre 19) : vérifier, construire l'image une fois, la promouvoir.
+name: livraison
+on:
+  push:
+    branches: [principale]
+
+jobs:
+  verifier:
+    uses: ./.github/workflows/ci.yml
+
+  image:
+    needs: verifier
+    runs-on: ubuntu-latest
+    permissions: {contents: read, packages: write}
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --build-arg VERSION=${{ github.sha }} -t mbokk:${{ github.sha }} .
+      # Pousser l'image vers le registre de l'entreprise, étiquetée par le commit.
+      - run: echo "docker push registre.exemple/mbokk:${{ github.sha }}"
+
+  preproduction:
+    needs: image
+    runs-on: ubuntu-latest
+    environment: preproduction          # même image, autres secrets, données fictives
+    steps:
+      - run: echo "migration puis déploiement progressif de ${{ github.sha }}"
+
+  production:
+    needs: preproduction
+    runs-on: ubuntu-latest
+    environment: production             # validation manuelle exigée dans les réglages
+    steps:
+      - run: echo "migration, une copie, observation 15 minutes, puis les autres"

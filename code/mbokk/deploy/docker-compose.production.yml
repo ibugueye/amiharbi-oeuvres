@@ -1,0 +1,51 @@
+# EXEMPLE d'une cellule sur un seul serveur (chapitre 19), pour comprendre les pièces.
+# En production réelle, chaque pièce tourne sur une machine distincte, chez un hébergeur
+# choisi avec la conformité, et la base est un service géré ou un cluster surveillé.
+services:
+  entree:                       # répartiteur et terminaison TLS
+    image: caddy:2
+    ports: ["443:443"]
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro", "caddy:/data"]
+    depends_on: [api-1, api-2]
+
+  api-1: &api
+    image: registre.exemple/mbokk:${VERSION:?version de l'image}
+    environment:
+      MBOKK_BASE_FICHIER: /run/secrets/url_base
+      MBOKK_SECRET_DEVIS_FICHIER: /run/secrets/secret_devis
+      MBOKK_CLE_PSEUDO_FICHIER: /run/secrets/cle_pseudo
+      MBOKK_ZONE: SN
+      MBOKK_DEVISE: XOF
+    secrets: [url_base, secret_devis, cle_pseudo]
+    read_only: true
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/pret')"]
+      interval: 10s
+  api-2: *api
+
+  migration:                    # tâche ponctuelle, lancée AVANT la nouvelle version
+    image: registre.exemple/mbokk:${VERSION}
+    command: ["python", "-m", "mbokk.base"]
+    environment: {MBOKK_BASE_FICHIER: /run/secrets/url_base,
+                  MBOKK_SECRET_DEVIS: inutile, MBOKK_CLE_PSEUDO: inutile}
+    secrets: [url_base]
+    profiles: [migration]
+
+  base:
+    image: postgres:16
+    environment: {POSTGRES_PASSWORD_FILE: /run/secrets/mdp_base}
+    secrets: [mdp_base]
+    volumes: ["base:/var/lib/postgresql/data"]
+    command: ["postgres", "-c", "wal_level=replica", "-c", "archive_mode=on",
+              "-c", "archive_command=/archiver %p"]   # archivage continu (voir le chapitre)
+
+secrets:
+  url_base: {file: ./secrets/url_base}
+  secret_devis: {file: ./secrets/secret_devis}
+  cle_pseudo: {file: ./secrets/cle_pseudo}
+  mdp_base: {file: ./secrets/mdp_base}
+
+volumes:
+  caddy:
+  base:
