@@ -74,6 +74,8 @@ La mémoire de Ngor, la transmission entre générations, les transformations du
 | Le harnais des agents IA | |
 | L'IA en s'amusant | |
 | Chef de projet data | |
+| Statistiques et simulation avec Python | [`code/statistiques-simulation`](code/statistiques-simulation) |
+| Le modèle AMIHARBI — De la donnée à la décision | [`code/modele-amiharbi`](code/modele-amiharbi) |
 | Kaggle au Sénégal | [`code/amiharbi-sector-datasets`](code/amiharbi-sector-datasets) |
 | Construire une plate-forme fintech | [`code/mbokk`](code/mbokk) |
 
