@@ -19,3 +19,7 @@ Placez tous les fichiers dans le même dossier, puis lancez par exemple :
 Les données sont fictives et générées avec des graines fixes : les
 résultats sont identiques à ceux imprimés dans le livre (à de petites
 différences près selon les versions des bibliothèques).
+
+Application compagnon
+- compagnon/index.html : web app de lecture (fiches des 8 étapes, calculateurs,
+  résumés des chapitres, glossaire, quiz). Ouvrez le fichier dans un navigateur.

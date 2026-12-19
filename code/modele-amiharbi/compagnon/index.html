@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le modèle AMIHARBI — compagnon</title>
+<meta name="claude:search" content="Compagnon de lecture interactif du manuel « Le modèle AMIHARBI » : les huit étapes de la donnée à la décision, une fiche par étape, deux calculateurs (commande optimale et gain d'une action de rétention), le résumé des treize chapitres, un glossaire avec recherche et un quiz. Mise en page bleu océan, corail et sable, comme la couverture du livre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@600;700&family=Fira+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a2b);--ink:light-dark(#10202e,#e7eef5);--soft:light-dark(#4b5d6c,#a9bccb);--sea:light-dark(#1f5fa8,#6aa6e8);--deep:#0b2545;--coral:light-dark(#d9561a,#f4884f);--sand:light-dark(#f6eedd,#1c2a36);--line:light-dark(#dbe3ea,#26384a);--card:light-dark(#f4f7fa,#122336)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Fira Sans Condensed","Fira Sans",sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.lead{color:var(--soft);max-width:68ch;margin:0 0 24px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,#0b2545,#1f5fa8);color:#fff;padding:40px 0 34px}
+.hero .by{color:#f8a36d;font-weight:600;letter-spacing:.02em}
+.hero h1{font-size:clamp(38px,6.5vw,64px);margin:6px 0 8px}
+.hero p{color:#dbe8f6;max-width:62ch;margin:0}
+.pipe{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:34px 0 8px;position:relative}
+.pipe::before{content:"";position:absolute;left:4%;right:4%;top:34px;height:2px;background:#f3e9d2;opacity:.5}
+.st{position:relative;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0;min-height:44px}
+.st b{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:#0b2545;border:2.5px solid #fff;font:700 30px "Fira Sans Condensed",sans-serif;color:#fff;transition:transform .15s}
+.st.dec b{border-color:#f47230;color:#f8a36d}
+.st span{font-size:13px;color:#dbe8f6;text-align:center;line-height:1.25}
+.st[aria-pressed=true] b{background:#f47230;border-color:#f47230;color:#fff;transform:scale(1.08)}
+.st[aria-pressed=true] span{color:#fff;font-weight:600}
+.blocs{display:grid;grid-template-columns:2fr 3fr 3fr;gap:8px;font-size:13px;color:#dbe8f6;text-align:center}
+.blocs div{border-top:1px solid #8fb3da;padding-top:4px}
+@media(max-width:700px){.pipe{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:18px}.pipe::before{display:none}.st b{width:56px;height:56px;font-size:24px}.blocs{display:none}}
+.fiche{background:var(--sand);color:var(--ink);border-radius:14px;padding:24px;margin-top:26px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+.fiche h3{font-size:28px;color:var(--sea)}
+.fiche .q{font-style:italic;font-size:19px;margin:8px 0 14px;color:var(--ink)}
+.fiche .ch{font-size:14px;color:var(--soft)}
+.fiche .chiffre{margin-top:14px;padding:12px 14px;border-left:4px solid var(--coral);background:var(--bg);border-radius:4px}
+.fiche .chiffre small{display:block;color:var(--coral);font-weight:600;font-size:13px}
+.fiche h4{margin:0 0 6px;font-size:15px;color:var(--coral)}
+.fiche ul{margin:0 0 14px;padding-left:20px}
+.fiche li{margin:3px 0}
+@media(max-width:760px){.fiche{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+  <div class="w">
+    <div class="by">Amiharbi Gueye · compagnon de lecture</div>
+    <h1>Le modèle AMIHARBI</h1>
+    <p>De la donnée à la décision, en huit étapes. Choisissez une lettre pour ouvrir sa fiche : la question qu'elle pose, ce qu'il faut retenir, la liste de contrôle et le chiffre clé du cas Kër Jën.</p>
+    <div class="pipe" id="pipe" role="group" aria-label="Les huit étapes"></div>
+    <div class="blocs"><div>Données</div><div>Intelligence</div><div>Décision</div></div>
+    <div class="fiche" id="fiche" aria-live="polite"></div>
+  </div>
+</header>
+
+<style>
+.calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.box{background:var(--card);border-radius:14px;padding:22px}
+.box h3{font-size:24px;margin-bottom:4px}
+.box .f{color:var(--soft);font-size:15px;margin:0 0 14px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:10px;align-items:center;margin:8px 0}
+.row label{font-size:15px}
+.row input{width:100%;padding:9px 10px;font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.out{margin-top:16px;padding:14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.big{font:700 34px "Fira Sans Condensed",sans-serif;color:var(--sea)}
+.bar{height:14px;border-radius:7px;background:var(--line);position:relative;margin:10px 0 4px;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--coral);border-radius:7px}
+.note{font-size:14px;color:var(--soft);margin:6px 0 0}
+@media(max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="calculs">
+  <div class="w">
+    <h2>Deux calculs à refaire vous-même</h2>
+    <p class="lead">Les deux recommandations centrales du chapitre 8, avec les hypothèses du livre préremplies. Changez un chiffre : le résultat se met à jour.</p>
+    <div class="calc">
+      <div class="box">
+        <h3>Combien acheter demain ?</h3>
+        <p class="f">Problème du vendeur de journaux : on achète le quantile de la demande égal au ratio critique cₘ / (cₘ + cₛ).</p>
+        <div class="row"><label for="pa">Prix d'achat (FCFA/kg)</label><input id="pa" type="number" value="4200" min="0" step="100"></div>
+        <div class="row"><label for="pv">Prix de vente (FCFA/kg)</label><input id="pv" type="number" value="5200" min="0" step="100"></div>
+        <div class="row"><label for="pp">Part perdue sur un invendu (%)</label><input id="pp" type="number" value="50" min="1" max="100" step="5"></div>
+        <div class="row"><label for="fm">Coût d'un manque (× la marge)</label><input id="fm" type="number" value="1" min="0.5" max="5" step="0.5"></div>
+        <div class="row"><label for="mu">Demande prévue (kg)</label><input id="mu" type="number" value="384" min="1" step="10"></div>
+        <div class="row"><label for="sd">Incertitude, écart-type (kg)</label><input id="sd" type="number" value="120" min="0" step="10"></div>
+        <div class="out" id="o1"></div>
+      </div>
+      <div class="box">
+        <h3>Faut-il visiter ce client ?</h3>
+        <p class="f">Gain attendu d'une action de rétention : G = p × e × V − c. On ne visite que si G est positif.</p>
+        <div class="row"><label for="p">Risque de départ p (%)</label><input id="p" type="number" value="15" min="0" max="100" step="1"></div>
+        <div class="row"><label for="e">Efficacité de la visite e (%)</label><input id="e" type="number" value="30" min="0" max="100" step="5"></div>
+        <div class="row"><label for="ca">CA du client sur 6 mois (FCFA)</label><input id="ca" type="number" value="4000000" min="0" step="100000"></div>
+        <div class="row"><label for="mg">Taux de marge (%)</label><input id="mg" type="number" value="22" min="0" max="100" step="1"></div>
+        <div class="row"><label for="c">Coût de la visite (FCFA)</label><input id="c" type="number" value="25000" min="0" step="1000"></div>
+        <div class="out" id="o2"></div>
+      </div>
+    </div>
+    <p class="note">Valeurs préremplies : thiof et hypothèses du livre ; l'écart-type de 120 kg est un exemple, la demande réelle du thiof variant de 170 kg en écart-type autour de sa moyenne sur deux ans.</p>
+  </div>
+</section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:18px}
+.tools input{flex:1 1 260px;padding:11px 14px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.prog{font-size:14px;color:var(--soft)}
+.chap{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--bg)}
+.chap summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:44px}
+.chap summary::-webkit-details-marker{display:none}
+.num{width:40px;height:40px;border-radius:50%;background:var(--card);display:grid;place-items:center;font:700 18px "Fira Sans Condensed",sans-serif;color:var(--sea)}
+.chap.lu .num{background:var(--sea);color:#fff}
+.chap summary h3{font-size:20px}
+.chap summary small{display:block;color:var(--soft);font-size:14px;font-style:italic;margin-top:2px}
+.part{font-size:13px;color:var(--coral);font-weight:600}
+.corps{padding:0 16px 16px 72px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.corps h4{margin:0 0 6px;font-size:15px;color:var(--coral)}
+.corps ul{margin:0;padding-left:18px}.corps li{margin:3px 0}
+.corps .ex{grid-column:1/-1}
+.corps .ex p{margin:6px 0}
+.corps label{grid-column:1/-1;display:flex;gap:10px;align-items:center;font-size:15px;min-height:44px}
+.corps input[type=checkbox]{width:20px;height:20px;accent-color:var(--sea)}
+@media(max-width:700px){.corps{grid-template-columns:minmax(0,1fr);padding-left:16px}}
+mark{background:#ffe1c8;color:#10202e;border-radius:2px}
+</style>
+<section id="chapitres">
+  <div class="w">
+    <h2>Les treize chapitres</h2>
+    <p class="lead">Pour chaque chapitre : ses objectifs, ce qu'il faut en retenir, son plan et ses exercices. Cochez les chapitres lus pour suivre votre progression.</p>
+    <div class="tools"><input id="q" type="search" placeholder="Rechercher un mot : élasticité, ratio critique, Pareto…" aria-label="Rechercher dans les chapitres et le glossaire"><span class="prog" id="prog"></span></div>
+    <div id="liste"></div>
+  </div>
+</section>
+
+<style>
+.glos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.glos div{padding:10px 0;border-bottom:1px solid var(--line)}
+.glos dt{font-weight:600;color:var(--sea)}
+.glos dd{margin:2px 0 0;font-size:15.5px}
+@media(max-width:700px){.glos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="glossaire">
+  <div class="w">
+    <h2>Glossaire</h2>
+    <p class="lead">Les notions du livre en une phrase. La recherche des chapitres filtre aussi cette liste.</p>
+    <dl class="glos" id="glos"></dl>
+  </div>
+</section>
+
+<style>
+.quiz{max-width:780px}
+.qq{background:var(--card);border-radius:12px;padding:18px;margin:12px 0}
+.qq p{margin:0 0 10px;font-weight:500}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;padding:10px 14px;border-radius:9px;border:1px solid var(--line);background:var(--bg);cursor:pointer;min-height:44px}
+.opts button.ok{border-color:#2e8b57;background:light-dark(#e3f3ea,#173826)}
+.opts button.ko{border-color:#c0392b;background:light-dark(#fbe6e3,#3b1a17)}
+.expl{font-size:15px;color:var(--soft);margin-top:8px}
+.score{font:700 22px "Fira Sans Condensed",sans-serif;color:var(--sea)}
+#reset{margin-top:10px;padding:10px 16px;border-radius:9px;border:1px solid var(--sea);background:none;color:var(--sea);cursor:pointer;min-height:44px}
+</style>
+<section id="quiz">
+  <div class="w quiz">
+    <h2>Vérifiez vos acquis</h2>
+    <p class="lead">Dix questions sur les idées clés du livre. La réponse et son explication s'affichent dès que vous choisissez.</p>
+    <div class="score" id="score"></div>
+    <div id="qz"></div>
+    <button id="reset" type="button">Recommencer le quiz</button>
+  </div>
+</section>
+
+<style>
+footer{background:#0b2545;color:#dbe8f6;padding:28px 0;font-size:15px}
+footer b{color:#fff}
+</style>
+<footer><div class="w"><b>Le modèle AMIHARBI — De la donnée à la décision.</b> Amiharbi Gueye, 2026. Compagnon du livre : l'entreprise Kër Jën SA et ses données sont fictives.</div></footer>
+
+<script id="data" type="application/json">{"chap": [{"n": 1, "titre": "Pourquoi un modèle de la donnée à la décision", "question": "", "objectifs": ["Comprendre pourquoi l'abondance de données ne suffit pas à mieux décider.", "Mesurer, sur un exemple, ce que coûte une mauvaise décision répétée.", "Saisir l'idée centrale du modèle : la performance naît de la combinaison des données, de l'intelligence analytique et de la décision.", "Reconnaître les échecs typiques des projets de données.", "Faire connaissance avec Kër Jën SA, l'entreprise étudiée dans ce livre."], "retenir": ["L'abondance de données ne garantit pas de meilleures décisions : la chaîne qui va de la donnée à la valeur se brise souvent à un maillon.", "Les petites décisions répétées (achats, prix, relances) concentrent une grande part de la valeur en jeu.", "Performance = Données × Intelligence × Décision : la forme multiplicative impose d'investir d'abord dans le facteur le plus faible.", "Le modèle AMIHARBI sert de grille de vérification pour chaque projet."], "sections": ["Le paradoxe de la donnée", "Ce que coûte une décision répétée", "Performance = Données × Intelligence × Décision", "Les échecs typiques", "Kër Jën SA"], "exercices": [{"t": "1.1 — Les autres espèces", "x": "Calculez la moyenne et l'écart-type de la demande quotidienne de chacune des douze espèces. Quelle espèce a la demande la plus irrégulière en valeur relative (coefficient de variation) ?"}, {"t": "1.2 — Coût asymétrique", "x": "Pour la sardinelle, le coût d'un kilogramme invendu (proche du prix d'achat, car elle ne se conserve qu'un jour) est bien plus élevé, relativement à la marge, que pour le thiof. Recalculez le coût des trois règles d'achat pour la sardinelle. Laquelle est la moins mauvaise ?"}, {"t": "1.3 — Le maillon faible", "x": "Pour une organisation notée 0,5 en données, 0,8 en intelligence et 0,4 en décision, calculez le gain d'une amélioration de 0,1 de chaque facteur dans le modèle multiplicatif. Dans quel ordre faut-il investir ?"}, {"t": "1.4 — Diagnostic", "x": "Pour une organisation que vous connaissez, identifiez une décision répétée importante et indiquez, pour chacune des cinq pathologies du tableau, si elle est présente."}, {"t": "1.5 — Projet", "x": "Rédigez la fiche d'une décision répétée de votre choix : qui décide, à quelle fréquence, sur quelles informations, ce que coûte une erreur dans chaque sens, et comment on pourrait mesurer la qualité des décisions prises."}]}, {"n": 2, "titre": "Le modèle AMIHARBI", "question": "", "objectifs": ["Connaître les huit étapes du modèle, leur question clé et leur livrable.", "Comprendre comment elles s'organisent en trois blocs : données, intelligence, décision.", "Formuler le modèle mathématique de la performance, P = f(D, A, H).", "Connaître les principes de conduite d'un projet AMIHARBI.", "Installer et explorer le jeu de données de Kër Jën."], "retenir": ["Le modèle compte huit étapes : Acquisition, Modélisation, Intelligence analytique, Hybridation humain-IA, Analyse prédictive, Recommandation, Business decision, Impact économique.", "Elles forment trois blocs, Données, Intelligence, Décision, et un cycle : l'impact mesuré oriente les données à collecter.", "La performance est modélisée par P = f(D, A, H), sous forme linéaire ou multiplicative.", "On part de la décision à améliorer, on reste simple, on met l'humain dans la boucle, on mesure dès le départ et on itère."], "sections": ["Les huit étapes", "Le pipeline et ses trois blocs", "Le modèle mathématique de la performance", "Les principes de conduite", "Le jeu de données de Kër Jën"], "exercices": [{"t": "2.1 — Les livrables", "x": "Pour chacune des huit étapes, citez un livrable concret que Kër Jën pourrait produire pour la décision d'achat quotidien."}, {"t": "2.2 — Remonter la chaîne", "x": "Pour la décision « relancer ou non un client professionnel qui n'a pas commandé depuis deux semaines », remontez la chaîne depuis l'étape B : quelle recommandation, quelle prévision, quelle analyse, quelles données faudrait-il ?"}, {"t": "2.3 — Explorer le simulateur", "x": "Modifiez la graine de ventes() et comparez le chiffre d'affaires total obtenu. De combien varie-t-il ? Que cela dit-il de la précision avec laquelle on peut juger une année de résultats ?"}, {"t": "2.4 — Clients perdus", "x": "À partir de clients(), calculez la proportion de clients de chaque segment partis avant la fin de 2025. Pourquoi ce paramètre est-il « caché » pour l'entreprise réelle ?"}, {"t": "2.5 — Projet", "x": "Remplissez la matrice AMIHARBI de l'annexe A pour une décision de votre propre organisation, en partant de l'étape B."}]}, {"n": 3, "titre": "A — Acquisition", "question": "De quelles données disposons-nous pour éclairer la décision, et pouvons-nous leur faire confiance ?", "objectifs": ["Inventorier les sources de données utiles à une décision.", "Évaluer la qualité des données selon six dimensions.", "Profiler un export brut et en repérer les défauts.", "Construire une procédure de nettoyage traçable et vérifiable.", "Calculer un score de qualité des données, le facteur D du modèle.", "Mettre en place des contrôles automatiques à chaque chargement."], "retenir": ["L'acquisition commence par un inventaire des sources orienté vers la décision.", "La qualité se mesure selon six dimensions : complétude, validité, cohérence, unicité, exactitude, fraîcheur.", "Le profilage systématique révèle les défauts ; le nettoyage se programme, se journalise et se vérifie.", "Le score D synthétise la qualité ; des contrôles automatiques la protègent à chaque chargement."], "sections": ["La question de l'étape", "Inventorier les sources", "Les six dimensions de la qualité", "Profiler l'export brut", "Nettoyer de façon traçable", "Le score de qualité des données", "Automatiser les contrôles", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "3.1 — Profil complet", "x": "Écrivez une fonction profil(df) qui renvoie, pour chaque colonne, son type, le nombre de valeurs manquantes, le nombre de valeurs distinctes, le minimum et le maximum."}, {"t": "3.2 — Imputation", "x": "Comparez trois méthodes d'imputation des prix manquants (médiane du produit sur toute la période, médiane du produit le même mois, médiane du produit le même jour) en mesurant leur erreur par rapport aux prix vrais de ventes()."}, {"t": "3.3 — Seuil des grammes", "x": "Faites varier le facteur 50 de la règle de détection des grammes (de 5 à 500). Combien de vraies erreurs sont détectées, et combien de quantités correctes sont faussement corrigées ?"}, {"t": "3.4 — Fraîcheur", "x": "Le cahier des achats est saisi avec trois jours de retard en moyenne. Proposez un indicateur de fraîcheur et une cible."}, {"t": "3.5 — Projet", "x": "Pour une source de données de votre organisation, réalisez le profilage, écrivez la fonction de nettoyage et calculez le score de qualité avant et après."}]}, {"n": 4, "titre": "M — Modélisation des données", "question": "Comment organiser les données pour qu'elles répondent facilement et sans erreur aux questions de la décision ?", "objectifs": ["Passer d'un export brut à un modèle de données : entités, clés, grain.", "Construire un schéma en étoile avec une table de faits et des dimensions.", "Réaliser des jointures sûres, contrôlées par pandas.", "Construire des tables analytiques au bon grain pour chaque décision.", "Créer des variables explicatives (feature engineering) sans fuite d'information du futur."], "retenir": ["La modélisation des données organise les faits et leurs dimensions en schéma en étoile ; chaque table a un grain explicite.", "Les jointures se contrôlent (validate, nombre de lignes, valeurs manquantes).", "Chaque décision dispose d'une table analytique à son grain ; les jours ou périodes sans événement y figurent.", "Les variables explicatives se calculent à une date de référence, avec les seules informations disponibles à cette date."], "sections": ["La question de l'étape", "Le schéma en étoile", "Des jointures sûres", "Des tables analytiques au bon grain", "Les variables explicatives", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "4.1 — Le grain", "x": "Énoncez le grain de chacune des tables ventes(), clients(), PRODUITS et demande_journaliere(). Quelle table faudrait-il pour analyser les tournées de livraison ?"}, {"t": "4.2 — La marge", "x": "À partir de la table lignes, calculez la marge brute par segment et par famille de produits. Quel couple segment–famille est le plus rentable au kilogramme ?"}, {"t": "4.3 — Une nouvelle dimension", "x": "Ajoutez au calendrier une variable « jour de paie » (fin de mois) et vérifiez si la demande des particuliers y est plus forte."}, {"t": "4.4 — Sensibilité à l'horizon", "x": "Construisez table_clients avec des horizons de 30, 60, 90 et 180 jours. Comment évolue le taux d'attrition observé ? Quel horizon choisiriez-vous pour une décision de relance ?"}, {"t": "4.5 — Projet", "x": "Dessinez le schéma en étoile d'un processus de votre organisation et écrivez la fonction qui construit sa table analytique principale, avec des assert de contrôle."}]}, {"n": 5, "titre": "I — Intelligence analytique", "question": "Que nous disent les données sur l'activité, les clients et les mécanismes qui la gouvernent ?", "objectifs": ["Construire un diagnostic descriptif de l'activité : niveaux, tendances, saisonnalités.", "Identifier les clients et les produits qui comptent par l'analyse de Pareto.", "Segmenter les clients selon leur comportement réel.", "Mettre au jour une relation cachée : la sensibilité de la demande au prix.", "Choisir un petit nombre d'indicateurs clés qui éclairent la décision."], "retenir": ["L'intelligence analytique décrit, explique et distingue ; elle précède la prévision.", "L'analyse de Pareto oriente l'effort vers ce qui compte ; la segmentation comportementale révèle des groupes que les catégories déclarées masquent.", "Une régression bien contrôlée peut chiffrer une relation cachée, comme la sensibilité de la demande au prix, avec son intervalle de confiance.", "Un petit nombre d'indicateurs clés, précisément définis, relie l'analyse aux décisions."], "sections": ["La question de l'étape", "Le diagnostic descriptif", "Ce qui compte : l'analyse de Pareto", "Segmenter les clients par leur comportement", "Mettre au jour une relation cachée : le prix et la demande", "Les indicateurs clés", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "5.1 — Pareto des produits", "x": "Réalisez l'analyse de Pareto sur la marge brute par produit. Les produits de classe A en chiffre d'affaires sont-ils aussi ceux de classe A en marge ?"}, {"t": "5.2 — Stabilité de la segmentation", "x": "Relancez les k-moyennes avec dix graines différentes et mesurez la proportion de clients qui changent de groupe (à une renumérotation près). Recommencez sur l'année 2024 seule."}, {"t": "5.3 — Élasticité par segment", "x": "Estimez l'élasticité des commandes au prix séparément pour chaque segment. Quel segment est le plus sensible au prix ?"}, {"t": "5.4 — Un indicateur de fidélité", "x": "Définissez un indicateur mensuel de « clients perdus » (actifs le mois précédent, inactifs depuis 60 jours) et tracez-le sur deux ans."}, {"t": "5.5 — Projet", "x": "Pour votre organisation, choisissez six indicateurs clés reliés à une décision, avec leur définition, leur mode de calcul, leur fréquence et leur responsable."}]}, {"n": 6, "titre": "H — Hybridation humain-IA", "question": "Comment combiner la puissance de calcul des algorithmes et la connaissance des personnes qui font le métier ?", "objectifs": ["Comprendre ce que l'algorithme et l'expert apportent chacun à une prévision ou à une décision.", "Mesurer et comparer la qualité de prévisions humaines et algorithmiques.", "Combiner les deux de façon optimale, et corriger les biais de l'expert.", "Concevoir des règles de collaboration : quand l'humain intervient, comment ses ajustements sont tracés et évalués.", "Choisir le bon niveau d'automatisation selon l'enjeu de la décision."], "retenir": ["L'algorithme apporte régularité et absence de biais ; l'expert apporte l'information que les données ignorent, avec ses biais.", "On compare les prévisions par des indicateurs (WAPE, biais, RMSE) sur une période de test ; on les combine et l'on corrige les biais de l'expert.", "Une règle ciblée (l'expert intervient sur les situations signalées) est souvent presque aussi précise que la combinaison optimale, et beaucoup plus simple à appliquer.", "On choisit un niveau d'automatisation par décision et l'on trace chaque ajustement humain."], "sections": ["La question de l'étape", "Une prévision algorithmique et une prévision experte", "Mesurer la qualité d'une prévision", "Combiner les prévisions", "Une règle de collaboration ciblée", "Organiser l'hybridation", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "6.1 — Biais d'ancrage", "x": "Faites varier le poids de l'ancrage de l'expert sur la semaine précédente (de 0 à 0,6) et mesurez l'effet sur sa WAPE. Quel est le coût de l'ancrage ?"}, {"t": "6.2 — Information de l'expert", "x": "Supposez que l'expert connaît aussi les réservations des hôtels, qui expliquent 30 % des variations journalières non captées par l'algorithme. Simulez cette information et mesurez la valeur ajoutée de l'expert."}, {"t": "6.3 — Poids glissants", "x": "Réestimez les poids de la combinaison chaque mois sur les 90 jours précédents. La combinaison s'améliore-t-elle ? Est-elle plus instable ?"}, {"t": "6.4 — Autres espèces", "x": "Appliquez la comparaison algorithme–expert à la sardinelle. Les conclusions changent-elles ?"}, {"t": "6.5 — Projet", "x": "Pour une décision de votre organisation, rédigez la règle de collaboration humain–algorithme : niveau d'automatisation, situations d'intervention, format du journal des ajustements, fréquence de son évaluation."}]}, {"n": 7, "titre": "A — Analyse prédictive", "question": "Que va-t-il se passer, et avec quelle incertitude ?", "objectifs": ["Formuler un problème de prévision : cible, horizon, variables disponibles.", "Construire une prévision de la demande quotidienne par produit et la comparer à une référence simple.", "Valider un modèle de façon honnête, sur une période future qu'il n'a pas vue.", "Prévoir l'incertitude, pas seulement la valeur centrale (régression quantile).", "Prédire le départ des clients et évaluer un modèle de classement : AUC, calibration, gain de ciblage."], "retenir": ["Une prévision se définit par sa cible, son horizon et les variables disponibles au moment de décider ; elle se juge par rapport à une référence simple, sur une période future.", "Le calendrier et l'historique récent expliquent une bonne part de la demande ; la régression quantile fournit l'incertitude nécessaire aux décisions.", "Un modèle de départ se juge par son AUC, sa calibration et surtout son gain de ciblage.", "À performance égale, le modèle le plus simple l'emporte."], "sections": ["La question de l'étape", "Prévoir la demande", "Prédire le départ des clients", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "7.1 — Variables supplémentaires", "x": "Ajoutez au modèle de demande l'indice de prix du jour (chapitre 5), en supposant qu'il est connu la veille. L'erreur diminue-t-elle ? Est-il réaliste de connaître le prix la veille ?"}, {"t": "7.2 — Validation glissante", "x": "Au lieu d'une seule coupure, entraînez le modèle de demande chaque mois sur toutes les données antérieures et prévoyez le mois suivant. Tracez la WAPE mois par mois."}, {"t": "7.3 — Couverture des quantiles", "x": "Calculez la couverture de l'intervalle 10–90 % séparément pour chaque produit. Où est-elle trop faible ? Pourquoi ?"}, {"t": "7.4 — Pondération par la valeur", "x": "Ré-entraînez le modèle de départ en pondérant chaque situation par le chiffre d'affaires du client. Le gain de ciblage, mesuré en chiffre d'affaires sauvé, s'améliore-t-il ?"}, {"t": "7.5 — Projet", "x": "Pour une décision de votre organisation, définissez précisément la prévision nécessaire (cible, horizon, variables disponibles, référence simple, critère d'évaluation) avant d'écrire la moindre ligne de code."}]}, {"n": 8, "titre": "R — Recommandation", "question": "Que faut-il faire, concrètement, et pourquoi ?", "objectifs": ["Distinguer une prévision d'une recommandation : passer de « ce qui va se passer » à « ce qu'il faut faire ».", "Traduire une décision d'achat en problème du vendeur de journaux et calculer la quantité optimale à partir des coûts d'erreur.", "Chiffrer en francs CFA la valeur d'une règle de décision et la comparer aux pratiques existantes.", "Cibler une action de rétention selon sa valeur attendue, et non selon le seul risque.", "Présenter une recommandation de façon utilisable : quantité, fourchette, motif, garde-fous."], "retenir": ["Une recommandation combine une prévision avec son incertitude, des coûts et des contraintes.", "Pour un achat sous incertitude, la quantité optimale est le quantile de la demande égal au ratio critique cₘ / (cₘ + cₛ).", "À Kër Jën, la recommandation d'achat réduit le coût des erreurs d'environ 64 millions de FCFA par semestre ; la plus grande part vient de la prévision.", "Une action de rétention se cible selon son gain attendu p × e × V − c, pas selon le seul risque.", "Le modèle chiffre les arbitrages ; le niveau de service et les paramètres économiques restent des choix de direction."], "sections": ["La question de l'étape", "Combien acheter demain ?", "Qui retenir ?", "Une recommandation se présente", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "8.1 — Conservation", "x": "Notre calcul suppose que tout invendu est bradé à moitié prix. En réalité, le poulpe et la seiche se conservent quatre jours. Modifiez le coût de surplus selon la durée de conservation (par exemple 30 % du prix d'achat pour quatre jours, 70 % pour un jour). Comment les commandes optimales changent-elles ?"}, {"t": "8.2 — Capacité", "x": "La chambre froide de Kër Jën contient au plus 4,5 tonnes. Ajoutez cette contrainte : les jours où la somme des commandes optimales la dépasse, réduisez-les en priorité sur les espèces au ratio critique le plus faible. Combien de jours sont concernés ?"}, {"t": "8.3 — Efficacité incertaine", "x": "Refaites le ciblage de rétention avec une efficacité de 10 %, puis de 50 %. Combien de clients sont contactés ? À partir de quelle efficacité le contact de tous les clients devient-il rentable ?"}, {"t": "8.4 — Message aux particuliers", "x": "Un message téléphonique coûte 500 FCFA et évite 5 % des départs. Faut-il l'envoyer aux particuliers ? À tous les clients ?"}, {"t": "8.5 — Projet", "x": "Pour une décision de votre organisation, écrivez la fonction de coût des erreurs et calculez le ratio critique. Qui, dans l'organisation, doit valider chacun des paramètres ?"}]}, {"n": 9, "titre": "B — Business decision", "question": "Faut-il agir, comment, et qui en répond ?", "objectifs": ["Distinguer la recommandation, produite par l'analyse, de la décision, prise par une personne responsable.", "Mesurer l'incertitude d'un gain estimé par rééchantillonnage (bootstrap).", "Évaluer une décision d'investissement par simulation de Monte-Carlo : gain attendu, probabilité de perte, scénarios défavorables.", "Concevoir une expérience pour mesurer l'effet d'une action : tirage au sort, puissance statistique, plan par alternance.", "Organiser la gouvernance de la décision : qui décide, sur quels critères, avec quelle trace."], "retenir": ["La décision transforme une recommandation en engagement ; elle intègre des coûts et des risques que l'analyse ignore, et elle a un responsable.", "Le bootstrap mesure l'incertitude d'un gain estimé ; la simulation de Monte-Carlo propage les incertitudes de la mise en œuvre.", "L'analyse en tornade montre quelles hypothèses comptent : à Kër Jën, l'adhésion de l'acheteur pèse plus que le coût de l'outil.", "Une expérience contrôlée se dimensionne avant d'être lancée ; quand les individus sont trop peu nombreux, on tire au sort des périodes.", "Rôles, journal et règles d'arrêt rendent la décision traçable et révisable."], "sections": ["La question de l'étape", "Quelle confiance dans le gain estimé ?", "Simuler la décision", "Mesurer avant de généraliser", "Gouverner la décision", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "9.1 — Bootstrap journalier", "x": "Refaites le bootstrap en tirant des jours plutôt que des semaines. L'intervalle est-il plus étroit ? Pourquoi est-ce trompeur ?"}, {"t": "9.2 — Tornade graphique", "x": "Représentez l'analyse de sensibilité sous forme de diagramme en barres horizontales, triées par amplitude."}, {"t": "9.3 — Deux ans", "x": "Prolongez la simulation de Monte-Carlo sur deux ans, avec une dégradation qui s'aggrave de 10 % la deuxième année faute de réentraînement. Quelle est la probabilité de perte cumulée ?"}, {"t": "9.4 — Indicateur rapide", "x": "Si la reprise des commandes dans le mois concerne 40 % des clients ciblés sans visite, combien de clients par groupe faut-il pour détecter une hausse de 10 points ?"}, {"t": "9.5 — Projet", "x": "Rédigez la note de décision d'un projet de votre organisation : options, hypothèses, simulation simple, décideur, règle d'arrêt."}]}, {"n": 10, "titre": "I — Impact économique", "question": "Qu'est-ce que cela a vraiment changé, et combien cela a-t-il rapporté ?", "objectifs": ["Définir l'impact d'une décision comme un écart à un contrefactuel : ce qui se serait passé sans elle.", "Reconnaître les biais de la comparaison avant/après.", "Utiliser un groupe témoin et la méthode des doubles différences, et vérifier l'hypothèse de tendances parallèles.", "Reconstituer un contrefactuel par simulation de l'ancienne règle, et en connaître les limites.", "Calculer un retour sur investissement et présenter l'impact, financier et non financier, dans un tableau de bord."], "retenir": ["L'impact est l'écart entre la situation observée et un contrefactuel jamais observé ; toute mesure repose sur une hypothèse sur ce contrefactuel.", "L'avant/après suppose un monde immobile ; les doubles différences supposent des tendances parallèles, à vérifier sur la période antérieure.", "À Kër Jën, ces deux méthodes doublent l'impact réel, que le contrefactuel simulé estime à 2 points de taux de perte.", "Un outil à coût fixe n'est rentable qu'à une échelle suffisante ; son rendement dépend de son taux d'application.", "L'impact se suit dans la durée, dans un arbre d'indicateurs qui va de l'usage à la finance."], "sections": ["La question de l'étape", "Le déploiement à Kër Jën", "Trois manières d'estimer l'impact", "Le retour sur investissement", "Le tableau de bord d'impact", "Livrables de l'étape", "Pièges"], "exercices": [{"t": "10.1 — Un meilleur témoin", "x": "Les crustacés et les céphalopodes, plus proches des espèces nobles par leur clientèle, feraient-ils un meilleur groupe témoin que l'ensemble des autres espèces ? Vérifiez les tendances avant traitement et recalculez les doubles différences."}, {"t": "10.2 — Doubles différences par régression", "x": "Estimez l'impact par une régression du taux de perte journalier sur les indicatrices traite, apres et leur interaction, avec des effets fixes par espèce. Comparez l'intervalle de confiance de l'interaction au contrefactuel simulé."}, {"t": "10.3 — Demande censurée", "x": "Dans les données, remplacez, les jours de rupture, la demande par la quantité commandée — c'est-à-dire par \\min(\\text{demande}, \\text{commande}) —, comme le verrait une entreprise réelle. Recalculez le contrefactuel simulé. Dans quel sens est-il biaisé ?"}, {"t": "10.4 — ROI sur deux ans", "x": "Calculez le ROI cumulé sur deux ans, avec un taux d'application de 80 % et un gain qui s'érode de 15 % la deuxième année. À partir de quel mois l'investissement est-il remboursé ?"}, {"t": "10.5 — Projet", "x": "Pour une décision passée de votre organisation, écrivez le contrefactuel qu'il aurait fallu estimer. Quelle méthode était possible ? Quelle donnée manquait ?"}]}, {"n": 11, "titre": "Estimer la performance : P = f(D, A, H)", "question": "", "objectifs": ["Estimer sur des données les deux formes du modèle de performance : linéaire et multiplicative.", "Interpréter des élasticités et tester l'hypothèse de rendements constants.", "Comparer deux modèles par validation croisée et diagnostiquer la colinéarité entre facteurs.", "Utiliser le modèle estimé pour décider où investir : quel facteur améliorer, et dans quel point de vente.", "Reconnaître les limites causales d'une estimation transversale."], "retenir": ["Sur le réseau de 40 points de vente, la forme multiplicative du modèle prévoit mieux que la forme linéaire et respecte la logique du maillon faible.", "Les élasticités estimées (environ 0,3 pour D, 0,5 pour A, 0,3 pour H) sont toutes significatives ; leur somme, proche de 1, suggère des rendements légèrement croissants.", "Le gain d'une amélioration est d'autant plus fort que le facteur est faible : la priorité d'investissement diffère d'une unité à l'autre.", "Une estimation transversale décrit des associations ; elle oriente, mais ne prouve pas."], "sections": ["Pourquoi estimer le modèle", "Les données du réseau", "La forme linéaire", "La forme multiplicative", "Quel modèle choisir ?", "Décider où investir", "Livrables", "Pièges"], "exercices": [{"t": "11.1 — Interactions", "x": "Ajoutez au modèle linéaire les interactions D × A, D × H et A × H. Améliorent-elles la prévision en validation croisée ? Que dit leur signe ?"}, {"t": "11.2 — Rendements contraints", "x": "Estimez le modèle multiplicatif en imposant une somme des élasticités égale à 1 (régressez \\ln(P/H) sur \\ln(D/H) et \\ln(A/H)). Comparez l'erreur de validation croisée."}, {"t": "11.3 — Budget", "x": "Améliorer un facteur de 0,1 coûte 5 millions de FCFA pour D, 8 millions pour A et 3 millions pour H. Avec un budget de 100 millions pour le réseau, quelles améliorations choisir pour maximiser la somme des gains de marge ? Formulez le problème et résolvez-le par une règle gloutonne."}, {"t": "11.4 — Bootstrap des élasticités", "x": "Estimez par bootstrap (en tirant des points de vente avec remise) l'intervalle de confiance de chaque élasticité et de leur somme. Comparez aux intervalles de statsmodels."}, {"t": "11.5 — Projet", "x": "Pour votre organisation, quelles unités pourriez-vous comparer (agences, magasins, équipes) ? Quelle mesure de performance utiliseriez-vous ? Quels biais menaceraient la comparaison ?"}]}, {"n": 12, "titre": "Maturité, gouvernance et feuille de route", "question": "", "objectifs": ["Évaluer la maturité d'une organisation sur les huit étapes du modèle à l'aide d'une grille à cinq niveaux.", "Convertir cette évaluation en scores D, A, H.", "Choisir les prochains cas d'usage selon leur valeur et leur faisabilité, et les ordonner en feuille de route.", "Mettre en place la gouvernance des données et des modèles : rôles, registre, surveillance de la dérive.", "Intégrer les exigences éthiques et légales dès la conception."], "retenir": ["La grille à cinq niveaux situe l'organisation sur chaque étape ; ses notes se convertissent en scores D, A, H.", "La feuille de route ordonne les cas d'usage selon leur valeur, leur faisabilité et leurs dépendances ; chaque cas est un tour complet du cycle.", "Les rôles, le registre et la surveillance de la dérive font durer les modèles.", "Finalité, minimisation, équité et transparence se conçoivent dès le départ."], "sections": ["Évaluer la maturité", "Construire la feuille de route", "Gouverner les données et les modèles", "Éthique et conformité", "Livrables", "Pièges"], "exercices": [{"t": "12.1 — Auto-évaluation", "x": "Évaluez votre organisation avec la grille à cinq niveaux. Pour chaque note, notez la preuve. Calculez vos scores D, A, H."}, {"t": "12.2 — Pondérations", "x": "Le score de chaque facteur est ici une moyenne simple. Proposez des pondérations différentes et justifiez-les. Les scores de Kër Jën changent-ils beaucoup ?"}, {"t": "12.3 — Dérive saisonnière", "x": "Recalculez le PSI de la demande de thiof en comparant chaque trimestre de 2025 au même trimestre de 2024. Puis calculez le PSI de la récence des clients (chapitre 4) entre les situations de 2024 et celles de 2025. Le modèle de départ doit-il être réentraîné ?"}, {"t": "12.4 — Équité", "x": "Calculez le taux de clients contactés par zone géographique dans le ciblage du chapitre 8. Les écarts s'expliquent-ils par le segment des clients ?"}, {"t": "12.5 — Feuille de route", "x": "Construisez la matrice valeur–faisabilité de votre organisation avec au moins six cas d'usage, et ordonnez-les en trois horizons."}]}, {"n": 13, "titre": "Le cas Kër Jën de bout en bout", "question": "", "objectifs": ["Relire le projet Kër Jën comme un seul cycle AMIHARBI, de la donnée à l'impact.", "Assembler les briques des chapitres précédents en un système qui tourne chaque soir.", "Remplir la matrice AMIHARBI d'un projet réel.", "Retenir les leçons transposables à d'autres organisations."], "retenir": [], "sections": ["Le projet en une page", "Le système en production", "Le déroulement du projet", "Le bilan", "Dix leçons", "Au-delà de Kër Jën"], "exercices": [{"t": "13.1 — Votre matrice", "x": "Remplissez la matrice AMIHARBI (annexe A) pour une décision répétée de votre organisation, en partant des étapes B et I."}, {"t": "13.2 — Le système complet", "x": "Exécutez chaque soir de décembre 2025 le traitement du soir de Kër Jën. Calculez le coût réel des commandes recommandées, et comparez-le à la référence."}, {"t": "13.3 — Un autre secteur", "x": "Choisissez l'un des secteurs de la dernière section. Décrivez la décision répétée, les données, la référence simple, la fonction de coût, et la méthode de mesure de l'impact."}, {"t": "13.4 — Présentation", "x": "Préparez une présentation de dix minutes du projet Kër Jën pour un conseil d'administration, en n'utilisant que trois graphiques. Lesquels choisissez-vous ?"}]}], "glos": [{"t": "AUC (aire sous la courbe ROC)", "d": "Probabilité qu'un individu positif tiré au hasard reçoive un score plus élevé qu'un individu négatif. Vaut 0,5 pour un classement au hasard, 1 pour un classement parfait."}, {"t": "Biais de prévision", "d": "Écart moyen entre prévision et réalité, rapporté à la réalité ; un biais positif signale une surestimation systématique."}, {"t": "Bootstrap", "d": "Méthode qui estime la variabilité d'une statistique en la recalculant sur des échantillons tirés avec remise dans les données."}, {"t": "Calibration", "d": "Accord entre les probabilités prévues et les fréquences observées."}, {"t": "Colinéarité", "d": "Forte corrélation entre variables explicatives, qui rend leurs effets séparés imprécis."}, {"t": "Contrefactuel", "d": "Situation qui aurait été observée sans la décision ; l'impact est l'écart à cette situation."}, {"t": "Couverture", "d": "Part des observations qui tombent dans un intervalle de prévision."}, {"t": "Demande censurée", "d": "Demande non observée parce que le stock était épuisé : on n'observe que les ventes."}, {"t": "Dérive", "d": "Changement de la distribution des données par rapport à la période d'apprentissage d'un modèle."}, {"t": "Doubles différences", "d": "Estimateur d'impact qui retranche l'évolution d'un groupe témoin de celle du groupe traité ; il suppose des tendances parallèles."}, {"t": "Élasticité", "d": "Variation en pourcentage d'une grandeur provoquée par une hausse de 1 % d'une autre."}, {"t": "Expérience contrôlée", "d": "Comparaison d'un groupe traité et d'un groupe témoin formés par tirage au sort."}, {"t": "Fuite d'information", "d": "Utilisation, pour construire une variable, d'informations qui ne seraient pas disponibles au moment de la décision."}, {"t": "Grain", "d": "Ce que représente une ligne d'une table (une vente, un client un jour donné, un produit un jour donné)."}, {"t": "Gradient boosting", "d": "Méthode d'apprentissage qui additionne des arbres de décision, chacun corrigeant les erreurs des précédents."}, {"t": "Monte-Carlo (simulation de)", "d": "Méthode qui tire de nombreux scénarios selon les distributions des grandeurs incertaines pour obtenir la distribution d'un résultat."}, {"t": "Niveau de maturité", "d": "Degré d'organisation d'une étape, de 1 (initial) à 5 (optimisé)."}, {"t": "Pareto (analyse de)", "d": "Étude de la concentration : quelle part des clients ou des produits fait quelle part du résultat."}, {"t": "Plan par alternance", "d": "Expérience où l'on tire au sort des périodes, et non des individus, pour appliquer une règle ou une autre."}, {"t": "Puissance statistique", "d": "Probabilité qu'une expérience détecte un effet s'il existe."}, {"t": "PSI (indice de stabilité de population)", "d": "Mesure de l'écart entre deux distributions d'une même variable."}, {"t": "Quantile", "d": "Valeur en dessous de laquelle se trouve une proportion donnée des observations ; la médiane est le quantile 50 %."}, {"t": "Ratio critique", "d": "Dans le problème du vendeur de journaux, rapport cₘ/(cₘ + cₛ) qui donne le quantile optimal de la demande."}, {"t": "Récence", "d": "Nombre de jours depuis la dernière commande d'un client."}, {"t": "Référence simple", "d": "Prévision ou règle élémentaire, sans modèle, à laquelle tout modèle doit être comparé."}, {"t": "Régression logistique", "d": "Modèle qui prédit une probabilité à partir d'une combinaison linéaire de variables, transformée par la fonction logistique."}, {"t": "Régression quantile", "d": "Modèle qui prévoit un quantile de la cible plutôt que sa moyenne."}, {"t": "Rendements d'échelle", "d": "Effet d'une amélioration simultanée de tous les facteurs ; constants si la somme des élasticités vaut 1."}, {"t": "ROI (retour sur investissement)", "d": "Gain net rapporté au coût."}, {"t": "Schéma en étoile", "d": "Organisation des données autour d'une table de faits reliée à des tables de dimensions."}, {"t": "Taux de perte", "d": "Coût des erreurs d'achat rapporté au chiffre d'affaires."}, {"t": "Validation temporelle", "d": "Évaluation d'un modèle sur une période postérieure à celle de son apprentissage."}, {"t": "Vendeur de journaux (problème du)", "d": "Choix d'une quantité avant de connaître une demande incertaine, avec des coûts de surplus et de manque."}, {"t": "VIF (facteur d'inflation de la variance)", "d": "Mesure de l'augmentation de la variance d'un coefficient due à la colinéarité."}, {"t": "WAPE", "d": "Erreur absolue totale rapportée à la demande totale : une mesure de l'erreur de prévision qui pèse chaque jour selon son volume."}], "checks": {"A — Acquisition": ["L'inventaire des sources est écrit, avec leur propriétaire.", "Le profil de chaque table est calculé : volumes, valeurs manquantes, extrêmes, modalités.", "Les règles de nettoyage sont écrites, automatisées et journalisées.", "Un score de qualité est calculé à chaque chargement.", "Des règles de contrôle bloquent les données aberrantes.", "Les données brutes sont conservées, intactes."], "M — Modélisation": ["Le grain de chaque table est défini et vérifié.", "Les jointures sont contrôlées (validate= dans pandas).", "Un calendrier de référence existe.", "Les tables d'analyse sont construites par du code, pas à la main.", "Chaque variable est calculée avec les seules informations disponibles à la date de référence."], "I — Intelligence analytique": ["Les indicateurs sont définis par écrit (formule, source, fréquence).", "Les évolutions sont comparées à une référence (année précédente, moyenne).", "Les concentrations (Pareto) et les segments sont connus.", "Les relations apparentes sont présentées avec leurs limites (biais, causalité)."], "H — Hybridation humain–IA": ["Les experts ont été interrogés sur leurs règles et leurs signaux.", "Leur performance a été mesurée sur des données passées.", "La règle de combinaison entre jugement et modèle est écrite.", "Les ajustements manuels sont tracés et évalués."], "A — Analyse prédictive": ["La cible, l'horizon et les variables sont définis.", "Le modèle est comparé à une référence simple.", "La validation est temporelle.", "L'incertitude est estimée et sa couverture vérifiée.", "Le modèle le plus simple à performance égale est retenu."], "R — Recommandation": ["La fonction de coût des erreurs est écrite et validée par le métier.", "La règle de décision est dérivée de cette fonction.", "La valeur de la règle est chiffrée en unités monétaires.", "La sensibilité aux paramètres incertains est étudiée.", "La recommandation est présentée sur une fiche, avec ses garde-fous."], "B — Business decision": ["L'incertitude du gain est mesurée (bootstrap, simulation).", "Les hypothèses de mise en œuvre sont écrites.", "Le protocole de mesure (expérience, témoin) est fixé avant la décision.", "Les rôles sont répartis ; la décision est consignée au journal.", "Les règles d'arrêt sont écrites."], "I — Impact économique": ["Le contrefactuel est défini et sa méthode justifiée.", "Les hypothèses de la méthode sont vérifiées.", "Le ROI est calculé avec tous les coûts.", "Les impacts non financiers sont décrits.", "Un tableau de bord suit l'impact dans le temps ; une date de revue est fixée."]}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById("data").textContent);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ETAPES = [
+ {l:"A",n:"Acquisition",ch:3,k:"1 274 doublons retirés ; score de qualité de 0,975 à 1,0",blk:0},
+ {l:"M",n:"Modélisation",ch:4,k:"2 881 situations clients pour apprendre les départs",blk:0},
+ {l:"I",n:"Intelligence analytique",ch:5,k:"20 % des clients font 69 % du chiffre d'affaires",blk:1},
+ {l:"H",n:"Hybridation humain–IA",ch:6,k:"79 % des ajustements de l'acheteur sont utiles",blk:1},
+ {l:"A",n:"Analyse prédictive",ch:7,k:"Erreur de prévision (WAPE) de 0,37 à 0,31",blk:1},
+ {l:"R",n:"Recommandation",ch:8,k:"64 millions de FCFA de pertes évitées par semestre",blk:2},
+ {l:"B",n:"Business decision",ch:9,k:"Perte possible dans seulement 5 % des scénarios",blk:2},
+ {l:"I",n:"Impact économique",ch:10,k:"−2 points de taux de perte : le double annoncé par l'avant/après",blk:2}];
+const ckeys = Object.keys(D.checks);
+let lus = {};
+try { lus = JSON.parse(localStorage.getItem("amiharbi-lus") || "{}"); } catch (e) {}
+
+const pipe = document.getElementById("pipe"), fiche = document.getElementById("fiche");
+pipe.innerHTML = ETAPES.map((e, i) => `<button class="st${e.blk === 2 ? " dec" : ""}" type="button" aria-pressed="${i === 0}" data-i="${i}"><b>${e.l}</b><span>${e.n}</span></button>`).join("");
+function montre(i) {
+  const e = ETAPES[i], c = D.chap[e.ch - 1];
+  [...pipe.children].forEach((b, j) => b.setAttribute("aria-pressed", String(j === i)));
+  fiche.innerHTML = `<div><h3>${e.l} — ${esc(e.n)}</h3><p class="q">« ${esc(c.question)} »</p>
+   <h4>À retenir</h4><ul>${c.retenir.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+   <div class="ch">Chapitre ${e.ch} du livre</div>
+   <div class="chiffre"><small>Le chiffre clé chez Kër Jën</small>${esc(e.k)}</div></div>
+   <div><h4>Liste de contrôle</h4><ul>${(D.checks[ckeys[i]] || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+}
+pipe.addEventListener("click", ev => { const b = ev.target.closest(".st"); if (b) montre(+b.dataset.i); });
+montre(0);
+
+// calculateurs
+const $ = id => document.getElementById(id), nf = new Intl.NumberFormat("fr-FR");
+function invNorm(p) { // Acklam
+  const a=[-39.6968302866538,220.946098424521,-275.928510446969,138.357751867269,-30.6647980661472,2.50662827745924],
+  b=[-54.4760987982241,161.585836858041,-155.698979859887,66.8013118877197,-13.2806815528857],
+  c=[-0.00778489400243029,-0.322396458041136,-2.40075827716784,-2.54973253934373,4.37466414146497,2.93816398269878],
+  d=[0.00778469570904146,0.32246712907004,2.445134137143,3.75440866190742], pl=0.02425;
+  if (p < pl) { const q = Math.sqrt(-2*Math.log(p)); return (((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5])/((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1); }
+  if (p > 1-pl) { const q = Math.sqrt(-2*Math.log(1-p)); return -(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5])/((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1); }
+  const q = p-0.5, r = q*q; return (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q/(((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1);
+}
+function calc1() {
+  const pa = +$("pa").value, pv = +$("pv").value, pp = +$("pp").value / 100, fm = +$("fm").value, mu = +$("mu").value, sd = +$("sd").value;
+  const cs = pp * pa, cm = fm * (pv - pa);
+  if (!(cs > 0) || !(cm > 0)) { $("o1").innerHTML = `<p class="note">Le prix de vente doit dépasser le prix d'achat, et la part perdue être positive.</p>`; return; }
+  const r = cm / (cm + cs), q = Math.max(0, mu + sd * invNorm(Math.min(0.999, Math.max(0.001, r))));
+  const sens = r < 0.5 ? "en dessous de la prévision : le surplus coûte plus cher que le manque" : r > 0.5 ? "au-dessus de la prévision : le manque coûte plus cher que le surplus" : "à la prévision : les deux erreurs coûtent autant";
+  $("o1").innerHTML = `<div>Ratio critique</div><div class="big">${(r * 100).toFixed(0)} %</div>
+   <div class="bar" aria-hidden="true"><i style="width:${(r * 100).toFixed(1)}%"></i></div>
+   <p>Commande optimale : <b>${nf.format(Math.round(q))} kg</b>, soit ${sens}.</p>
+   <p class="note">Un kg invendu coûte ${nf.format(Math.round(cs))} FCFA, un kg manquant ${nf.format(Math.round(cm))} FCFA. Demande supposée normale.</p>`;
+}
+function calc2() {
+  const p = +$("p").value / 100, e = +$("e").value / 100, ca = +$("ca").value, mg = +$("mg").value / 100, c = +$("c").value;
+  const V = 2 * ca * mg, G = p * e * V - c, seuil = V * e > 0 ? c / (e * V) : Infinity;
+  $("o2").innerHTML = `<div>Gain attendu de la visite</div><div class="big" style="color:${G > 0 ? "var(--sea)" : "var(--coral)"}">${G > 0 ? "+" : ""}${nf.format(Math.round(G))} FCFA</div>
+   <p>${G > 0 ? "<b>Visiter</b> : le gain attendu couvre le coût de la visite." : "<b>Ne pas visiter</b> : une action moins coûteuse serait à étudier."}</p>
+   <p class="note">Valeur du client (marge sur 12 mois) : ${nf.format(Math.round(V))} FCFA. La visite devient rentable au-delà d'un risque de ${isFinite(seuil) ? (seuil * 100).toFixed(1).replace(".", ",") + " %" : "—"}.</p>`;
+}
+["pa","pv","pp","fm","mu","sd"].forEach(i => $(i).addEventListener("input", calc1));
+["p","e","ca","mg","c"].forEach(i => $(i).addEventListener("input", calc2));
+calc1(); calc2();
+
+// chapitres
+const PARTIES = {1:"Partie I — Le modèle",3:"Partie II — Les huit étapes",11:"Partie III — Piloter avec AMIHARBI"};
+const liste = $("liste");
+function hl(t, q) { const s = esc(t); if (!q) return s; const re = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi"); return s.replace(re, "<mark>$1</mark>"); }
+function rendre(q) {
+  const ql = (q || "").trim().toLowerCase();
+  liste.innerHTML = D.chap.map(c => {
+    const tout = [c.titre, c.question, ...c.objectifs, ...c.retenir, ...c.sections, ...c.exercices.map(x => x.t + " " + x.x)].join(" ").toLowerCase();
+    if (ql && !tout.includes(ql)) return "";
+    const h = t => hl(t, ql.length > 1 ? q.trim() : "");
+    return `${PARTIES[c.n] && !ql ? `<div class="part">${PARTIES[c.n]}</div>` : ""}<details class="chap${lus[c.n] ? " lu" : ""}"${ql ? " open" : ""}>
+     <summary><span class="num">${c.n}</span><div><h3>${h(c.titre)}</h3>${c.question ? `<small>${h(c.question)}</small>` : ""}</div></summary>
+     <div class="corps">
+      <div><h4>Objectifs</h4><ul>${c.objectifs.map(x => `<li>${h(x)}</li>`).join("")}</ul></div>
+      <div><h4>${c.retenir.length ? "À retenir" : "Plan"}</h4><ul>${(c.retenir.length ? c.retenir : c.sections).map(x => `<li>${h(x)}</li>`).join("")}</ul></div>
+      ${c.retenir.length ? `<div><h4>Plan du chapitre</h4><ul>${c.sections.map(x => `<li>${h(x)}</li>`).join("")}</ul></div>` : ""}
+      <div class="ex"><h4>Exercices</h4>${c.exercices.map(x => `<p><b>${h(x.t)}.</b> ${h(x.x)}</p>`).join("")}</div>
+      <label><input type="checkbox" data-n="${c.n}"${lus[c.n] ? " checked" : ""}> J'ai lu ce chapitre</label>
+     </div></details>`;
+  }).join("") || `<p class="note">Aucun chapitre ne contient ce mot.</p>`;
+  const n = Object.values(lus).filter(Boolean).length;
+  $("prog").textContent = `${n} chapitre${n > 1 ? "s" : ""} lu${n > 1 ? "s" : ""} sur 13`;
+  $("glos").innerHTML = D.glos.filter(g => !ql || (g.t + " " + g.d).toLowerCase().includes(ql))
+    .map(g => `<div><dt>${hl(g.t, ql.length > 1 ? q.trim() : "")}</dt><dd>${hl(g.d, ql.length > 1 ? q.trim() : "")}</dd></div>`).join("") || `<p class="note">Aucune notion ne correspond.</p>`;
+}
+liste.addEventListener("change", ev => {
+  const cb = ev.target.closest("input[type=checkbox]"); if (!cb) return;
+  lus[cb.dataset.n] = cb.checked;
+  try { localStorage.setItem("amiharbi-lus", JSON.stringify(lus)); } catch (e) {}
+  cb.closest(".chap").classList.toggle("lu", cb.checked);
+  const n = Object.values(lus).filter(Boolean).length;
+  $("prog").textContent = `${n} chapitre${n > 1 ? "s" : ""} lu${n > 1 ? "s" : ""} sur 13`;
+});
+$("q").addEventListener("input", ev => rendre(ev.target.value));
+rendre("");
+
+// quiz
+const QZ = [
+ {q:"Selon le modèle, comment se combinent données, intelligence analytique et expertise humaine ?",o:["Elles s'additionnent","Elles se multiplient : la plus faible limite les autres","Seule la meilleure compte"],r:1,x:"P = f(D, A, H) sous forme multiplicative : un facteur faible annule l'effet des autres (chapitres 1, 2 et 11)."},
+ {q:"Par quelles étapes le livre conseille-t-il de commencer un projet ?",o:["Acquisition et Modélisation","Analyse prédictive","Business decision et Impact"],r:2,x:"On part de la décision à améliorer et de la valeur en jeu, puis on remonte la chaîne (chapitre 13, annexe A)."},
+ {q:"Un kilogramme invendu coûte 2 100 FCFA, un kilogramme manquant 1 000 FCFA. Que faut-il acheter ?",o:["Plus que la prévision médiane","Exactement la prévision médiane","Moins que la prévision médiane"],r:2,x:"Le ratio critique vaut 1 000 / 3 100 ≈ 0,32 : on achète au 32e centile de la demande (chapitre 8)."},
+ {q:"Pour prédire le départ des clients de Kër Jën, quel modèle s'est révélé suffisant ?",o:["Un gradient boosting à huit variables","La récence seule, ou une logistique à deux variables","Un réseau de neurones"],r:1,x:"Les trois approches font jeu égal (AUC ≈ 0,9) : à performance égale, on choisit le plus simple (chapitre 7)."},
+ {q:"Comment cibler les visites de rétention ?",o:["Les 10 % de clients les plus risqués","Tous les clients","Ceux dont le gain attendu p × e × V − c est positif"],r:2,x:"Le ciblage par la valeur attendue rapporte le plus ; les particuliers, peu rentables, ne sont jamais visités (chapitre 8)."},
+ {q:"Pourquoi l'expérience contrôlée sur les visites était-elle irréaliste à Kër Jën ?",o:["Le tirage au sort est interdit","Il faudrait environ mille clients ciblés par groupe","Les commerciaux refusaient"],r:1,x:"Le calcul de puissance montre qu'il faudrait des années ; la directrice choisit un témoin d'un client sur cinq et un indicateur plus rapide (chapitre 9)."},
+ {q:"Qu'est-ce qu'un plan par alternance ?",o:["Tirer au sort des périodes plutôt que des individus","Alterner deux modèles de prévision","Changer de fournisseur chaque semaine"],r:0,x:"Chaque semaine, une pièce décide de la règle d'achat appliquée : on retrouve le vrai gain sans biais (chapitre 9)."},
+ {q:"À Kër Jën, l'avant/après annonçait −3,4 points de taux de perte. Quel était l'impact crédible ?",o:["−4,0 points","−3,4 points","−2,0 points"],r:2,x:"Le contrefactuel simulé donne −2 points ; les doubles différences échouaient faute de tendances parallèles (chapitre 10)."},
+ {q:"Que faut-il vérifier avant de croire une estimation par doubles différences ?",o:["Que les deux groupes évoluaient parallèlement avant le traitement","Que le R² dépasse 0,9","Que l'échantillon est équilibré"],r:0,x:"C'est l'hypothèse de tendances parallèles, à montrer sur la période antérieure (chapitre 10)."},
+ {q:"Dans le réseau de 40 points de vente, quel levier rapporte le plus presque partout ?",o:["La qualité des données","L'intensité analytique","L'expertise humaine"],r:1,x:"38 points de vente sur 40 ont l'intensité analytique pour priorité ; les deux exceptions ont une expertise très faible (chapitre 11)."}];
+let rep = {};
+function quiz() {
+  $("qz").innerHTML = QZ.map((x, i) => `<div class="qq"><p>${i + 1}. ${esc(x.q)}</p><div class="opts">${x.o.map((o, j) => {
+    const cl = rep[i] === undefined ? "" : j === x.r ? "ok" : j === rep[i] ? "ko" : "";
+    return `<button type="button" class="${cl}" data-i="${i}" data-j="${j}"${rep[i] !== undefined ? " disabled" : ""}>${esc(o)}</button>`; }).join("")}</div>
+    ${rep[i] !== undefined ? `<div class="expl">${rep[i] === x.r ? "Exact. " : "Pas tout à fait. "}${esc(x.x)}</div>` : ""}</div>`).join("");
+  const n = Object.keys(rep).length, ok = Object.entries(rep).filter(([i, j]) => QZ[i].r === j).length;
+  $("score").textContent = n ? `Score : ${ok} / ${n}${n === QZ.length ? " — quiz terminé" : ""}` : "";
+}
+$("qz").addEventListener("click", ev => { const b = ev.target.closest("button[data-i]"); if (!b || b.disabled) return; rep[+b.dataset.i] = +b.dataset.j; quiz(); });
+$("reset").addEventListener("click", () => { rep = {}; quiz(); });
+quiz();
+}
+</script>
+</body>
+</html>
